@@ -1,0 +1,1301 @@
+respondent_id,age,gender,education,income,settlement_type,employment,religiosity,political_interest,news_source,protest_attitude,trust_police,trust_courts,trust_army,trust_church,trust_media,trust_government,trust_parliament,trust_ngos,trust_universities,trust_banks
+R0001,66,male,secondary,low,village,unemployed,9.1,4.0,tv,2.7,5.5,6.9,3.5,7.1,,4.1,4.4,5.6,6.7,3.8
+R0002,не знаю,male,vocational,medium,small_town,retired,8.0,8.2,social_media,4.9,8.3,5.8,4.5,7.7,5.9,8.7,8.4,6.1,8.6,6.4
+R0003,40,female,higher,medium,city,retired,3.9,7.4,independent_media,8.3,5.8,,4.3,2.7,6.8,3.9,3.3,4.1,5.9,6.5
+R0004,,male,higher,medium,city,employed,1.9,7.6,telegram,5.1,3.6,5.7,4.4,2.0,,2.7,4.8,3.0,4.3,4.6
+R0005,56,female,vocational,низкий,village,unemployed,10,1.8,tv,2.6,5.7,5.9,4.6,6.3,3.7,6.4,4.4,5.5,-1,4.4
+R0006,48,female,higher,medium,capital,retired,5.4,7.9,independent_media,6.0,7.2,4.8,4.6,4.3,5.4,3.6,,5.2,5.4,5.7
+R0007,66,female,vocational,low,city,student,0.8,5.9,social_media,4.9,1.9,2.7,2.2,1.7,2.1,,11,2.4,3.8,3.9
+R0008,unknown,female,secondary,low,village,student,3.6,2.1,social_media,8.6,0.5,2.3,3.2,2.5,1.6,3.1,1.8,3.4,4.1,
+R0009,44,male,higher,high,capital,self_employed,1.4,4.8,social_media,6.0,,4.3,3.3,3.0,2.3,2.8,1.7,5.0,11,4.8
+R0010,74,male,secondary,low,village,unemployed,9.7,2.8,relatives,3.1,2.9,5.9,7.2,8.8,5.2,4.9,4.4,4.1,5.8,5.3
+R0011,34,female,higher,high,city,self_employed,4.9,4.6,independent_media,9.3,7.1,4.3,4.8,6.1,6.7,2.2,3.6,4.0,6.2,6.5
+R0012,52,female,secondary,medium,village,unemployed,7.0,7.4,tv,2.0,8.1,7.5,8.2,9.9,6.6,6.8,9.4,9.3,7.6,9.2
+R0013,45,female,Высшее,low,small_town,self_employed,9.7,4.2,church_community,3.4,5.0,6.3,,7.3,0.7,6.4,5.8,,5.5,6.2
+R0014,60,female,vocational,low,small_town,unemployed,0.4,3.3,tv,4.9,1.0,0.5,3.1,затрудняюсь,3.1,1.9,4.1,1.3,3.1,3.4
+R0015,42,female,vocational,low,small_town,employed,9.2,5,tv,0.6,9.7,11,7.0,7.7,6.9,6.1,7.4,7.7,9.8,8.7
+R0016,,male,,low,city,student,1.5,1.6,tv,10,2.5,1.3,2.6,2.5,2.9,0,0.3,3.5,4.2,4.9
+R0017,,female,secondary,low,village,student,1.8,4.2,telegram,5.4,1.6,3.9,4.5,3.4,2.9,,3.1,1.4,1.9,4.6
+R0018,36,female,higher,medium,capital,student,2.9,6.1,independent_media,5.4,3.5,2.7,4.4,2.6,-1,3.5,4.7,4.5,4.3,2.7
+R0019,47,male,Высшее,low,small_town,employed,8.8,1.6,church_community,2.1,-1,3.4,4.8,,6.5,6.1,4.8,6.2,6.4,3.7
+R0020,28,female,higher,medium,city,retired,4.0,6.4,youtube,5.3,2.1,2.2,3.7,2.7,,4.9,2.2,2.9,,4.0
+R0021,27,male,СРЕДНЕЕ,низкий,village,employed,8.0,6.8,social_media,0.4,7.7,8.4,8.5,8.5,4.7,8.0,8.7,11,7.1,7.0
+R0022,27,male,higher,high,city,self_employed,3.6,8.6,social_media,3.4,6.1,5.5,6.0,3.2,7.6,3.5,,5.1,8.3,4.9
+R0023,55,female,secondary,medium,small_town,student,7.4,4.3,relatives,0,затрудняюсь,3.9,4.6,7.1,5.8,5.8,5.2,6.3,4.7,5.1
+R0024,26,male,higher,high,capital,unemployed,0.9,6.6,social_media,6.8,1.3,4.2,,2.6,4.0,1.7,0,4.1,4.0,5.3
+R0025,49,male,vocational,высокий,small_town,retired,0.8,2.4,news_sites,7.3,1.4,,5.6,0.3,0,1.1,0.2,1.6,3.7,
+R0026,45,female,secondary,medium,small_town,student,3.1,4.0,news_sites,5.4,1.8,2.3,"5,0",2.1,3.5,2.6,1.4,0.9,1.4,1.0
+R0027,41,male,secondary,low,small_town,employed,2.5,2.9,social_media,6.6,1.9,1.1,1.0,0.7,4.1,3.2,,2.5,3.6,2.8
+R0028,42,male,higher,medium,city,student,3.3,9.0,telegram,4.0,5.6,3.7,6.6,4.7,6.8,4.8,5.1,5.0,4.7,5.9
+R0029,20,female,higher,high,city,unemployed,4.9,8.3,social_media,6.4,0.7,3.4,2.8,2.1,3.0,5.6,2.6,5.0,4.4,2.6
+R0030,28,female,higher,high,city,student,4.9,8.2,independent_media,4.4,3.8,4.7,5.5,5.1,5.7,,5.3,6.6,,4.4
+R0031,49,male,vocational,low,village,unemployed,8.8,4.3,social_media,2.7,6.8,8.7,,9.2,6.8,6.6,7.5,4.7,затрудняюсь,6.9
+R0032,32,female,higher,medium,capital,self_employed,5.3,,youtube,7.0,4.7,8.4,3.4,3.7,8.7,6.0,1.9,5.3,4.7,4.6
+R0033,32,female,higher,medium,capital,retired,3.2,9.0,telegram,7.8,4.2,4.7,,2.5,11,,1.4,4.5,2.9,2.3
+R0034,36,female,higher,medium,city,self_employed,2.2,6.3,telegram,5.8,11,3.5,3.8,2.7,1.4,4.2,3.5,4.5,3.9,1.9
+R0035,24,male,higher,medium,city,self_employed,0.1,9.5,telegram,5.0,4.9,3.7,1.8,1.4,4.0,3.1,2.7,3.9,3.6,4.3
+R0036,44,female,vocational,100000+,village,employed,9.6,4.6,church_community,5.0,5.1,5.2,5.5,5.6,3.1,4.4,11,11,4.4,5.6
+R0037,19,male,vocational,medium,small_town,student,3.1,3.6,telegram,7.8,0.9,3.4,1.9,4.7,3.0,0.3,-1,2.9,1.2,5.4
+R0038,18,female,СРЕДНЕЕ,medium,city,unemployed,2.4,5.5,social_media,8.9,3.0,2.1,1.1,1.9,,3.5,5.1,,3.7,3.1
+R0039,38,male,secondary,medium,village,employed,7.0,5.3,social_media,2.2,6.6,7.5,9.3,5.5,7.1,9.1,5.6,9.4,,7.5
+R0040,,female,vocational,medium,city,student,4.5,3.5,news_sites,3.9,2.7,0.8,1.5,2.0,2.5,1.4,4.8,-1,,2.5
+R0041,36,female,higher,high,capital,self_employed,1.7,6.7,independent_media,6.7,затрудняюсь,1.1,2.3,3.2,1.0,3.3,1.3,,5.2,5.3
+R0042,30,male,vocational,medium,small_town,retired,3.9,4.2,tv,6.8,2.0,3.6,2.4,2.7,5.2,,1.8,0.7,3.2,3.0
+R0043,37,male,higher,high,capital,retired,3.0,8.2,youtube,8.4,3.1,3.3,4.8,1.5,3.1,5.4,3.6,4.7,4.4,5.1
+R0044,61,male,secondary,низкий,village,unemployed,4.9,4.6,social_media,7.1,6.6,,10.0,8.4,7.9,7.4,6.1,8.4,7.5,7.4
+R0045,,male,higher,medium,small_town,self_employed,2.3,2.8,telegram,6.1,0.5,0.6,2.3,0.2,3.3,0.3,3.1,1.6,2.8,3.8
+R0046,57,female,vocational,medium,village,self_employed,8.3,5.6,relatives,4.1,2.7,4.8,5.7,7.0,5.5,4.1,6.0,3.4,5.0,5.8
+R0047,62,female,higher,,city,retired,4.8,5.8,news_sites,7.3,0.4,3.3,2.5,3.1,1.7,,1.1,1.4,1.2,
+R0048,22,female,higher,high,city,self_employed,1.6,7.5,social_media,6.8,3.6,3.5,2.5,2.4,0.9,-1,2.3,"5,0",2.8,3.2
+R0049,,female,vocational,low,village,student,0.2,4.2,telegram,8.9,2.1,1.4,,0.5,3.5,,1.1,,4.3,11
+R0050,25,male,higher,high,city,self_employed,1.2,7.3,youtube,5.6,1.0,1.8,3.9,4.8,3.3,2.1,3.1,,5.9,4.1
+R0051,47,male,higher,high,city,unemployed,5.3,,telegram,6.8,6.1,6.1,-1,4.6,5.9,4.7,3.2,4.5,6.2,7.3
+R0052,45,female,higher,medium,city,retired,2.6,8.7,telegram,4.4,2.6,5.4,5.6,4.5,6.7,4.9,4.9,6.9,4.9,4.9
+R0053,26,female,higher ,low,village,unemployed,1.9,3.7,news_sites,5.9,,1.0,затрудняюсь,0.8,2.3,1.6,,3.5,4.4,-1
+R0054,33,female,higher,100000+,city,unemployed,3.1,10,independent_media,8.3,2.3,1.8,5.7,,0.5,4.0,3.7,4.0,4.2,4.7
+R0055,65,male,vocational,medium,village,student,10,1.9,church_community,1.1,7.5,4.9,4.0,6.7,7.6,5.8,5.8,4.5,6.1,7.0
+R0056,30,male,higher,medium,city,employed,2.9,9.0,social_media,7.8,1.9,3.4,2.4,4.1,3.2,1.3,3.1,3.9,5.3,5.1
+R0057,32,female,higher,низкий,capital,self_employed,5.5,5,social_media,5.1,6.6,6.4,4.0,3.5,6.7,6.0,5.6,5.2,6.7,8.5
+R0058,34,male,higher,низкий,capital,self_employed,2.5,9.1,youtube,7.4,2.9,5.2,5.4,3.9,7.2,4.0,7.0,5.5,нет ответа,4.5
+R0059,55,male,vocational,средний,small_town,self_employed,7.6,5.0,church_community,0.3,5.8,5.1,5.8,7.1,3.7,4.5,4.5,5.9,4.7,
+R0060,47,male,высшее,low,small_town,self_employed,7.5,6.7,telegram,3.8,6.0,6.4,7.2,7.8,7.2,6.2,7.7,5.6,5.0,8.5
+R0061,47,female,secondary,,village,retired,7.5,3.1,relatives,3.0,4.4,"5,0",6.5,8.4,6.0,5.6,,7.0,5.8,5.2
+R0062,47,male,vocational,low,small_town,unemployed,10,3.5,tv,2.6,3.2,6.0,7.1,4.9,6.4,6.2,7.1,5.8,6.8,5.2
+R0063,,female,СРЕДНЕЕ,medium,village,student,10,4.9,church_community,2.8,4.6,,7.1,5.3,4.4,4.9,6.8,6.2,6.2,4.8
+R0064,54,male,vocational,medium,small_town,self_employed,8.3,2.9,church_community,0,7.9,,6.8,8.8,4.7,5.3,4.2,нет ответа,4.2,7.0
+R0065,59,female,secondary,medium,village,unemployed,7.5,6.8,telegram,4.2,нет ответа,9.3,5.8,6.6,6.9,7.2,6.3,9.0,9.2,
+R0066,35,male,higher ,high,city,student,2.7,7.0,social_media,3.9,-1,5.4,4.1,5.3,-1,4.7,5.4,4.6,5.9,7.4
+R0067,35,male,vocational,low,city,student,2.0,2.2,news_sites,7.7,4.0,3.2,3.6,0,3.5,1.2,0.8,3.3,2.2,2.9
+R0068,29,female,высшее,medium,city,student,3.3,8.6,youtube,5.7,3.0,,1.7,1.0,3.7,3.8,5.4,6.0,3.4,2.9
+R0069,34,male,higher,high,city,employed,4.3,8.7,telegram,4.2,4.1,4.0,5.0,3.3,8.1,5.2,4.5,4.9,,4.4
+R0070,40,male,higher,high,city,retired,2.3,8.2,telegram,6.5,2.6,3.3,нет ответа,4.5,4.2,,2.8,3.1,3.7,5.1
+R0071,~35,female,secondary,low,village,retired,7.2,5.3,tv,2.8,6.1,4.6,4.9,8.9,5.4,4.1,7.0,,4.8,7.6
+R0072,47,female,vocational,средний,village,retired,6.6,5.3,news_sites,3.9,6.2,9.2,7.5,8.9,5.9,8.2,8.4,,7.4,
+R0073,28,female,higher,high,capital,retired,4.2,10,independent_media,7.6,1.9,2.1,2.3,1.1,4.6,3.4,1.6,4.5,4.4,3.5
+R0074,63,female,secondary,medium,small_town,self_employed,5.9,очень интересуюсь,news_sites,1.4,7.9,7.5,8.3,9.5,,8.5,8.2,7.9,6.9,8.4
+R0075,32,male,higher,high,city,student,2.7,7.5,youtube,4.1,3.9,2.9,4.9,2.0,4.6,5.3,,4.5,3.9,4.4
+R0076,38,female,higher,high,capital,self_employed,2.7,7.0,youtube,2.1,5.6,3.8,нет ответа,4.9,8.4,6.8,6.7,5.5,4.4,7.3
+R0077,54,female,vocational,medium,small_town,retired,8.5,4.6,relatives,1.9,4.5,4.3,,6.8,6.4,3.9,4.8,4.7,6.5,5.0
+R0078,,male,vocational,low,city,student,2.4,4.9,social_media,6.6,нет ответа,1.0,1.6,0.8,3.1,2.4,0.3,2.3,4.0,нет ответа
+R0079,42,female,secondary,medium,small_town,employed,5.8,8.2,social_media,2.1,6.4,5.9,6.1,,5.3,затрудняюсь,6.9,10,5.4,7.8
+R0080,32,male,higher,high,capital,retired,4.1,6.5,youtube,6.2,,7.0,5.0,1.9,нет ответа,4.2,3.2,6.3,5.3,6.9
+R0081,,female,higher,high,city,self_employed,3.4,8.5,independent_media,3.0,3.2,,5.0,2.7,3.9,2.7,4.7,4.3,3.5,4.4
+R0082,,female,vocational,low,village,retired,9.2,5.1,relatives,3.5,5.4,4.2,,,5.4,,6.6,5.9,5.4,
+R0083,,male,vocational,medium,small_town,unemployed,1.6,6.2,telegram,6.0,0.8,1.1,2.9,2.0,1.9,0.5,1.9,,3.1,2.2
+R0084,35,female,высшее,medium,village,unemployed,3.4,1.6,social_media,6.6,,1.8,2.3,2.4,1.5,2.2,,1.2,11,1.4
+R0085,,male,higher,high,city,unemployed,0,5.7,social_media,5.0,4.0,4.4,6.6,3.3,3.1,,3.4,4.3,3.9,3.1
+R0086,50,male,высшее,medium,capital,retired,2.3,6.5,youtube,5.7,3.8,5.6,3.5,3.8,8.2,3.9,5.5,4.3,2.9,5.5
+R0087,,female,higher,medium,capital,student,5.8,5.2,independent_media,7.0,2.5,4.4,1.2,2.0,2.0,3.5,2.9,3.0,затрудняюсь,
+R0088,68,female,secondary,medium,village,unemployed,6.6,5.5,telegram,2.1,,9.4,5.9,,8.2,8.0,7.5,7.1,7.6,7.5
+R0089,68,female,vocational,low,small_town,student,8.3,4.2,tv,3.1,4.8,4.6,5.1,5.5,7.5,5.9,3.3,6.4,5.6,5.2
+R0090,,female,secondary,low,small_town,unemployed,1.4,1.1,social_media,4.8,1.0,5.3,1.3,1.5,4.6,1.7,1.8,2.8,"5,0",3.1
+R0091,40 лет,female,higher,medium,city,unemployed,3.6,9.0,social_media,3.9,2.4,,3.3,2.0,3.6,4.5,3.7,4.6,4.6,
+R0092,,male,vocational,medium,village,self_employed,4.2,4.6,social_media,7.4,2.8,3.3,,0.7,2.6,0,0,0.4,2.0,3.2
+R0093,26,female,vocational,medium,village,self_employed,2.4,4.1,tv,4.5,0.3,1.6,0.9,3.9,4.1,4.1,3.3,2.1,1.9,2.4
+R0094,22,female,secondary,medium,city,retired,2.9,5.0,tv,8.4,0.1,-1,2.5,2.1,2.4,1.8,,3.1,0.9,3.5
+R0095,40 лет,female,secondary,medium,small_town,self_employed,9.9,4.6,church_community,0,4.5,4.3,6.5,,6.7,3.4,4.0,6.6,4.5,4.0
+R0096,54,female,secondary,low,village,employed,9.6,6.0,church_community,2.2,3.9,4.9,5.7,7.0,4.4,6.1,7.1,4.6,7.0,6.7
+R0097,32,male,higher,medium,city,employed,0.1,5.7,telegram,5.7,-1,3.3,2.3,,3.0,1.6,6.1,6.6,4.7,6.4
+R0098,41,female,secondary,medium,village,unemployed,7.9,4.5,tv,3.9,3.8,4.7,5.2,7.1,4.2,3.9,6.4,,4.6,4.4
+R0099,54,female,vocational,низкий,small_town,self_employed,7.6,5.0,church_community,1.3,6.1,6.4,6.5,,3.6,6.0,4.6,5.9,5.1,5.7
+R0100,,male,higher,high,capital,unemployed,4.0,4.7,youtube,4.6,3.4,1.4,3.3,2.0,3.6,6.2,,6.2,4.6,5.0
+R0101,33,male,higher,high,city,unemployed,1.4,7.3,social_media,7.1,-1,5.0,5.1,11,6.5,4.3,5.6,5.0,7.3,3.5
+R0102,22,male,higher,medium,capital,unemployed,3.7,8.9,social_media,5.8,2.7,3.7,3.9,,2.9,5.2,4.7,,4.5,2.3
+R0103,33,female,высшее,medium,capital,self_employed,2.2,9.4,telegram,4.8,11,4.9,7.2,5.3,,5.2,,6.5,затрудняюсь,5.5
+R0104,48,female,vocational,medium,small_town,unemployed,7.6,5.6,social_media,2.9,6.6,7.4,5.7,8.4,4.4,8.8,8.8,10,6.7,7.5
+R0105,57,female,secondary,medium,small_town,retired,10,0.1,tv,0.4,4.6,7.4,8.5,9.6,4.7,5.1,4.3,6.0,3.6,5.6
+R0106,49,female,higher,medium,city,self_employed,4.8,9.7,social_media,4.4,4.8,,4.8,3.4,5.3,4.7,6.2,7.3,6.7,5.3
+R0107,62,male,higher ,medium,small_town,unemployed,5.3,6.6,social_media,1.5,6.1,8.9,8.1,6.6,8.7,8.5,7.3,8.0,7.7,
+R0108,46,female,secondary,medium,small_town,retired,7.8,4.6,relatives,4.6,3.7,6.1,5.0,7.4,3.3,3.8,5.2,4.8,6.4,6.9
+R0109,57,male,secondary,low,small_town,retired,7.8,3.5,tv,3.5,6.4,6.0,4.0,7.3,5.3,5.6,3.8,4.8,5.8,3.0
+R0110,35,male,secondary,low,small_town,self_employed,8.7,5.7,telegram,4.3,8.8,8.1,6.4,9.1,7.8,8.0,7.6,9.3,6.9,7.2
+R0111,43,female,vocational,low,village,student,10,3.3,telegram,4.3,7.1,9.2,7.1,7.1,7.5,8.7,6.8,9.4,5.5,5.3
+R0112,30,female,higher,medium,city,unemployed,4.5,8.7,telegram,5.9,6.5,4.8,4.9,"5,0",6.5,7.0,6.1,3.3,4.7,6.0
+R0113,58,female,vocational,low,small_town,unemployed,10,2.8,church_community,2.7,7.4,4.2,5.0,8.0,,"5,0",5.9,3.8,5.8,5.0
+R0114,,male,higher,high,capital,employed,2.1,8.3,youtube,6.8,1.8,3.3,3.9,1.1,1.8,2.8,11,,1.8,5.7
+R0115,unknown,female,vocational,low,small_town,unemployed,7.2,4.1,news_sites,3.2,7.4,6.3,7.9,8.5,6.9,7.4,7.3,8.1,8.5,5.0
+R0116,22,female,higher,high,city,retired,3.4,7.1,social_media,5.1,3.6,6.4,6.2,3.4,6.9,5.2,5.4,6.1,5.3,3.6
+R0117,62,female,vocational,low,small_town,employed,7.4,4.1,church_community,5.9,6.3,нет ответа,4.4,8.6,5.7,6.0,,5.5,4.3,3.4
+R0118,24,female,secondary,low,small_town,employed,1.2,4.8,news_sites,9.5,1.2,2.1,2.0,2.4,1.2,0.3,0,,1.3,2.1
+R0119,47,male,vocational,medium,village,self_employed,8.8,6.3,news_sites,4.6,6.4,8.4,7.3,7.1,7.8,8.9,7.8,6.8,8.4,7.8
+R0120,32,female,Высшее,medium,capital,unemployed,1.2,7.7,telegram,5.2,3.0,1.6,"5,0",3.9,2.7,2.0,3.7,6.1,5.3,
+R0121,63,male,secondary,low,village,unemployed,3.6,2.8,news_sites,4.0,2.1,2.4,2.8,2.7,3.4,3.0,2.3,11,1.8,4.3
+R0122,29,male,higher,high,city,student,5.4,7.6,youtube,6.0,2.9,4.8,4.7,0.9,2.3,2.5,2.9,3.3,3.3,4.9
+R0123,61,female,vocational,medium,small_town,student,8.5,1.7,church_community,0.8,8.0,7.1,4.1,6.4,,3.6,2.8,7.2,5.9,4.1
+R0124,,male,higher,high,city,employed,4.4,9.2,social_media,8.4,5.6,3.2,4.4,3.8,4.2,2.7,5.4,3.6,5.2,3.5
+R0125,45,female,vocational,low,small_town,self_employed,1.8,5.9,telegram,7.9,1.3,2.0,"5,0",2.4,3.8,2.5,0.4,"5,0",3.7,2.7
+R0126,64,female,secondary,medium,village,employed,6.0,5.7,social_media,2.2,6.9,8.3,6.0,9.9,8.2,,7.4,"5,0",,затрудняюсь
+R0127,48,male,vocational,низкий,small_town,employed,8.2,6.5,tv,2.4,6.6,7.0,8.6,8.2,7.6,,8.9,8.4,6.3,затрудняюсь
+R0128,~35,female,higher,medium,capital,student,1.3,6.2,youtube,3.5,4.6,5.2,3.6,4.3,3.7,4.6,8.0,5.0,7.5,7.0
+R0129,,female,высшее,высокий,village,employed,10,4.3,tv,3.0,6.4,4.9,4.9,9.6,5.0,"5,0",3.9,6.3,4.6,5.1
+R0130,unknown,male,vocational,low,small_town,student,8.9,5.0,telegram,0.4,8.1,7.8,затрудняюсь,8.9,6.2,6.9,7.5,5.6,9.0,8.9
+R0131,45,female,higher,high,city,student,6.4,7.7,telegram,5.1,4.6,6.3,,4.2,8.7,4.9,3.8,5.2,"5,0",6.5
+R0132,64,male,secondary,medium,small_town,employed,9.4,5.9,news_sites,4.9,8.3,7.2,7.9,8.3,7.6,5.8,7.1,6.9,7.6,затрудняюсь
+R0133,unknown,male,higher,medium,city,unemployed,1.3,очень интересуюсь,telegram,6.2,4.6,1.2,3.9,1.7,4.0,3.5,2.1,4.4,4.8,1.8
+R0134,18,male,higher,medium,city,retired,5.4,9.0,telegram,7.0,-1,2.9,2.4,0.8,,2.2,1.9,3.5,4.0,3.7
+R0135,39,male,higher,medium,village,student,1.6,1.5,tv,7.8,0.1,1.7,1.3,2.9,4.0,2.4,2.4,3.3,4.9,0.4
+R0136,,female,higher,medium,city,self_employed,1.8,5,telegram,8.9,3.3,,2.5,3.0,0,2.1,3.1,,4.3,4.3
+R0137,44,male,secondary,low,small_town,employed,5.3,4.8,news_sites,0,5.8,7.4,7.4,10,8.2,7.8,,8.2,7.6,8.9
+R0138,34,male,higher,medium,capital,student,3.8,6.4,telegram,2.2,4.4,,5.3,4.1,9.4,6.2,4.6,5.4,7.8,3.9
+R0139,39,male,higher,high,capital,employed,3.2,5.9,independent_media,7.9,3.1,3.7,3.2,5.1,4.5,3.2,2.8,4.7,3.1,5.0
+R0140,51,male,secondary,низкий,village,student,8.2,,social_media,3.4,8.8,6.9,7.0,8.9,6.6,8.4,9.3,6.3,10,8.9
+R0141,~35,male,secondary,low,village,student,3.8,1.7,church_community,1.9,9.1,6.7,5.7,10,5.2,4.2,6.5,11,6.0,6.7
+R0142,,male,higher,medium,city,retired,0.9,6.9,telegram,5.6,5.9,5.7,5.5,5.7,9.7,5.2,5.4,5.8,,2.6
+R0143,39,male,,средний,city,student,2.4,3.3,tv,4.7,,2.7,4.5,,0.8,3.3,1.6,2.7,2.2,1.1
+R0144,,male,vocational,medium,village,student,1.4,5.6,news_sites,9.1,3.0,0.1,1.9,1.6,1.5,3.7,0.4,1.5,3.7,3.5
+R0145,unknown,female,higher,medium,capital,retired,3.4,8.1,telegram,6.8,1.7,4.6,3.6,2.3,1.7,3.3,3.4,4.8,5.2,2.9
+R0146,37,male,higher,high,city,employed,0.8,5,telegram,8.1,,3.2,2.3,4.1,0.4,2.1,4.1,4.6,3.4,3.3
+R0147,59,female,secondary,medium,small_town,student,7.2,6.1,social_media,4.1,7.1,6.7,8.6,9.1,5.7,7.2,7.7,7.6,9.5,8.8
+R0148,53,male,secondary,medium,village,retired,9.0,5.0,relatives,1.3,нет ответа,5.8,5.1,9.5,4.0,6.1,затрудняюсь,5.8,6.5,5.7
+R0149,36,male,higher,низкий,capital,unemployed,1.4,4.9,youtube,8.2,0.7,2.1,4.2,1.6,0.5,2.3,0.4,4.1,3.9,3.8
+R0150,37,male,secondary,medium,city,self_employed,0.7,6.6,telegram,6.6,2.3,,2.3,,2.7,1.1,0.8,2.0,2.3,0.4
+R0151,38,female,vocational,medium,village,employed,6.9,5.1,tv,3.5,9.0,6.9,8.4,9.0,5.9,7.4,нет ответа,8.2,"5,0",
+R0152,51,female,secondary,low,village,self_employed,8.2,7.4,social_media,3.6,7.8,7.5,,7.5,6.7,9.0,7.4,7.1,8.0,7.1
+R0153,18,female,higher,medium,village,employed,3.1,4.3,news_sites,8.2,1.7,0,4.1,0.3,1.7,1.6,1.2,3.9,4.8,4.4
+R0154,,male,secondary,low,city,retired,2.4,5.2,telegram,7.6,1.5,,0.9,1.8,2.6,1.9,0.6,3.8,3.7,4.8
+R0155,54,female,secondary,medium,village,retired,9.5,7.1,tv,3.5,6.4,3.9,4.9,6.9,4.7,5.4,5.7,3.3,7.9,5.4
+R0156,56,female,vocational,medium,small_town,retired,8.8,5.3,tv,1.0,3.5,5.7,5.8,6.7,6.0,6.2,4.1,3.3,4.1,6.5
+R0157,56,male,vocational,medium,small_town,student,9.5,4.1,church_community,5.2,5.1,6.0,5.5,5.2,нет ответа,11,3.9,4.3,"5,0",
+R0158,66,female,vocational,medium,village,unemployed,8.9,3.8,tv,0.4,4.3,6.9,4.6,6.2,2.1,5.7,4.7,6.1,6.1,-1
+R0159,54,female,secondary,medium,village,self_employed,10,2.8,relatives,4.7,3.1,6.5,4.2,8.9,4.3,5.4,6.9,5.9,3.8,4.5
+R0160,32,female,,high,city,self_employed,3.4,7.8,social_media,7.6,5.4,нет ответа,4.4,2.6,3.4,2.2,3.7,4.2,-1,4.1
+R0161,45,male,secondary,low,small_town,self_employed,7.8,4.2,news_sites,1.4,6.4,8.2,9.1,8.4,6.6,4.7,9.2,6.3,7.4,7.6
+R0162,52,female,СРЕДНЕЕ,medium,small_town,retired,6.6,4.5,tv,3.0,8.1,6.7,7.1,10,6.1,7.0,-1,5.0,6.2,9.8
+R0163,38,female,higher,medium,city,self_employed,5.7,7.2,youtube,7.0,4.3,4.2,4.0,1.6,1.6,1.2,1.6,2.6,4.9,3.9
+R0164,47,female,СРЕДНЕЕ,low,village,student,2.4,3.0,tv,7.3,1.2,3.5,2.1,1.1,1.9,1.3,-1,2.1,2.5,2.0
+R0165,59,male,vocational,medium,village,retired,8.0,5.7,news_sites,3.5,9.1,6.6,6.7,,,7.6,8.8,8.6,,7.7
+R0166,46,female,higher,high,capital,student,4.5,7.1,youtube,6.1,6.9,3.5,4.0,,6.5,4.6,5.8,3.2,,5.7
+R0167,46,female,secondary,medium,small_town,self_employed,10,5.4,relatives,3.6,5.1,6.5,6.6,,,3.6,6.7,6.5,"5,0",-1
+R0168,39,female,secondary,low,village,unemployed,8.4,8.0,telegram,3.5,6.2,7.7,,7.6,8.6,8.3,10,7.8,5.6,7.3
+R0169,37,female,higher,high,city,retired,6.8,6.5,social_media,8.0,6.5,7.0,6.5,3.3,,,,5.2,5.2,5.7
+R0170,30,female,higher,medium,capital,retired,4.7,8.0,social_media,5.3,5.6,"5,0",6.0,,8.0,6.2,,4.7,4.6,6.0
+R0171,,female,secondary,low,village,student,8.5,7.1,news_sites,0.2,6.6,9.4,6.1,7.3,6.1,8.6,9.0,8.6,8.7,7.6
+R0172,62,female,secondary,low,village,retired,7.3,5.8,church_community,4.6,4.5,нет ответа,5.5,8.4,5.4,4.6,5.7,4.6,4.2,7.0
+R0173,41,male,,low,small_town,retired,6.1,8.2,news_sites,3.1,8.3,6.4,4.9,8.3,7.7,9.0,7.5,7.0,6.4,8.7
+R0174,unknown,male,vocational,medium,small_town,student,2.2,3.1,news_sites,7.4,0,0.3,0.3,1.7,1.4,1.4,1.6,1.1,затрудняюсь,3.4
+R0175,26,male,higher,high,city,student,0.9,очень интересуюсь,social_media,5.0,4.0,2.9,2.8,3.8,6.8,5.3,6.1,5.9,6.3,5.8
+R0176,~35,female,higher,medium,capital,self_employed,0,7.1,social_media,6.3,,4.3,3.5,,2.8,1.3,3.0,5.8,4.7,2.8
+R0177,41,female,higher,medium,capital,self_employed,3.0,5.9,social_media,3.9,6.5,2.9,4.7,2.6,7.0,3.7,3.5,3.9,6.9,5.0
+R0178,49,male,secondary,low,small_town,retired,6.7,5.6,telegram,4.3,6.8,7.1,6.7,10,7.4,,7.4,7.9,9.1,6.9
+R0179,22,female,higher,high,city,self_employed,3.7,5.2,youtube,5.5,3.9,6.0,5.9,4.8,затрудняюсь,6.2,4.7,5.8,5.9,4.2
+R0180,57,male,secondary,medium,small_town,self_employed,0,5.6,telegram,5.8,3.6,1.3,1.4,4.3,,2.2,1.7,2.4,,1.4
+R0181,33,male,higher,medium,capital,unemployed,1.5,7.7,telegram,7.1,2.3,2.3,3.1,2.1,2.0,0.7,3.4,5.9,5.8,2.3
+R0182,32,male,higher,high,capital,employed,2.3,7.5,independent_media,7.0,1.4,2.3,3.8,3.6,1.6,3.9,2.6,3.8,3.7,2.9
+R0183,,male,secondary,medium,village,student,7.4,4.6,tv,1.1,4.8,8.0,,9.3,нет ответа,5.4,5.7,7.3,6.0,3.1
+R0184,26,female,higher,medium,city,employed,2.0,9.1,telegram,6.8,2.2,,4.6,2.1,1.4,3.7,2.1,3.6,4.8,5.9
+R0185,61,male,vocational,medium,village,employed,9.6,5.8,news_sites,4.1,8.7,7.3,7.2,7.6,,8.0,8.1,8.9,6.8,9.2
+R0186,40,female,higher,medium,city,student,5.0,5,social_media,7.1,5.0,-1,4.7,3.3,5.7,4.5,4.5,3.8,7.2,6.3
+R0187,48,male,vocational,medium,small_town,employed,9.9,7.0,news_sites,1.1,7.7,6.8,8.5,8.6,8.2,6.7,7.2,7.0,5.6,9.2
+R0188,61,male,Высшее,medium,village,self_employed,8.4,5.9,church_community,0,-1,3.5,5.7,8.3,3.5,4.7,нет ответа,4.8,,2.5
+R0189,53,female,vocational,medium,small_town,self_employed,6.6,3.2,news_sites,2.7,6.3,7.9,10,9.4,затрудняюсь,9.3,5.4,7.3,8.1,
+R0190,65,female,secondary,medium,small_town,self_employed,10,2.9,relatives,2.3,3.9,5.4,4.2,6.9,5.4,5.9,6.8,6.1,5.5,6.0
+R0191,30,male,higher,high,city,retired,2.2,6.3,youtube,5.0,2.2,1.9,3.7,3.3,2.4,3.3,1.2,3.5,4.8,4.8
+R0192,,male,higher,medium,city,self_employed,2.1,0,news_sites,8.8,2.9,3.8,0.9,0.6,2.7,,1.2,1.8,3.1,1.5
+R0193,26,female,higher,medium,city,self_employed,2.3,3.8,social_media,6.2,3.7,1.4,4.8,5.0,0.9,1.4,0.8,,,
+R0194,40,female,higher,medium,small_town,employed,2.2,3.4,news_sites,5.4,2.1,0.7,0.9,0.9,2.5,0.8,3.1,3.0,2.4,2.7
+R0195,35,female,vocational,low,city,employed,4.8,3.2,tv,6.7,1.2,,3.0,0.7,3.4,2.5,0.9,2.1,1.1,2.3
+R0196,69,male,vocational,,village,student,8.8,2.7,relatives,1.8,3.5,4.3,4.8,8.2,5.3,4.8,5.6,7.4,5.8,5.1
+R0197,62,male,secondary,medium,village,employed,6.6,5.1,church_community,0.8,4.9,-1,5.4,8.3,6.0,5.6,нет ответа,5.1,3.4,5.1
+R0198,77,female,vocational,low,village,unemployed,8.1,4.2,church_community,2.9,3.4,5.2,4.0,6.6,3.8,6.7,5.8,5.2,"5,0",нет ответа
+R0199,29,male,higher,medium,capital,unemployed,4.1,9.0,independent_media,5.1,,8.2,,4.6,7.7,5.2,3.7,5.1,затрудняюсь,5.2
+R0200,43,female,Высшее,low,village,self_employed,7.4,6.0,news_sites,0,6.5,5.3,8.5,7.4,6.9,8.8,7.8,6.8,6.9,5.5
+R0201,25,female,higher,high,city,retired,4.1,5.8,telegram,3.9,2.2,2.6,3.4,3.5,,3.4,3.6,0.9,5.1,6.0
+R0202,31,male,higher,medium,capital,self_employed,3.8,7.2,telegram,5.9,2.1,1.3,2.2,1.4,2.6,,"5,0",3.9,0.9,3.9
+R0203,51,female,higher ,low,village,self_employed,1.1,6.4,news_sites,8.1,2.1,1.7,1.2,3.9,2.6,0.4,2.8,3.6,2.5,2.7
+R0204,30,female,higher,medium,capital,self_employed,4.0,7.3,independent_media,10,4.3,6.3,5.7,6.1,5.4,,4.2,11,7.0,6.4
+R0205,36,male,higher,high,city,self_employed,3.4,7.9,social_media,4.1,3.2,2.2,0,2.7,3.7,,3.3,1.6,3.9,5.7
+R0206,44,male,secondary,medium,small_town,employed,10,3.0,relatives,3.0,4.3,6.5,5.7,6.8,4.0,5.9,,3.8,3.8,4.5
+R0207,66,female,vocational,medium,village,retired,8.8,3.0,tv,1.3,6.5,4.0,6.4,7.3,,4.5,5.7,-1,11,6.2
+R0208,54,female,vocational,medium,small_town,unemployed,7.2,2.7,tv,2.3,5.4,5.5,5.1,6.0,6.6,4.6,5.9,5.6,5.6,5.6
+R0209,~35,female,higher,low,city,student,2.1,3.4,news_sites,6.6,1.5,нет ответа,2.2,3.5,4.0,3.4,3.4,2.9,4.0,1.8
+R0210,40,female,higher,medium,city,unemployed,2.5,5.4,social_media,5.3,1.2,,3.3,затрудняюсь,0.8,3.2,2.6,4.1,4.3,затрудняюсь
+R0211,62,female,vocational,low,small_town,retired,5.2,7.4,tv,2.4,7.8,5.5,5.8,7.2,6.3,7.4,,6.7,7.6,9.5
+R0212,,male,vocational,low,small_town,student,8.1,3.2,relatives,0.8,3.3,6.5,,8.7,"5,0",4.0,5.1,7.0,5.4,5.5
+R0213,45,male,vocational,low,small_town,retired,7.3,5.6,telegram,1.8,8.4,7.7,,9.4,5.8,7.6,7.5,7.3,затрудняюсь,
+R0214,51,female,secondary,medium,village,retired,8.8,6.2,telegram,2.2,5.2,,7.7,10,,9.5,9.1,8.6,7.9,8.8
+R0215,48,male,higher ,высокий,small_town,retired,1.9,3.3,tv,6.2,2.4,1.2,3.9,3.0,2.1,,1.6,3.2,3.3,2.4
+R0216,55,male,vocational,medium,small_town,self_employed,6.1,3.5,social_media,3.0,10,5.9,7.3,8.1,,6.1,затрудняюсь,7.0,8.0,10
+R0217,34,female,higher,medium,capital,student,1.2,7.6,telegram,4.6,3.9,5.3,4.7,затрудняюсь,7.3,5.9,4.1,6.8,5.5,7.4
+R0218,36,male,vocational,medium,small_town,unemployed,2.0,3.9,news_sites,7.1,1.5,0,1.8,1.1,1.6,1.0,4.6,3.8,2.9,1.9
+R0219,34,female,higher,high,capital,employed,2.9,9.6,telegram,7.3,5.5,4.7,5.8,3.7,6.5,4.4,2.2,4.2,5.1,4.5
+R0220,unknown,male,higher,medium,capital,employed,4.8,5.7,independent_media,6.4,2.6,4.2,4.2,4.9,6.4,2.1,4.3,5.5,6.8,5.6
+R0221,46,male,СРЕДНЕЕ,низкий,city,self_employed,2.1,2.8,telegram,6.9,0.4,1.2,2.5,0,0.8,11,1.3,1.4,5.0,3.9
+R0222,41,female,vocational,medium,small_town,student,8.8,2.5,church_community,3.8,,6.1,4.2,7.5,3.0,4.7,4.5,6.3,5.3,5.3
+R0223,52,male,vocational,medium,village,self_employed,7.7,6.1,social_media,4.4,8.9,6.9,6.2,7.7,8.1,8.3,8.1,8.4,8.3,7.0
+R0224,27,male,higher ,100000+,capital,self_employed,4.4,3.9,telegram,7.0,2.1,2.3,3.5,1.1,3.3,3.0,2.9,2.6,4.9,3.1
+R0225,47,male,higher,medium,city,student,1.5,2.6,telegram,6.9,0.9,3.4,3.6,3.4,5.6,1.6,1.7,,4.4,3.3
+R0226,38,female,higher,high,capital,employed,4.5,6.5,youtube,7.0,5.3,3.8,5.6,5.4,5.6,3.6,5.8,-1,5.9,6.6
+R0227,26,male,higher,high,capital,student,1.2,низкий,telegram,8.2,,2.2,2.4,,3.4,1.2,0.3,4.7,4.6,6.0
+R0228,52,male,secondary,medium,village,employed,7.0,4.3,social_media,5.6,7.4,7.7,8.0,9.8,7.4,9.0,7.5,9.0,7.5,6.9
+R0229,45,male,higher,medium,city,student,3.8,8.5,independent_media,8.4,6.9,5.8,6.4,4.4,6.7,6.6,3.0,3.2,8.3,5.5
+R0230,59,male,высшее,средний,village,self_employed,10,5.5,church_community,6.7,5.5,5.2,5.3,9.3,4.3,5.4,5.0,6.2,4.3,6.6
+R0231,40,male,higher,high,city,unemployed,2.6,8.1,independent_media,6.3,4.3,1.8,4.7,3.3,4.5,2.4,2.2,3.1,,
+R0232,50,male,secondary,low,village,unemployed,1.6,3.5,telegram,6.1,1.1,3.5,2.0,1.8,,,,4.8,3.5,
+R0233,63,female,secondary,low,small_town,retired,8.7,5.5,church_community,2.2,7.6,4.3,6.2,7.4,,4.7,6.1,,4.6,4.7
+R0234,58,male,высшее,low,small_town,self_employed,9.8,2.3,church_community,2.5,4.8,4.7,4.3,8.7,-1,нет ответа,2.6,7.0,7.9,4.0
+R0235,не знаю,male,higher ,medium,capital,unemployed,2.0,5.8,social_media,6.8,3.9,2.1,4.0,1.1,,,0.6,5.5,3.1,
+R0236,57,male,higher ,medium,village,self_employed,8.6,2.8,church_community,2.3,,5.6,,4.7,11,6.5,6.8,3.9,5.1,6.0
+R0237,41,male,higher,high,city,unemployed,1.8,9.1,youtube,8.6,2.1,3.6,5.0,2.9,4.9,1.3,3.2,3.3,3.6,5.8
+R0238,41,male,higher,high,capital,employed,5.4,6.3,youtube,5.7,4.4,6.0,5.5,1.7,5.4,4.5,6.6,,нет ответа,7.4
+R0239,25,female,higher,medium,city,self_employed,4.9,7.2,independent_media,6.7,4.3,3.0,1.5,2.7,1.8,1.9,3.2,5.4,3.2,11
+R0240,80,female,secondary,low,village,self_employed,9.0,5.6,tv,3.0,6.4,3.9,затрудняюсь,6.9,5.2,5.1,4.6,5.7,-1,3.8
+R0241,20,male,higher,high,city,employed,2.3,8.0,social_media,4.4,6.1,3.4,5.4,3.9,-1,5.3,5.9,4.4,5.2,
+R0242,67,male,vocational,low,village,unemployed,8.1,6.5,social_media,1.9,9.1,6.9,5.7,8.4,4.8,7.6,8.3,7.0,7.4,8.4
+R0243,32,male,vocational,low,small_town,student,8.0,4.2,telegram,5.5,8.4,7.7,7.2,10,6.5,,7.5,7.7,7.2,6.6
+R0244,32,male,высшее,high,capital,retired,3.4,10,youtube,4.4,3.5,5.4,6.4,3.4,5.9,7.0,-1,6.2,6.4,4.8
+R0245,29,male,higher,high,city,self_employed,5.1,7.7,social_media,6.3,3.6,3.6,4.1,3.8,5.0,2.9,4.3,3.3,5.8,
+R0246,25,female,higher,100000+,capital,self_employed,2.8,9.1,youtube,8.6,4.0,2.2,5.1,2.9,2.1,2.8,4.5,2.8,2.3,
+R0247,,male,secondary,medium,village,retired,5.8,5.4,tv,1.0,7.5,7.9,9.0,6.4,,9.8,9.2,8.8,7.6,7.3
+R0248,30,male,higher,high,capital,unemployed,2.9,7.1,telegram,7.6,5.1,5.9,7.5,6.3,-1,4.1,2.8,4.8,5.5,8.5
+R0249,не знаю,female,higher,high,city,self_employed,3.2,10,telegram,6.6,5.5,5.4,11,4.6,5.7,3.4,5.3,затрудняюсь,5.1,5.0
+R0250,,male,higher,medium,city,retired,1.7,9.0,social_media,6.7,2.3,5.7,,6.3,6.9,5.4,5.4,7.6,4.7,7.3
+R0251,,male,higher,high,capital,self_employed,2.8,6.8,youtube,8.2,1.7,2.8,3.6,2.1,2.5,2.6,2.4,5.0,затрудняюсь,3.7
+R0252,не знаю,male,higher,medium,capital,retired,4.1,5.8,youtube,6.1,3.7,4.5,3.6,0.8,3.2,2.3,1.9,3.1,5.5,4.5
+R0253,22,female,higher,high,city,employed,3.8,7.3,telegram,7.6,3.0,1.1,2.7,3.0,1.9,1.9,3.5,6.1,3.7,6.2
+R0254,40 лет,female,высшее,medium,capital,self_employed,2.1,8.1,telegram,5.4,6.7,5.2,5.8,,затрудняюсь,5.5,,5.9,4.6,3.9
+R0255,25,male,higher,medium,city,unemployed,3.2,4.5,social_media,9.3,5.2,6.3,3.4,,3.1,2.9,2.6,2.3,-1,
+R0256,45,female,vocational,medium,village,unemployed,6.4,3.3,news_sites,4.4,7.1,8.2,6.4,7.4,7.5,6.9,6.4,7.6,6.5,7.3
+R0257,unknown,male,higher,medium,village,employed,1.4,5.4,social_media,9.2,,1.9,,1.6,0.5,2.0,,2.5,1.9,1.0
+R0258,37,male,higher,high,capital,unemployed,3.2,6.9,independent_media,4.9,,,5.5,,2.7,2.2,5.0,11,4.6,4.5
+R0259,47,female,vocational,low,city,unemployed,0.5,6.2,social_media,8.5,2.5,2.5,2.7,1.7,3.0,2.2,1.1,2.2,,3.3
+R0260,28,male,higher,medium,city,unemployed,1.4,7.9,social_media,6.3,2.9,1.7,2.4,3.9,2.8,2.1,0.8,2.6,5.3,4.0
+R0261,43,female,higher,high,city,retired,4.1,7.2,independent_media,4.4,6.7,7.1,7.9,4.5,5.3,5.8,7.0,,-1,6.4
+R0262,69,female,vocational,medium,small_town,employed,8.5,4.2,relatives,4.8,5.6,3.3,5.1,6.2,5.3,6.3,5.0,4.6,3.6,
+R0263,46,male,higher,medium,small_town,self_employed,2.2,3.7,tv,5.8,11,1.9,4.2,1.2,3.9,0.1,1.4,1.2,5.0,4.2
+R0264,38,male,secondary,medium,village,student,5.2,2.4,news_sites,3.8,8.5,7.1,5.3,,7.1,6.5,7.8,8.0,7.8,нет ответа
+R0265,49,female,higher,high,city,retired,4.0,8.1,social_media,6.6,,4.2,нет ответа,,3.2,4.5,4.4,2.7,4.8,4.5
+R0266,57,female,secondary,low,village,retired,10,4.1,relatives,5.1,4.0,4.6,6.6,7.3,2.8,6.2,5.7,,5.2,5.3
+R0267,47,female,vocational,medium,small_town,employed,0.8,9.0,tv,3.9,,3.6,1.4,3.8,2.5,,нет ответа,4.1,4.3,2.2
+R0268,28,female,higher,medium,capital,self_employed,3.2,7.7,youtube,7.6,2.5,2.9,2.7,2.4,0.7,"5,0",0,4.9,4.8,3.8
+R0269,38,female,higher,medium,city,employed,3.8,7.6,telegram,3.9,2.6,5.7,7.0,4.8,7.5,нет ответа,6.2,затрудняюсь,6.3,3.9
+R0270,34,male,secondary,low,small_town,employed,6.2,6.3,news_sites,1.3,6.1,10,7.0,8.1,8.1,,7.7,6.0,7.3,8.1
+R0271,37,male,vocational,medium,small_town,self_employed,8.5,8.2,news_sites,4.9,7.6,7.4,7.5,"5,0",7.2,8.1,6.1,5.6,5.7,8.7
+R0272,31,female,higher,high,city,self_employed,2.8,7.5,youtube,5.6,4.9,3.6,7.1,5.5,6.6,6.4,4.5,4.9,9.2,5.4
+R0273,79,male,vocational,low,small_town,employed,6.0,,church_community,5.3,6.8,3.1,4.6,7.8,5.3,5.1,-1,5.9,5.3,7.0
+R0274,35,male,higher,low,city,employed,2.4,3.2,telegram,7.2,1.5,0.2,2.2,2.6,1.9,нет ответа,1.9,1.6,4.9,3.7
+R0275,34,female,higher,medium,city,retired,2.8,6.0,news_sites,10,2.3,2.8,1.8,2.1,1.8,2.4,1.5,2.9,2.4,2.2
+R0276,40,female,secondary,low,small_town,unemployed,7.8,7.4,telegram,1.8,9.6,8.8,3.7,8.7,5.1,6.4,7.2,-1,7.5,6.7
+R0277,18,male,higher,high,city,employed,1.5,9.5,telegram,6.5,1.8,3.4,4.4,1.0,4.0,3.6,4.5,4.7,4.0,3.1
+R0278,47,male,Высшее,low,village,self_employed,8.2,4.9,tv,0,8.9,7.4,8.8,9.8,8.0,9.8,,6.3,9.3,7.6
+R0279,27,female,higher,средний,city,employed,1.3,6.1,telegram,5.6,0.3,2.7,3.4,3.0,1.9,4.6,4.8,4.0,3.3,2.7
+R0280,58,female,secondary,low,small_town,unemployed,8.2,5.9,church_community,0.6,5.4,4.2,6.4,7.0,4.5,5.5,4.4,6.2,3.0,5.3
+R0281,18,female,higher,100000+,city,self_employed,2.3,8.4,telegram,5.5,2.3,3.4,4.2,2.6,3.2,,4.1,4.2,5.2,затрудняюсь
+R0282,,male,vocational,low,village,retired,8.5,5.8,telegram,2.6,9.8,8.5,7.9,10,6.2,6.6,6.6,9.0,,9.0
+R0283,39,female,higher,high,city,student,2.4,8.0,independent_media,7.5,5.2,4.8,4.4,5.4,8.4,6.7,4.1,затрудняюсь,8.2,5.3
+R0284,31,male,higher,medium,capital,unemployed,3.0,8.6,youtube,6.8,5.7,7.0,3.5,1.4,затрудняюсь,5.3,5.8,5.0,6.1,5.4
+R0285,,female,secondary,low,village,unemployed,0,5.2,social_media,6.9,0.8,,5.8,,1.8,,0,1.6,0.9,3.3
+R0286,37,male,higher,medium,capital,unemployed,3.2,8.7,telegram,4.3,4.4,6.7,5.7,,7.4,3.2,5.4,5.7,7.0,3.7
+R0287,53,female,vocational,low,village,student,2.0,2.0,news_sites,8.7,1.0,2.6,2.4,3.0,,-1,,3.6,0,
+R0288,30,female,higher,medium,city,self_employed,5.9,8.2,independent_media,7.8,8.0,6.4,5.2,3.8,,5.7,3.0,6.0,5.4,3.2
+R0289,~35,female,higher ,low,village,retired,8.7,4.2,tv,2.3,7.8,6.9,7.1,10,6.6,7.1,7.1,6.7,11,10.0
+R0290,76,female,secondary,medium,small_town,unemployed,9.3,3.2,church_community,3.0,3.5,5.6,6.4,8.8,2.8,4.2,5.5,5.7,"5,0",7.5
+R0291,57,female,vocational,medium,village,student,8.4,2.3,telegram,2.3,7.7,6.8,9.3,9.5,4.7,6.9,,6.0,"5,0",9.3
+R0292,43,male,СРЕДНЕЕ,medium,capital,student,4.6,8.1,youtube,4.2,5.8,5.6,затрудняюсь,,8.3,4.2,5.9,3.9,4.4,4.9
+R0293,41,male,higher,medium,city,retired,4.5,6.5,youtube,8.0,6.2,2.9,3.5,,,5.9,6.5,5.6,6.3,7.5
+R0294,,male,secondary,low,small_town,employed,8.2,7.5,news_sites,3.2,8.2,7.8,8.0,7.0,7.6,,7.6,8.0,6.6,5.9
+R0295,,male,higher,high,city,employed,3.2,9.3,independent_media,8.1,6.3,4.8,,5.5,6.9,3.4,3.8,5.0,5.7,5.6
+R0296,56,male,secondary,medium,village,student,8.5,5.5,tv,2.0,затрудняюсь,8.6,,9.0,7.1,8.2,8.2,7.5,8.1,8.0
+R0297,30,male,higher,high,capital,employed,2.0,6.6,independent_media,7.1,4.3,3.1,5.4,5.5,8.3,4.2,5.9,3.2,6.8,3.0
+R0298,42,male,higher ,high,city,employed,3.0,8.0,telegram,8.0,2.8,0.4,4.3,3.7,3.2,3.6,3.5,2.7,4.5,5.5
+R0299,не знаю,female,vocational,medium,small_town,unemployed,6.7,8.5,church_community,0.9,4.9,7.3,6.0,8.4,3.2,5.3,5.7,5.7,5.7,5.4
+R0300,42,female,higher,high,city,employed,3.4,6.8,social_media,4.2,затрудняюсь,4.4,4.5,3.1,6.9,6.3,6.2,4.0,6.2,5.6
+R0301,37,female,,high,capital,employed,2.1,9.0,independent_media,7.1,3.4,2.4,2.8,затрудняюсь,1.3,4.1,1.5,3.1,3.0,3.7
+R0302,26,male,higher,high,capital,unemployed,2.5,9.1,independent_media,6.3,3.0,1.9,5.2,"5,0",3.7,3.6,,,нет ответа,2.5
+R0303,18,female,higher,medium,city,self_employed,4.6,7.2,telegram,8.2,3.3,2.7,3.3,3.7,4.0,2.9,0.5,4.3,2.0,2.6
+R0304,не знаю,female,higher,high,capital,unemployed,1.2,8.5,youtube,7.8,2.2,"5,0",3.8,1.6,2.0,2.0,1.5,,5.6,2.5
+R0305,30,male,vocational,medium,city,unemployed,2.0,3.9,tv,6.4,1.0,1.3,,,1.4,2.2,3.7,3.6,1.6,2.6
+R0306,~35,female,higher,medium,city,unemployed,4.8,9.1,youtube,4.2,,3.3,6.1,3.9,5.6,3.5,нет ответа,3.1,7.7,4.4
+R0307,57,male,secondary,,village,retired,8.9,4.6,tv,5.9,6.1,5.9,7.5,9.4,8.0,9.1,7.7,,7.8,11
+R0308,30,female,higher,medium,city,self_employed,5.0,7.7,independent_media,6.3,4.8,4.6,7.1,1.8,6.8,4.3,,4.8,4.0,3.8
+R0309,~35,male,vocational,low,city,employed,2.9,2.3,tv,6.2,0,,5.2,1.0,11,4.2,1.7,3.2,-1,1.6
+R0310,43,male,vocational,low,village,employed,10,6.1,relatives,6.5,3.3,"5,0",6.7,8.3,,3.8,3.1,нет ответа,5.3,6.3
+R0311,40,female,higher,medium,city,employed,4.8,6.8,youtube,3.1,5.2,6.4,4.0,затрудняюсь,8.5,4.2,4.3,,5.8,5.3
+R0312,67,female,secondary,low,small_town,self_employed,0.9,4.5,news_sites,6.3,0.1,0,-1,0.7,4.8,2.2,3.0,0.0,1.4,2.8
+R0313,35,male,secondary,medium,village,employed,0,2.7,social_media,9.0,,1.9,4.2,,0.9,0.2,2.5,3.5,1.9,1.8
+R0314,60,male,vocational,low,village,retired,8.8,5,telegram,2.4,6.7,,7.8,7.6,,8.0,9.7,5.6,8.2,7.0
+R0315,57,male,СРЕДНЕЕ,100000+,city,student,1.3,3.6,news_sites,6.1,0.6,0.7,4.4,,3.1,3.1,,2.7,3.0,0
+R0316,31,male,secondary,medium,small_town,retired,2.2,2.7,telegram,8.3,"5,0",0,2.2,,1.3,"5,0",2.3,3.4,2.5,4.3
+R0317,27,female,secondary,low,small_town,self_employed,3.6,6.7,news_sites,3.8,1.1,0.1,2.1,0.0,2.4,3.1,3.6,3.0,2.8,11
+R0318,не знаю,male,secondary,medium,village,unemployed,0.9,0.9,social_media,10,3.5,3.7,3.3,,3.1,2.9,1.0,3.7,4.2,3.6
+R0319,40 лет,male,higher,high,capital,retired,3.9,6.5,independent_media,10,1.6,2.8,4.7,4.4,,3.0,0.2,11,3.6,3.2
+R0320,60,female,vocational,medium,village,retired,7.8,8.2,news_sites,5.4,8.7,7.9,7.2,7.1,4.7,7.7,8.0,11,9.6,8.9
+R0321,60,female,secondary,medium,small_town,retired,8.9,6.8,news_sites,2.4,6.5,5.4,9.4,8.7,6.5,6.5,5.1,6.0,8.0,7.0
+R0322,61,female,vocational,medium,village,employed,5.8,3.8,social_media,0,,6.0,9.4,,8.6,9.3,7.9,6.7,,5.7
+R0323,54,female,secondary,low,small_town,employed,8.6,5.3,relatives,2.6,5.5,4.3,5.3,6.1,11,6.3,3.3,6.2,затрудняюсь,7.0
+R0324,41,male,vocational,low,village,retired,5.4,5.6,tv,5.3,7.7,5.4,,7.6,6.7,,6.9,8.7,7.9,9.4
+R0325,36,male,vocational,low,village,employed,7.6,7.2,telegram,1.9,9.4,7.4,7.3,9.3,5.6,,5.1,6.8,6.2,7.5
+R0326,18,female,higher,high,city,unemployed,3.3,9.6,social_media,7.0,3.2,3.6,3.3,затрудняюсь,3.6,2.1,1.7,,3.6,
+R0327,46,male,higher,medium,city,unemployed,2.3,7.0,social_media,9.2,2.8,2.9,4.2,3.2,1.1,,4.9,,3.3,2.9
+R0328,,female,vocational,low,village,self_employed,8.7,5.0,tv,2.6,5.0,4.6,6.7,8.0,5.4,6.0,6.6,3.3,4.8,5.2
+R0329,40 лет,male,,medium,capital,retired,4.7,4.9,youtube,6.5,5.7,6.7,5.4,4.0,8.7,,3.5,1.9,7.0,
+R0330,49,female,vocational,medium,small_town,self_employed,8.5,3.9,relatives,0.5,3.9,4.6,5.1,9.5,,4.9,4.1,4.1,4.1,5.7
+R0331,50,female,secondary,medium,village,unemployed,6.1,7.2,news_sites,0.9,8.3,8.3,6.9,5.4,7.9,6.0,7.4,5.5,8.3,5.4
+R0332,,female,secondary,средний,village,self_employed,10,3.8,relatives,2.0,6.6,4.8,5.4,9.3,6.0,5.3,5.2,7.1,6.4,7.4
+R0333,61,male,secondary,low,village,retired,7.8,4.2,relatives,4.0,5.5,3.3,2.9,6.9,6.4,3.4,4.9,5.0,8.1,6.2
+R0334,48,male,higher,medium,city,self_employed,3.1,5.7,independent_media,3.4,5.8,6.0,3.9,4.8,6.9,4.7,4.5,4.3,7.4,7.0
+R0335,19,male,higher,high,capital,unemployed,3.9,7.7,social_media,7.9,1.8,4.3,4.9,4.3,2.1,3.2,3.2,2.5,3.3,4.9
+R0336,44,male,СРЕДНЕЕ,low,city,unemployed,1.0,4.5,social_media,6.9,,3.0,1.5,2.4,,2.3,-1,3.9,5.9,2.1
+R0337,51,female,higher,high,capital,student,1.1,9.0,youtube,6.0,4.8,,5.6,5.7,7.4,3.5,4.4,2.8,6.1,4.5
+R0338,51,female,vocational,medium,village,self_employed,7.8,7.4,social_media,4.2,7.6,6.9,9.7,8.8,нет ответа,7.1,7.9,5.7,,7.6
+R0339,41,female,secondary,medium,small_town,retired,8.8,5.1,news_sites,5.7,7.1,8.3,7.6,6.8,6.4,4.8,6.4,5.6,7.7,8.6
+R0340,,male,higher,medium,city,student,2.0,6.8,independent_media,5.8,4.6,5.4,4.1,4.9,8.1,5.9,нет ответа,-1,7.5,6.0
+R0341,,female,higher,high,capital,retired,2.0,6.9,youtube,4.9,3.3,3.4,3.5,2.1,2.2,1.4,4.3,4.3,2.4,4.5
+R0342,19,female,secondary,low,small_town,unemployed,4.5,3.5,tv,9.1,0,4.5,2.1,3.2,2.6,1.1,1.4,2.4,4.6,1.0
+R0343,58,male,vocational,medium,small_town,retired,6.1,4.5,news_sites,3.2,9.3,6.4,5.7,8.7,5.4,"5,0",6.3,,6.4,8.0
+R0344,30,female,vocational,low,small_town,student,4.3,0.2,news_sites,6.0,1.6,0.1,3.9,0.5,0.5,1.7,,1.1,3.7,3.7
+R0345,41,male,secondary,low,small_town,employed,6.3,4.8,tv,1.2,7.5,8.4,8.7,,6.6,7.4,6.6,7.4,6.4,6.9
+R0346,36,male,higher,medium,small_town,student,2.9,7.4,telegram,9.7,1.6,2.5,2.7,,4.1,1.2,11,3.7,,4.3
+R0347,,female,higher,high,city,employed,3.2,7.8,youtube,9.4,0.9,3.0,3.3,3.1,4.1,3.3,1.6,4.5,3.7,4.7
+R0348,36,male,secondary,low,small_town,unemployed,5.5,3.4,telegram,7.5,1.9,1.1,1.9,1.7,2.5,11,3.2,2.2,4.7,3.2
+R0349,27,male,secondary,low,small_town,student,0.9,1.6,news_sites,5.2,4.1,1.8,,нет ответа,2.3,3.3,2.2,,,3.6
+R0350,,female,secondary,высокий,village,student,0,1.1,news_sites,3.5,1.5,,2.2,2.6,3.4,11,3.2,2.3,4.1,1.8
+R0351,60,female,высшее,medium,small_town,unemployed,7.5,8.6,news_sites,3.6,7.1,6.6,8.5,6.3,6.5,,7.8,5.8,8.9,7.7
+R0352,32,male,vocational,medium,city,employed,2.5,4.8,telegram,4.9,1.9,,2.0,2.6,4.0,1.5,2.8,3.4,3.1,1.5
+R0353,,male,higher,low,city,unemployed,1.6,4.3,social_media,7.5,4.0,0.8,4.0,0.6,2.0,4.0,4.8,3.1,2.6,1.1
+R0354,34,female,higher,high,capital,retired,3.5,7.5,social_media,8.4,3.8,5.2,,4.8,9.6,5.1,3.3,5.0,5.1,
+R0355,55,male,higher,medium,city,self_employed,0,низкий,tv,8.5,1.4,1.4,0.4,2.2,1.0,0.8,1.2,3.4,4.0,3.2
+R0356,37,male,higher,high,city,retired,3.2,6.5,telegram,6.4,3.9,2.3,5.1,1.5,"5,0",2.4,2.9,3.3,,3.4
+R0357,,female,vocational,medium,village,self_employed,7.6,7.5,tv,0.8,6.3,8.0,6.1,9.1,,8.6,7.5,7.4,6.0,7.4
+R0358,71,male,secondary,low,village,retired,7.7,3.7,telegram,3.3,7.7,9.7,8.6,,4.2,8.8,7.6,6.6,9.2,
+R0359,49,female,secondary,medium,small_town,self_employed,8.6,3.0,tv,2.9,6.9,,8.4,10,7.2,6.5,6.7,-1,9.2,7.4
+R0360,18,female,higher,high,city,employed,1.2,4.6,telegram,7.5,0.2,3.0,2.5,1.3,затрудняюсь,,0.8,-1,5.3,
+R0361,18,male,higher,medium,city,student,4.2,7.8,independent_media,6.9,1.3,3.5,4.7,2.1,3.7,2.7,2.6,4.5,нет ответа,4.4
+R0362,41,male,vocational,low,city,self_employed,3.1,2.0,tv,9.2,1.4,2.5,1.5,2.2,1.9,2.2,0,2.2,1.7,затрудняюсь
+R0363,,male,higher,medium,capital,student,5.4,,youtube,7.5,7.0,4.2,3.2,3.1,,5.0,4.3,6.9,-1,
+R0364,46,male,vocational,low,village,unemployed,8.1,1.9,church_community,4.8,4.3,6.3,6.1,9.5,3.5,5.1,6.6,4.9,3.8,4.5
+R0365,30,male,higher,medium,capital,self_employed,2.9,6.7,youtube,9.2,6.3,,4.6,,8.1,5.0,3.4,6.5,4.3,5.6
+R0366,22,female,higher,high,capital,employed,3.1,7.6,telegram,7.8,2.6,3.3,4.5,1.5,1.6,1.1,3.3,3.5,4.7,
+R0367,,female,vocational,medium,small_town,unemployed,8.6,6.0,social_media,2.9,7.4,8.7,затрудняюсь,8.3,7.9,5.8,9.3,7.7,10,7.4
+R0368,43,male,vocational,low,village,unemployed,4.3,5,news_sites,4.3,1.5,2.2,3.3,нет ответа,3.6,2.2,0.4,3.5,3.2,2.7
+R0369,33,female,higher ,medium,small_town,self_employed,4.2,1.9,news_sites,8.4,1.9,0,2.1,3.4,2.1,1.6,3.8,5.1,4.9,2.5
+R0370,44,female,higher,medium,capital,employed,2.7,6.9,telegram,5.7,3.7,,4.5,3.5,7.9,6.8,6.2,7.2,5.7,5.0
+R0371,63,male,secondary,low,small_town,retired,6.8,7.5,telegram,3.7,6.4,9.9,4.8,10,затрудняюсь,8.5,7.5,,8.3,7.1
+R0372,unknown,female,secondary,medium,village,self_employed,4.4,1.6,social_media,7.1,2.9,5.3,0.5,2.6,1.7,1.1,1.0,4.0,1.3,2.7
+R0373,67,female,vocational,low,village,unemployed,8.5,7.1,news_sites,0.0,7.6,10,7.5,7.1,7.6,7.2,6.5,7.1,8.4,
+R0374,38,female,higher,low,village,self_employed,4.0,5.2,tv,6.2,2.3,1.8,4.2,3.2,1.8,2.9,1.7,4.0,2.8,2.7
+R0375,33,female,higher,high,city,employed,2.3,7.8,youtube,8.6,4.3,7.0,4.8,4.3,6.1,4.0,4.9,5.0,6.9,3.6
+R0376,,female,secondary,low,small_town,employed,7.6,5.7,social_media,2.8,8.2,8.5,нет ответа,8.7,6.6,6.9,6.8,5.4,8.2,6.0
+R0377,41,female,higher,низкий,city,employed,2.8,8.2,youtube,3.0,4.6,5.8,11,,,5.1,5.8,6.9,6.4,7.6
+R0378,36,male,higher,high,city,student,2.9,6.9,youtube,8.0,6.3,4.7,4.4,4.7,7.8,5.0,6.0,5.4,6.7,5.8
+R0379,27,female,higher,medium,city,retired,1.9,6.5,telegram,8.9,2.4,0.8,5.1,2.0,2.9,3.3,2.0,5.2,2.3,
+R0380,,female,,medium,capital,employed,4.2,6.3,social_media,4.5,3.2,5.1,3.3,4.3,7.2,5.2,,4.6,,6.5
+R0381,34,female,higher,medium,city,retired,3.1,7.2,social_media,7.2,2.8,1.8,3.4,4.4,3.0,1.3,4.5,затрудняюсь,4.3,4.0
+R0382,36,male,higher,low,village,self_employed,3.0,2.8,social_media,6.1,2.5,3.3,,11,2.8,1.6,4.5,2.5,3.8,
+R0383,60,male,vocational,100000+,small_town,self_employed,8.1,9.0,tv,1.2,4.5,4.7,2.5,6.3,5.6,7.6,2.4,,,6.2
+R0384,21,female,higher,high,city,retired,3.6,6.5,independent_media,7.0,2.3,2.5,3.6,1.8,1.6,3.1,1.6,4.9,5.0,4.5
+R0385,33,male,higher,high,capital,retired,3.5,10,independent_media,5.0,2.1,3.6,4.2,2.7,5.7,1.2,,5.7,5.5,5.9
+R0386,43,female,higher,medium,village,student,0.0,низкий,news_sites,4.8,1.7,0.9,-1,2.4,1.2,1.3,2.0,1.0,3.2,3.9
+R0387,33,male,higher,medium,city,retired,5.4,6.2,telegram,7.3,,,3.2,5.4,7.0,-1,6.0,4.8,5.1,5.9
+R0388,40,male,higher,high,city,student,1.3,7.1,social_media,2.8,2.9,2.8,4.4,3.9,4.6,4.9,2.6,нет ответа,4.1,5.4
+R0389,55,female,secondary,medium,village,unemployed,8.1,6.2,tv,2.0,7.6,11,8.8,10,7.9,6.7,8.1,7.3,7.3,7.2
+R0390,56,male,secondary,100000+,village,employed,7.8,7.0,tv,3.1,6.5,5.8,8.4,,7.3,6.5,4.6,11,7.5,9.0
+R0391,,female,higher,medium,capital,retired,2.9,7.4,independent_media,6.3,6.7,3.6,7.6,4.3,5.1,5.6,4.5,5.1,-1,6.2
+R0392,41,female,higher,medium,village,retired,1.2,3.8,social_media,7.0,2.9,,,2.5,1.8,2.9,0.7,1.8,2.9,2.3
+R0393,,male,higher,high,city,self_employed,1.5,9.2,telegram,4.2,4.4,,3.1,4.4,0.6,3.0,4.3,4.8,5.7,5.4
+R0394,34,male,higher,high,city,self_employed,4.9,низкий,social_media,6.0,3.0,2.1,3.6,4.1,3.4,3.3,,4.8,,3.7
+R0395,48,male,higher,high,capital,unemployed,1.4,9.4,youtube,5.5,5.3,5.8,5.6,4.6,6.8,2.4,5.2,4.6,4.3,7.4
+R0396,,male,СРЕДНЕЕ,low,small_town,retired,2.2,3.3,telegram,8.6,0.2,1.6,,3.1,1.1,11,3.5,,4.0,1.4
+R0397,27,male,higher,high,city,student,2.4,9.4,social_media,6.6,2.3,2.3,2.9,5.7,4.9,3.6,3.9,5.3,6.0,1.9
+R0398,29,male,higher,high,capital,self_employed,0,очень интересуюсь,independent_media,6.6,1.7,3.5,3.0,3.7,4.6,3.6,2.3,6.4,,2.8
+R0399,43,male,vocational,low,small_town,unemployed,9.6,9.0,social_media,5.0,,7.1,7.9,7.7,6.3,6.7,7.9,7.2,8.1,5.3
+R0400,42,male,высшее,medium,capital,retired,2.6,,independent_media,7.2,0.3,1.1,2.8,1.8,3.8,,1.0,3.8,6.1,3.2
+R0401,25,male,higher,high,capital,retired,0.6,6.6,telegram,7.3,,4.1,4.4,2.2,0,1.0,,3.9,5.7,5.1
+R0402,43,female,higher ,medium,capital,employed,2.8,6.4,youtube,3.4,1.4,3.9,2.0,4.1,3.2,2.3,5.8,4.6,11,3.2
+R0403,58,male,secondary,low,village,unemployed,8.0,низкий,tv,3.0,5.9,5.9,6.1,9.1,-1,-1,6.7,5.1,4.3,6.4
+R0404,31,female,higher,high,capital,self_employed,2.8,5.1,independent_media,5.5,1.8,2.0,,1.1,3.2,-1,5.2,5.5,4.5,4.8
+R0405,50,female,secondary,medium,small_town,retired,8.3,3.8,relatives,1.7,,5.8,3.7,8.6,4.5,5.2,4.9,1.4,5.0,4.6
+R0406,22,male,higher,medium,capital,retired,0.8,,youtube,9.7,3.4,3.2,4.9,3.7,,3.5,2.1,4.5,4.0,6.1
+R0407,38,male,higher,medium,city,self_employed,2.9,4.1,social_media,6.1,3.8,3.5,2.8,2.3,2.8,3.3,затрудняюсь,,4.4,2.9
+R0408,unknown,female,higher,medium,capital,employed,1.5,6.9,youtube,3.4,6.2,6.4,4.9,7.0,6.3,4.3,5.5,3.4,4.7,5.9
+R0409,25,female,higher,high,city,student,4.0,6.7,independent_media,6.2,2.0,3.5,4.1,3.0,2.5,затрудняюсь,"5,0",4.1,4.3,2.7
+R0410,77,female,secondary,medium,small_town,unemployed,6.5,3.4,church_community,0.2,4.9,4.1,3.3,6.0,4.9,3.4,,3.4,5.4,7.3
+R0411,52,male,higher,medium,city,unemployed,0,4.7,social_media,6.5,2.6,0.6,3.8,1.5,1.6,затрудняюсь,3.7,4.3,3.3,
+R0412,39,female,higher,medium,city,unemployed,4.3,5.1,telegram,8.3,7.5,,5.4,4.0,8.3,4.3,4.1,5.7,4.8,6.8
+R0413,39,male,higher,,capital,employed,2.9,7.3,independent_media,6.6,3.1,4.1,3.3,3.9,3.8,4.8,3.8,4.5,4.8,3.1
+R0414,24,male,higher,medium,capital,employed,3.3,8.1,independent_media,8.0,3.5,2.5,4.1,4.0,затрудняюсь,2.0,1.5,4.4,11,1.9
+R0415,32,female,higher,medium,city,employed,0.1,8.1,telegram,7.8,3.0,2.0,3.2,1.7,4.8,нет ответа,1.9,4.1,2.4,3.9
+R0416,36,male,higher,medium,capital,self_employed,4.1,6.3,social_media,5.1,2.3,0.8,3.3,,4.5,7.1,2.3,нет ответа,4.5,
+R0417,40 лет,female,secondary,medium,small_town,employed,7.3,4.5,telegram,4.4,7.8,8.8,8.8,8.9,11,7.8,,9.8,7.4,6.7
+R0418,41,female,secondary,100000+,small_town,student,2.2,4.5,telegram,6.7,,3.2,2.3,2.4,1.5,0.1,1.8,,1.2,4.3
+R0419,,male,higher,medium,capital,employed,2.7,8.4,telegram,5.3,8.2,6.0,6.9,,7.5,6.4,,6.9,5.2,4.5
+R0420,,male,higher,medium,city,retired,1.2,6.0,independent_media,6.3,3.9,2.1,3.2,0.1,4.0,3.3,4.1,3.1,,3.9
+R0421,40 лет,male,higher,высокий,capital,unemployed,3.9,10,youtube,2.6,3.9,5.7,4.1,3.8,6.4,4.7,6.8,,5.8,5.6
+R0422,,female,vocational,low,small_town,student,2.1,3.0,tv,6.8,0.8,1.6,0.8,0,2.3,2.3,2.0,2.3,6.2,2.1
+R0423,65,female,vocational,medium,village,self_employed,8.8,4.1,social_media,4.3,9.3,,8.7,8.5,6.9,6.6,7.6,,6.3,5.6
+R0424,22,female,higher,medium,village,unemployed,1.2,1.3,telegram,6.1,,2.5,1.0,0.2,,2.5,1.5,,4.1,3.7
+R0425,38,male,secondary,medium,village,student,9.5,5.2,tv,2.6,6.1,3.6,5.6,8.4,,5.9,4.6,4.3,5.2,4.7
+R0426,38,female,higher,medium,city,employed,3.6,9.5,independent_media,8.1,6.3,,8.3,4.6,7.5,4.2,4.2,4.1,5.7,4.4
+R0427,46,male,,medium,small_town,self_employed,8.4,4.4,relatives,4.6,11,4.9,,,"5,0",,5.6,4.7,5.5,11
+R0428,38,male,higher,100000+,capital,self_employed,4.3,8.2,independent_media,6.6,1.9,4.2,5.7,4.5,5.1,1.6,2.2,3.2,2.8,3.4
+R0429,41,female,высшее,high,city,student,5.2,9.0,independent_media,4.6,5.9,3.4,5.3,нет ответа,7.6,4.9,4.6,4.3,4.4,6.9
+R0430,,female,higher,medium,city,student,3.7,8.7,social_media,5.9,4.4,6.3,2.0,4.7,5.6,4.2,7.1,7.4,6.9,4.6
+R0431,45,male,vocational,низкий,small_town,unemployed,8.5,2.3,church_community,1.3,5.4,5.8,4.8,8.4,5.6,"5,0",,5.4,7.3,7.0
+R0432,39,male,higher,high,city,unemployed,1.0,10,youtube,6.0,затрудняюсь,3.7,3.7,2.1,2.7,3.1,3.5,1.9,4.0,4.4
+R0433,41,male,secondary,medium,village,self_employed,6.8,6.3,news_sites,3.3,8.0,8.2,7.5,6.4,6.7,6.6,6.7,8.2,8.0,5.8
+R0434,40,male,higher,medium,city,retired,5.0,8.2,social_media,4.5,0.8,2.1,4.9,2.0,2.6,,5.5,6.4,1.1,3.3
+R0435,56,male,vocational,medium,small_town,retired,9.3,3.6,news_sites,3.3,,7.0,8.2,6.8,7.2,8.1,9.0,8.4,7.8,"5,0"
+R0436,28,male,,medium,city,employed,2.7,7.1,telegram,7.4,0.9,2.1,4.7,3.0,3.0,2.7,2.2,,3.8,затрудняюсь
+R0437,30,male,higher,high,city,unemployed,0.1,8.1,social_media,5.0,2.8,5.5,,4.5,6.8,,3.1,3.1,6.0,6.5
+R0438,43,female,higher,medium,capital,student,5.2,5.9,social_media,8.5,7.0,5.7,4.8,3.5,,4.3,5.8,4.8,6.4,5.2
+R0439,54,male,vocational,средний,village,student,6.4,6.4,tv,4.2,7.4,8.7,8.2,11,7.1,,6.7,7.8,8.8,6.4
+R0440,~35,male,vocational,low,village,retired,8.7,7.9,telegram,0.0,6.3,8.1,,7.7,8.1,,5.3,8.4,8.0,7.6
+R0441,62,male,secondary,low,small_town,retired,3.0,4.7,tv,8.5,2.2,4.2,2.1,0.9,0.9,2.0,1.9,2.1,-1,3.1
+R0442,29,female,vocational,100000+,small_town,student,3.0,5.6,news_sites,7.1,2.8,2.7,0,1.1,2.9,2.4,0,1.1,2.7,2.2
+R0443,,male,higher,medium,city,retired,0.1,7.5,telegram,8.3,5.8,5.9,7.3,5.5,5.8,4.7,4.9,7.7,,5.6
+R0444,18,female,secondary,low,small_town,retired,3.7,2.1,telegram,7.3,3.1,1.5,3.9,,3.1,0.3,2.3,2.1,2.3,1.0
+R0445,,female,secondary,medium,village,self_employed,5.4,4.5,news_sites,3.0,7.4,9.5,10,8.2,8.1,6.3,6.6,6.4,"5,0",8.1
+R0446,46,female,secondary,low,small_town,self_employed,5.4,7.7,tv,2.6,6.8,8.4,7.3,9.4,7.3,7.0,3.1,-1,6.6,8.2
+R0447,18,female,secondary,low,small_town,retired,3.8,2.6,telegram,8.6,0.7,1.5,3.6,0.4,1.5,2.1,0,0.7,,
+R0448,44,female,Высшее,high,city,retired,4.7,5.1,independent_media,5.8,5.7,4.5,5.5,2.8,8.8,6.8,6.3,4.9,6.3,4.4
+R0449,27,female,secondary,medium,city,unemployed,0.4,9.0,social_media,10,0.9,4.2,4.1,0.9,5.0,1.8,2.0,"5,0",3.2,0.4
+R0450,57,male,vocational,low,small_town,self_employed,7.8,3.2,tv,1.4,5.8,3.8,6.5,9.0,5.6,5.2,6.5,,4.8,5.5
+R0451,21,female,,medium,capital,self_employed,3.6,8.1,telegram,6.1,4.1,4.0,7.1,4.6,7.4,4.1,2.8,,6.8,6.2
+R0452,52,male,vocational,low,village,retired,9.6,4.6,relatives,0.0,5.9,5.6,8.7,8.3,5.3,4.9,,5.0,5.9,6.0
+R0453,73,male,vocational,medium,village,employed,8.7,4.3,tv,4.0,7.9,8.8,8.9,7.3,6.3,-1,6.8,10,6.7,нет ответа
+R0454,49,female,vocational,low,city,unemployed,3.0,3.7,telegram,3.2,0.6,0.9,0.6,1.7,2.6,3.7,2.8,2.4,2.9,"5,0"
+R0455,39,male,higher,high,capital,retired,4.3,7.7,social_media,3.9,6.0,,11,6.5,6.4,2.2,,6.5,,5.3
+R0456,~35,female,vocational,low,village,unemployed,6.1,7.0,telegram,4.0,6.5,7.1,7.3,8.1,,7.9,6.0,7.5,7.0,9.8
+R0457,68,male,,low,small_town,retired,8.6,4.7,tv,1.0,5.6,6.4,5.9,,6.7,5.4,5.1,4.5,4.3,4.9
+R0458,,male,Высшее,medium,capital,unemployed,3.2,9.7,telegram,5.7,1.4,2.1,3.2,,3.2,3.0,5.0,4.1,"5,0",4.0
+R0459,37,female,secondary,medium,village,employed,8.0,4.0,tv,0.4,8.4,7.1,8.3,7.4,9.1,6.0,11,8.0,8.1,7.8
+R0460,32,female,higher,medium,capital,retired,2.6,6.7,social_media,4.8,11,5.3,7.2,3.1,7.5,5.0,"5,0",7.4,8.4,8.1
+R0461,,male,secondary,medium,village,employed,1.3,6.7,social_media,5.7,2.1,1.6,3.6,2.2,2.2,,2.9,1.5,1.7,0.0
+R0462,65,male,vocational,medium,village,unemployed,9.7,2.4,church_community,2.1,,5.4,5.5,6.4,6.6,6.4,5.0,,5.8,4.5
+R0463,~35,male,vocational,low,village,employed,7.3,3.5,relatives,0.8,5.5,5.8,5.7,нет ответа,2.6,4.9,5.4,4.3,4.6,"5,0"
+R0464,64,female,vocational,medium,village,retired,8.4,4.8,tv,3.8,4.1,2.6,4.8,7.5,4.3,5.4,,5.4,4.4,5.5
+R0465,23,male,higher,high,capital,self_employed,2.6,8.1,independent_media,8.3,3.8,-1,5.1,3.7,2.8,1.6,2.5,4.9,3.2,3.4
+R0466,42,male,,low,village,employed,9.7,5.9,tv,1.1,5.8,5.5,5.5,9.5,4.6,4.1,6.9,6.5,6.0,4.6
+R0467,,female,vocational,medium,small_town,self_employed,6.3,3.5,news_sites,2.9,"5,0",5.3,7.3,7.7,,6.9,6.9,"5,0",9.3,7.2
+R0468,,male,higher,medium,capital,retired,3.3,5.6,youtube,5.7,2.5,3.0,5.5,2.9,2.7,4.5,1.7,3.7,4.5,3.2
+R0469,28,female,higher,high,capital,student,4.9,5.1,independent_media,6.7,затрудняюсь,2.8,5.6,2.0,8.3,3.4,5.7,6.4,5.9,5.5
+R0470,52,male,Высшее,medium,city,self_employed,0.7,1.9,news_sites,5.9,,,3.6,4.7,0.4,0.2,3.9,,3.7,1.8
+R0471,30,female,vocational,medium,village,retired,2.0,5.0,telegram,6.6,,2.2,1.7,3.3,1.2,2.2,3.8,2.2,1.8,5.7
+R0472,53,male,vocational,low,small_town,retired,7.6,3.7,tv,5.5,4.5,,,7.3,4.8,,3.9,нет ответа,5.9,5.5
+R0473,44,male,secondary,medium,city,self_employed,0.7,0.8,social_media,8.7,2.1,3.1,1.3,3.6,1.6,0.7,2.2,2.5,2.5,3.6
+R0474,19,female,higher,medium,capital,self_employed,2.0,6.2,independent_media,7.3,4.2,3.7,2.7,1.6,1.2,4.5,2.2,4.0,3.4,4.1
+R0475,37,female,vocational,medium,small_town,retired,0.8,5.8,news_sites,7.5,2.4,2.1,нет ответа,0.7,1.4,1.1,0,0.8,2.9,2.3
+R0476,54,female,higher,medium,city,employed,3.6,6.6,tv,8.2,1.5,2.3,2.3,3.2,2.2,2.1,1.6,0.8,3.3,2.2
+R0477,65,female,secondary,medium,small_town,student,9.2,4.1,tv,1.0,8.2,6.0,7.7,8.8,8.4,9.6,6.7,7.5,-1,7.8
+R0478,38,female,higher ,medium,village,self_employed,10,5.3,church_community,0.7,нет ответа,3.1,4.4,6.9,4.4,4.7,6.0,3.7,6.2,7.0
+R0479,48,male,vocational,medium,small_town,retired,9.1,2.3,relatives,4.5,4.2,5.9,6.6,8.0,4.7,затрудняюсь,,6.9,6.6,4.3
+R0480,не знаю,female,vocational,low,small_town,self_employed,5.7,4.0,telegram,5.6,6.5,9.1,,8.7,6.4,6.7,7.4,6.5,,"5,0"
+R0481,31,female,higher,high,capital,retired,1.7,6.4,independent_media,6.0,3.6,3.7,4.8,2.4,2.0,2.9,,4.4,4.7,4.7
+R0482,65,male,secondary,medium,small_town,retired,6.9,5.9,tv,1.2,8.4,7.9,9.5,,5.9,8.0,7.4,нет ответа,7.9,-1
+R0483,38,male,higher,high,capital,retired,4.2,6.6,youtube,5.6,1.6,3.5,3.8,2.2,,4.2,4.0,3.9,4.5,4.3
+R0484,40 лет,female,higher ,high,city,self_employed,2.5,6.3,independent_media,5.1,3.6,7.2,6.5,11,5.4,5.8,6.3,4.1,нет ответа,6.7
+R0485,49,female,secondary,medium,village,student,7.5,4.7,telegram,4.0,8.1,7.5,,7.3,8.3,7.0,7.3,7.8,7.4,7.0
+R0486,36,male,higher,high,capital,student,2.3,5,telegram,10,3.9,,3.4,нет ответа,1.6,0.7,2.8,4.2,6.9,3.4
+R0487,,male,higher,medium,capital,self_employed,3.3,низкий,telegram,6.4,4.3,5.2,4.4,5.4,7.5,1.9,4.7,7.9,8.0,5.5
+R0488,43,male,vocational,medium,village,retired,6.7,5.3,news_sites,1.3,7.0,7.4,8.8,9.5,7.9,7.0,6.1,9.8,7.6,8.1
+R0489,35,male,secondary,medium,small_town,employed,8.6,очень интересуюсь,social_media,3.6,8.7,7.9,7.1,7.7,6.6,9.2,,7.7,8.4,
+R0490,,female,secondary,medium,small_town,student,9.0,4.5,church_community,1.1,5.4,,затрудняюсь,9.2,5.8,6.0,2.8,6.9,4.8,5.3
+R0491,49,female,higher,low,city,student,0.9,3.5,tv,4.1,3.6,1.5,1.8,0.8,3.5,3.5,3.5,2.8,1.6,4.1
+R0492,,female,secondary,100000+,village,retired,9.3,низкий,telegram,3.3,"5,0",6.4,,8.1,7.2,4.8,9.3,6.5,6.4,9.5
+R0493,31,male,higher,high,capital,employed,1.9,7.8,independent_media,4.7,4.7,,2.2,3.1,1.6,3.1,4.3,4.7,4.3,
+R0494,74,female,secondary,medium,village,student,7.7,5.4,social_media,2.8,6.5,8.9,,6.3,6.5,7.2,6.6,7.2,7.5,8.4
+R0495,,female,higher,medium,capital,employed,3.3,6.6,independent_media,6.4,4.1,2.5,,4.8,2.8,4.2,2.9,4.4,5.6,2.4
+R0496,unknown,female,higher,medium,city,employed,2.1,10,independent_media,5.1,,3.1,4.6,1.5,3.7,3.9,,4.6,4.8,4.0
+R0497,32,female,secondary,low,village,self_employed,6.5,7.8,social_media,3.4,7.0,8.7,6.8,7.3,8.7,7.3,7.8,затрудняюсь,10.0,6.5
+R0498,36,female,secondary,low,small_town,self_employed,6.0,1.9,tv,7.0,,6.8,11,8.3,8.7,6.7,6.5,6.1,9.4,9.3
+R0499,,female,higher,high,city,unemployed,2.4,7.5,youtube,7.1,6.2,2.1,5.3,5.3,8.8,4.0,1.5,6.2,,6.0
+R0500,67,female,secondary,medium,small_town,self_employed,9.5,1.8,tv,1.2,,4.9,6.8,6.8,4.1,3.9,5.6,4.2,6.2,6.1
+R0501,65,male,secondary,medium,village,self_employed,10,5.2,church_community,3.4,5.0,4.0,7.3,11,5.0,,5.5,5.7,3.8,"5,0"
+R0502,27,male,higher,medium,capital,student,3.1,5.4,telegram,5.4,5.3,4.1,,1.9,1.6,2.3,1.8,4.5,3.8,1.8
+R0503,19,male,higher,medium,capital,retired,2.3,6.6,independent_media,7.2,5.7,5.0,,5.3,4.6,3.3,2.3,4.1,5.0,5.7
+R0504,32,male,higher,high,capital,employed,3.5,6.6,independent_media,7.5,2.7,4.2,4.4,,6.0,1.0,,1.0,4.1,3.6
+R0505,63,male,secondary,medium,small_town,retired,5.7,6.0,telegram,2.7,7.0,10,6.4,9.0,7.9,8.5,9.3,6.7,8.1,7.3
+R0506,35,male,vocational,low,small_town,employed,2.2,3.9,tv,5.9,1.1,3.1,2.3,3.6,0.3,2.4,2.3,1.6,,2.0
+R0507,44,male,higher,low,city,self_employed,1.1,1.3,telegram,5.3,1.4,1.0,3.9,3.7,2.3,1.6,3.4,4.9,5.6,1.9
+R0508,37,male,higher,medium,capital,student,3.6,6.2,youtube,4.3,4.3,4.1,4.8,3.7,6.7,6.0,11,6.5,6.2,-1
+R0509,27,male,higher,high,capital,student,2.9,7.1,youtube,8.5,1.9,3.1,5.1,3.9,затрудняюсь,0.8,0.6,3.9,3.2,
+R0510,,female,higher,средний,capital,student,4.3,4.8,social_media,8.3,0.8,"5,0",нет ответа,4.6,1.7,4.7,2.4,4.8,3.7,
+R0511,32,female,secondary,medium,small_town,retired,5.3,7.8,social_media,4.4,7.8,6.1,6.8,7.2,6.5,8.2,8.4,11,8.2,6.9
+R0512,40,male,higher,medium,city,employed,3.0,7.9,social_media,3.8,5.3,4.9,5.1,4.6,5.8,3.9,7.2,5.6,6.4,4.1
+R0513,37,male,higher,medium,capital,employed,0.4,9.9,youtube,7.0,4.2,3.8,1.9,4.1,4.2,1.2,1.0,4.6,4.0,5.0
+R0514,40 лет,female,vocational,low,small_town,self_employed,7.2,7.7,news_sites,2.5,7.2,9.4,6.4,8.4,8.9,7.5,9.5,7.0,7.3,6.3
+R0515,76,female,vocational,medium,village,student,9.2,2.9,tv,5.2,,5.7,6.2,,4.9,6.0,,,5.0,3.8
+R0516,31,female,higher,medium,city,student,1.8,6.3,telegram,4.6,2.8,3.7,,2.2,0,3.7,3.8,5.0,2.9,3.9
+R0517,31,female,higher,high,city,employed,0.7,9.1,youtube,8.3,6.0,нет ответа,7.1,5.9,5.3,4.4,3.6,5.1,,4.8
+R0518,82,female,vocational,low,small_town,self_employed,10,очень интересуюсь,social_media,5.5,6.7,7.5,4.9,9.1,8.7,6.8,затрудняюсь,7.1,5.4,7.3
+R0519,40 лет,male,secondary,low,small_town,self_employed,7.9,5.2,social_media,1.0,9.0,8.5,7.2,8.2,5.4,5.7,7.5,затрудняюсь,7.9,8.5
+R0520,22,female,higher,medium,small_town,unemployed,3.1,1.8,tv,6.5,1.3,1.5,2.8,2.6,1.8,1.5,0,2.4,2.1,3.7
+R0521,18,female,secondary,low,city,self_employed,0.1,4.6,telegram,7.0,2.6,2.9,3.1,1.9,3.0,1.6,2.1,1.4,1.6,2.8
+R0522,34,female,higher,,capital,unemployed,4.9,7.6,youtube,6.5,8.0,4.4,6.1,,7.8,3.0,2.2,5.3,5.3,4.3
+R0523,29,female,higher,high,capital,self_employed,3.0,4.8,youtube,4.4,2.3,3.4,3.7,2.5,1.5,затрудняюсь,,3.7,5.4,4.8
+R0524,,male,higher,high,capital,employed,2.0,9.4,independent_media,6.6,0.6,0.6,4.8,0.6,6.6,1.0,1.9,2.7,2.0,4.6
+R0525,34,male,higher,medium,city,employed,3.3,5.3,telegram,7.5,3.4,5.9,4.3,6.5,6.6,6.6,3.2,3.6,5.0,6.8
+R0526,не знаю,female,higher,low,village,retired,1.7,2.0,tv,8.4,3.9,2.7,0.7,1.9,3.5,2.4,,3.4,2.6,2.6
+R0527,34,female,higher,высокий,capital,retired,3.5,5.7,social_media,4.8,7.5,6.6,5.4,4.8,6.3,6.7,5.9,5.3,7.6,5.3
+R0528,44,female,higher,medium,capital,employed,0.6,6.2,independent_media,7.7,3.6,3.7,3.8,3.5,3.5,2.3,2.3,5.5,4.3,5.1
+R0529,48,female,secondary,low,small_town,self_employed,10,3.3,church_community,2.2,3.7,6.0,4.9,6.9,3.2,7.9,3.4,4.7,5.1,6.7
+R0530,не знаю,male,secondary,low,small_town,retired,8.5,4.6,news_sites,2.1,затрудняюсь,5.4,7.4,8.9,5.4,9.6,8.3,8.7,6.3,9.8
+R0531,48,male,secondary,low,village,unemployed,8.1,4.4,news_sites,2.2,6.7,7.7,7.3,6.8,5.8,7.7,10,8.3,7.9,10
+R0532,,female,higher,medium,village,employed,3.1,4.4,social_media,8.0,4.2,0,3.3,1.6,4.4,"5,0",2.4,3.4,,1.8
+R0533,32,female,higher,medium,capital,employed,0.5,6.6,youtube,5.7,2.7,3.4,3.8,3.5,3.7,,2.8,1.6,затрудняюсь,4.7
+R0534,19,male,Высшее,high,capital,self_employed,3.2,7.2,youtube,5.9,1.7,5.5,2.8,3.3,2.5,,4.8,2.5,3.3,4.0
+R0535,36,male,higher,high,capital,student,3.5,7.7,social_media,5.9,6.7,4.3,5.7,4.9,7.3,6.4,,,5.0,6.1
+R0536,31,female,higher,medium,capital,unemployed,2.5,7.9,telegram,5.1,1.8,4.5,3.0,1.7,нет ответа,3.0,4.7,4.7,4.3,
+R0537,52,male,vocational,medium,small_town,employed,7.7,2.2,relatives,0.6,3.2,5.3,4.8,5.6,5.5,5.2,5.8,6.4,5.4,2.9
+R0538,~35,female,secondary,low,village,employed,7.6,5.4,news_sites,3.1,7.2,7.7,6.7,7.7,5.4,8.4,7.6,7.3,7.5,8.6
+R0539,24,male,higher,high,city,unemployed,3.2,7.0,telegram,5.4,2.3,2.8,4.6,3.8,3.8,3.0,2.1,4.1,6.7,2.9
+R0540,48,male,secondary,medium,small_town,employed,0.7,6.4,tv,10,0,4.1,5.0,3.2,2.4,0.4,нет ответа,3.0,2.5,4.3
+R0541,48,male,secondary,medium,small_town,unemployed,1.0,1.0,telegram,6.8,11,1.4,1.9,1.5,3.3,1.3,1.4,1.9,2.2,2.6
+R0542,33,male,higher,medium,city,retired,3.8,6.4,social_media,5.6,0.2,1.0,3.3,3.5,4.0,3.8,,4.1,3.9,1.5
+R0543,51,female,vocational,low,small_town,student,8.0,3.1,tv,5.4,3.4,нет ответа,5.8,9.6,4.5,4.5,7.6,5.8,7.0,5.0
+R0544,53,female,vocational,medium,small_town,retired,9.6,4.1,church_community,2.1,3.9,4.4,4.2,7.3,5.1,3.3,4.9,7.2,6.5,5.2
+R0545,38,male,secondary,medium,village,self_employed,10,6.2,tv,2.4,6.7,3.8,-1,7.5,3.8,5.0,5.8,7.8,4.9,7.3
+R0546,49,female,higher ,low,small_town,retired,7.2,4.4,relatives,1.1,6.6,7.3,5.2,7.9,5.9,-1,4.3,3.8,6.6,6.2
+R0547,26,male,higher,medium,city,unemployed,3.2,5.7,telegram,6.0,2.5,3.7,2.5,затрудняюсь,3.9,4.3,3.6,1.2,3.5,2.4
+R0548,,female,higher,low,city,retired,1.6,9.0,social_media,5.6,2.1,2.1,4.1,2.2,0.6,3.1,1.8,2.9,3.9,3.8
+R0549,,male,secondary,medium,village,employed,6.6,4.3,relatives,0,7.9,2.4,5.6,7.5,4.1,5.8,5.2,4.7,5.6,3.6
+R0550,~35,male,vocational,medium,village,student,9.1,1.5,church_community,4.8,4.6,"5,0",5.8,8.3,4.7,7.5,5.3,4.7,,6.4
+R0551,43,male,higher,medium,capital,employed,1.6,9.0,youtube,7.4,,1.8,3.3,1.7,2.0,3.1,2.7,4.0,,4.8
+R0552,64,female,vocational,medium,village,retired,6.4,5.3,telegram,0.5,7.5,5.8,8.2,9.2,5.7,8.7,8.4,7.7,7.1,9.1
+R0553,28,female,higher,medium,capital,self_employed,0.7,5.6,independent_media,5.7,0.9,4.8,2.3,0.8,1.5,3.9,2.4,4.9,5.2,4.0
+R0554,62,male,,low,village,retired,8.9,3.9,tv,2.0,8.8,5.6,7.9,7.0,7.1,8.4,7.0,6.6,8.5,8.2
+R0555,38,male,secondary,low,small_town,self_employed,7.0,5.7,telegram,5.8,7.9,9.5,9.1,,6.9,8.6,7.5,,9.9,6.3
+R0556,50,male,vocational,low,small_town,unemployed,8.3,6.2,tv,2.6,7.8,8.2,8.3,8.8,6.2,7.4,6.0,7.7,затрудняюсь,6.4
+R0557,68,male,vocational,medium,village,retired,6.0,4.4,telegram,1.8,6.9,8.8,7.2,10,6.9,9.1,6.6,,5.9,7.6
+R0558,unknown,male,СРЕДНЕЕ,low,village,self_employed,6.7,6.9,social_media,5.6,9.6,8.9,6.6,,7.3,-1,,,,8.6
+R0559,20,male,higher,high,city,self_employed,3.9,8.1,youtube,2.9,нет ответа,нет ответа,8.5,3.4,5.8,3.5,5.4,4.3,7.1,5.1
+R0560,unknown,female,higher,medium,village,student,2.9,2.4,news_sites,7.7,1.8,1.7,3.0,1.8,0.9,2.6,затрудняюсь,3.6,3.0,4.8
+R0561,48,female,secondary,low,village,retired,6.6,4.9,telegram,4.9,8.1,6.0,6.7,8.8,7.6,7.9,7.1,4.8,5.1,6.0
+R0562,43,female,secondary,medium,village,unemployed,0.9,3.4,social_media,7.7,1.6,2.9,3.1,1.6,нет ответа,3.2,0.8,4.5,2.0,3.0
+R0563,,male,vocational,высокий,village,unemployed,8.3,3.7,social_media,2.3,7.4,7.0,7.9,6.0,,5.7,8.7,7.3,7.9,5.6
+R0564,49,female,vocational,medium,village,student,8.3,3.0,telegram,0.6,8.5,8.4,6.5,9.2,8.4,8.0,8.8,6.9,8.9,7.7
+R0565,31,female,vocational,low,small_town,employed,7.4,2.1,tv,1.2,5.5,7.2,7.9,8.0,8.5,6.8,9.6,7.5,нет ответа,6.3
+R0566,18,male,higher,medium,city,unemployed,3.6,6.1,social_media,8.5,3.8,2.1,3.2,4.3,2.8,2.9,2.5,4.3,5.4,2.4
+R0567,21,male,higher,medium,city,self_employed,3.2,8.1,telegram,6.9,,4.6,5.8,4.5,6.7,4.7,6.2,11,5.5,4.5
+R0568,61,male,vocational,medium,small_town,retired,7.4,8.4,tv,5.9,5.7,8.3,7.5,нет ответа,5.9,8.0,,8.7,7.8,7.1
+R0569,не знаю,male,СРЕДНЕЕ,medium,small_town,retired,6.4,5.7,social_media,1.4,,8.0,-1,9.2,5.6,7.8,7.8,7.5,6.7,8.5
+R0570,50,female,secondary,низкий,village,student,2.9,4.2,news_sites,9.7,2.0,1.6,4.5,1.5,2.7,1.5,2.1,2.0,4.0,2.7
+R0571,49,male,vocational,low,village,self_employed,7.6,9.0,telegram,3.5,7.5,5.4,8.6,10,7.6,8.1,6.6,7.6,5.7,5.7
+R0572,24,female,higher,high,city,self_employed,4.9,7.5,social_media,6.4,3.1,1.0,,3.2,11,3.5,2.4,3.9,5.7,3.9
+R0573,37,male,higher,high,capital,student,2.0,8.6,independent_media,8.5,4.6,2.4,4.8,3.5,3.7,,3.8,4.7,4.6,3.6
+R0574,57,female,secondary,low,village,student,6.8,5.2,relatives,4.8,5.0,4.0,4.1,затрудняюсь,5.8,5.2,6.2,4.7,4.8,5.8
+R0575,42,female,higher,medium,city,employed,1.9,8.0,youtube,6.3,5.8,,4.0,3.7,6.1,5.7,4.9,3.8,5.1,5.4
+R0576,52,female,vocational,medium,village,student,8.7,2.7,church_community,5.4,4.8,5.4,6.6,6.2,4.7,7.4,5.1,5.4,4.8,5.2
+R0577,44,female,secondary,medium,small_town,retired,1.6,9.0,tv,9.0,4.9,1.1,3.5,3.9,3.5,0.8,2.8,4.0,2.7,1.8
+R0578,18,male,higher,medium,city,student,3.2,9.0,youtube,8.1,6.3,3.5,6.9,6.6,5.2,2.8,3.8,8.2,6.9,
+R0579,68,female,vocational,low,village,student,1.7,5.0,social_media,7.1,2.3,3.7,2.2,11,2.4,1.0,1.0,2.7,5.8,2.0
+R0580,35,female,vocational,low,city,student,2.7,7.4,social_media,9.0,2.6,2.7,2.4,,2.0,1.0,2.3,3.4,1.8,4.1
+R0581,unknown,female,secondary,medium,small_town,employed,8.6,5,tv,1.9,8.3,6.7,6.2,7.2,4.4,8.8,3.4,,11,6.2
+R0582,70,female,vocational,low,village,employed,7.5,6.3,church_community,2.5,,4.6,"5,0",6.7,4.5,4.1,5.8,5.5,5.6,3.0
+R0583,44,female,higher,high,capital,employed,2.6,10,social_media,6.1,"5,0",6.6,3.7,,8.7,5.6,3.9,3.7,6.5,4.7
+R0584,67,male,secondary,low,village,self_employed,8.3,2.9,church_community,4.5,4.2,5.9,5.3,6.7,5.5,3.0,4.0,4.7,7.3,4.5
+R0585,60,male,secondary,100000+,village,student,7.0,7.0,tv,4.7,5.0,3.0,5.3,10,3.1,8.0,5.3,6.6,6.6,5.7
+R0586,unknown,male,higher,medium,village,retired,4.5,4.0,telegram,4.1,3.1,0,1.8,3.3,2.3,0.3,2.9,4.8,4.8,3.7
+R0587,53,male,vocational,low,small_town,retired,10,2.7,relatives,5.0,5.4,,5.0,8.3,2.6,4.0,4.8,3.8,5.4,3.8
+R0588,29,male,higher,high,city,student,2.0,5.6,social_media,6.3,5.3,4.7,,0.4,2.5,4.3,6.8,6.0,4.1,
+R0589,53,female,высшее,low,village,self_employed,8.0,1.7,tv,3.6,6.2,5.4,6.9,8.0,5.6,4.2,3.8,4.8,,
+R0590,41,female,высшее,medium,small_town,retired,6.9,2.1,tv,5.2,4.8,6.3,5.9,7.6,,-1,5.3,6.8,7.6,7.7
+R0591,23,female,higher,medium,capital,unemployed,3.5,8.3,independent_media,4.8,4.8,5.0,4.2,3.3,4.3,6.4,5.9,6.6,5.5,5.1
+R0592,34,female,higher,high,capital,employed,2.3,низкий,youtube,4.8,3.7,2.8,2.3,3.1,2.4,2.7,1.5,затрудняюсь,5.0,4.0
+R0593,~35,male,secondary,medium,village,employed,7.9,очень интересуюсь,church_community,1.1,,6.0,7.4,7.5,7.2,5.2,8.0,5.8,5.2,4.2
+R0594,37,female,vocational,low,village,self_employed,8.7,6.3,social_media,2.1,6.4,9.1,8.6,7.4,7.5,8.7,8.1,10,,6.8
+R0595,32,male,higher,high,city,self_employed,3.6,10,telegram,6.0,6.4,5.2,7.8,4.8,4.8,4.3,5.9,5.0,затрудняюсь,5.2
+R0596,39,male,vocational,medium,village,self_employed,9.7,3.1,news_sites,2.9,7.9,7.7,4.7,7.7,9.0,6.8,7.2,8.5,7.2,8.2
+R0597,68,male,vocational,medium,small_town,retired,8.0,6.4,tv,1.6,,6.3,5.4,10,5.4,6.4,3.6,7.4,7.2,
+R0598,34,male,higher,low,village,student,0,5.5,news_sites,5.9,1.9,0.1,2.5,2.5,,1.6,1.7,1.7,2.3,3.6
+R0599,52,female,,medium,small_town,employed,10,низкий,tv,2.4,4.7,6.8,6.5,6.9,3.7,затрудняюсь,4.9,5.2,5.0,6.0
+R0600,63,female,Высшее,low,village,student,3.0,3.7,telegram,6.6,4.2,3.5,4.1,0.7,3.1,2.1,2.2,4.3,6.0,2.9
+R0601,42,male,secondary,low,small_town,retired,4.8,6.5,news_sites,1.5,8.2,,7.6,10,7.9,6.8,5.4,6.6,,7.0
+R0602,40,male,vocational,medium,small_town,student,1.2,4.4,news_sites,6.2,1.8,2.0,2.5,1.6,2.5,,1.5,2.2,3.1,3.1
+R0603,44,male,higher,high,capital,unemployed,4.3,7.1,independent_media,9.2,"5,0",5.6,6.3,11,8.5,3.8,3.7,5.2,7.2,5.7
+R0604,56,male,secondary,medium,small_town,retired,9.9,4.6,telegram,1.8,5.7,8.3,6.9,7.2,9.0,7.3,7.5,7.2,8.3,7.7
+R0605,40,female,secondary,low,small_town,retired,3.0,4.6,tv,8.3,2.1,3.5,1.6,3.5,3.7,1.9,2.6,,2.4,3.3
+R0606,55,male,vocational,low,village,student,9.5,3.7,tv,3.2,5.2,5.2,5.7,7.8,3.7,6.3,6.6,3.7,6.8,"5,0"
+R0607,59,female,vocational,low,village,self_employed,6.2,5.0,social_media,0.9,затрудняюсь,7.4,5.1,8.7,,8.3,7.8,8.6,7.2,4.5
+R0608,30,male,higher,high,city,employed,3.6,4.8,youtube,7.4,,2.9,3.1,2.1,0.8,4.2,1.5,,5.7,3.8
+R0609,28,male,higher,medium,city,unemployed,2.2,8.1,independent_media,10.0,,2.0,3.8,1.5,2.4,2.1,3.2,4.1,"5,0",2.9
+R0610,43,male,secondary,low,small_town,unemployed,0.4,5.6,news_sites,5.5,2.4,3.0,2.2,,1.9,1.8,2.6,1.1,3.3,3.6
+R0611,36,female,высшее,medium,capital,student,4.9,5.8,telegram,4.1,4.3,3.3,5.3,4.4,7.3,4.9,5.8,4.4,6.6,-1
+R0612,58,female,vocational,low,village,student,9.9,5,tv,1.7,7.8,6.9,8.1,7.9,8.9,9.4,6.3,8.4,6.3,6.3
+R0613,34,male,higher,high,city,employed,2.0,8.1,social_media,8.0,0.9,3.2,0.6,0.9,2.1,3.8,1.6,3.1,5.8,4.4
+R0614,unknown,male,higher,medium,city,self_employed,4.6,6.2,youtube,4.1,7.4,7.0,6.0,4.1,6.3,,5.8,3.2,,7.9
+R0615,47,male,vocational,medium,village,unemployed,7.7,4.0,tv,4.5,2.7,5.5,6.1,8.1,4.4,6.5,5.0,5.4,5.3,3.3
+R0616,39,male,higher,medium,capital,retired,3.6,7.6,social_media,8.5,,3.3,,1.7,3.7,0.6,3.1,2.5,,6.1
+R0617,24,female,,high,city,student,3.1,9.9,telegram,3.1,6.0,,5.6,4.6,6.5,нет ответа,5.9,3.2,6.0,5.6
+R0618,61,male,higher ,высокий,village,employed,5.0,5.4,telegram,2.6,8.2,9.5,8.1,8.7,7.1,7.6,7.8,6.8,8.1,
+R0619,22,male,СРЕДНЕЕ,medium,capital,student,2.5,6.9,telegram,4.4,нет ответа,,6.5,4.3,2.7,6.2,3.0,3.3,,5.1
+R0620,64,male,secondary,low,village,unemployed,5.7,4.0,telegram,4.3,5.6,8.6,7.5,6.9,5.2,5.0,7.6,9.6,8.0,7.8
+R0621,29,female,higher,high,city,employed,1.0,6.0,independent_media,9.4,2.4,1.3,нет ответа,2.3,2.7,1.8,1.4,5.4,,4.9
+R0622,40,male,secondary,low,small_town,retired,8.3,2.7,relatives,2.9,2.8,,4.7,8.0,4.9,4.0,5.9,5.4,3.8,8.6
+R0623,56,male,СРЕДНЕЕ,low,village,employed,9.0,6.0,relatives,2.7,5.2,,4.5,8.4,6.4,4.9,5.5,6.7,5.1,4.0
+R0624,59,male,vocational,low,city,student,5.1,очень интересуюсь,telegram,4.9,2.1,4.7,3.0,0.7,3.4,2.7,3.5,4.0,2.1,1.4
+R0625,~35,female,secondary,low,village,employed,8.3,7.2,telegram,3.2,7.9,8.6,7.9,10,6.0,10,9.7,7.2,6.1,7.1
+R0626,,female,,medium,city,retired,3.4,4.2,independent_media,5.3,2.4,2.9,3.7,1.0,4.1,4.4,1.7,2.2,5.3,3.5
+R0627,33,female,higher,high,city,retired,0.5,7.1,independent_media,9.1,1.9,4.2,1.8,1.9,4.2,2.4,1.8,6.0,5.1,6.3
+R0628,unknown,female,secondary,,village,self_employed,6.7,9.0,tv,1.3,7.4,8.4,7.5,8.7,,6.6,6.2,9.1,8.9,7.5
+R0629,35,female,higher,high,capital,student,4.0,7.8,independent_media,8.9,3.2,3.4,,,3.9,1.7,2.1,4.5,4.1,2.7
+R0630,51,female,secondary,medium,small_town,unemployed,7.9,9.0,church_community,2.0,7.1,6.0,5.6,8.1,5.5,5.6,2.5,4.9,,нет ответа
+R0631,33,male,vocational,medium,village,employed,3.3,,news_sites,6.7,1.3,,3.3,2.3,3.5,3.4,,2.0,4.3,3.2
+R0632,41,female,secondary,medium,small_town,self_employed,5.9,9.3,telegram,1.7,,7.6,7.7,-1,9.0,7.8,5.8,7.7,,6.2
+R0633,46,female,secondary,low,small_town,unemployed,7.0,7.1,telegram,1.6,7.0,8.0,9.3,8.5,6.3,,6.8,8.4,,5.9
+R0634,36,female,higher,high,capital,employed,5.4,3.4,social_media,8.2,3.1,3.5,3.3,3.1,3.6,2.5,затрудняюсь,1.7,3.8,6.0
+R0635,44,female,secondary,medium,village,self_employed,6.9,4.5,telegram,2.9,8.7,5.5,8.4,10,6.2,8.3,9.2,7.4,8.3,8.8
+R0636,50,male,secondary,low,village,employed,10,2.1,relatives,0.2,6.2,затрудняюсь,4.2,8.9,5.1,5.6,5.5,6.1,3.1,6.4
+R0637,50,male,secondary,low,small_town,student,7.6,2.4,telegram,4.1,8.8,8.8,9.6,7.8,затрудняюсь,5.7,7.9,8.1,7.4,6.3
+R0638,unknown,male,higher,medium,city,self_employed,1.2,4.2,news_sites,8.8,3.2,2.1,3.2,0.8,нет ответа,1.4,2.1,2.7,3.4,1.6
+R0639,18,male,higher,medium,city,retired,3.1,8.9,telegram,1.5,4.5,1.3,1.0,3.9,2.0,3.8,3.9,3.4,3.3,4.9
+R0640,26,female,higher,низкий,capital,retired,2.9,7.8,social_media,8.2,4.9,2.7,4.8,4.1,4.3,1.6,0.2,5.4,5.2,
+R0641,68,female,,medium,village,unemployed,6.6,9.5,telegram,0.6,6.4,6.7,7.9,7.8,7.2,,7.9,"5,0",7.4,7.1
+R0642,38,male,higher,medium,capital,unemployed,3.8,6.6,youtube,5.8,2.0,1.0,2.6,2.8,3.5,2.7,5.0,3.1,4.8,2.9
+R0643,19,male,higher ,high,city,self_employed,4.0,6.4,telegram,3.2,0.2,3.0,3.4,1.7,2.9,,4.1,5.4,5.1,4.0
+R0644,50,male,secondary,,village,employed,8.3,4.6,news_sites,3.8,,7.7,7.0,9.4,6.4,9.2,9.1,6.8,,6.6
+R0645,28,female,higher,medium,small_town,unemployed,2.2,4.1,social_media,5.3,3.5,,3.8,1.9,4.4,2.1,3.4,3.1,4.1,3.1
+R0646,37,female,higher,medium,city,unemployed,1.8,очень интересуюсь,social_media,7.1,0.0,1.2,11,,3.9,2.7,0.2,1.6,нет ответа,нет ответа
+R0647,57,female,secondary,low,small_town,unemployed,8.4,2.6,social_media,3.2,7.8,7.3,6.6,7.6,5.8,4.7,8.8,8.2,11,нет ответа
+R0648,30,female,higher,high,city,self_employed,2.9,6.6,social_media,8.1,5.4,6.5,4.4,1.8,7.5,4.7,4.1,2.3,4.7,5.2
+R0649,30,female,higher,,capital,employed,2.5,,social_media,8.8,3.4,-1,5.0,1.5,1.5,3.0,2.9,,4.6,4.4
+R0650,56,female,высшее,low,small_town,self_employed,8.3,5.2,tv,2.6,7.7,8.3,8.8,9.8,затрудняюсь,7.6,7.7,7.0,6.8,
+R0651,57,male,vocational,medium,small_town,retired,7.0,4.8,telegram,3.2,6.3,8.7,5.5,7.8,7.4,8.1,затрудняюсь,7.5,8.9,8.2
+R0652,32,female,higher,medium,city,student,1.8,1.8,tv,8.7,3.2,0.3,4.4,2.2,3.5,1.2,0,1.1,3.3,2.0
+R0653,63,male,secondary,medium,small_town,employed,6.3,4.0,tv,2.7,3.6,4.6,5.6,5.8,-1,5.5,5.0,7.0,6.4,5.2
+R0654,18,female,higher,medium,small_town,unemployed,0.4,2.8,telegram,3.5,1.3,,1.5,2.0,,2.4,2.6,3.5,3.2,3.6
+R0655,48,male,secondary,medium,small_town,self_employed,10,5.1,relatives,0.7,5.0,6.9,4.9,7.1,3.3,3.9,5.9,3.6,6.0,7.0
+R0656,28,female,higher,medium,capital,self_employed,3.3,9.0,independent_media,8.8,,6.8,4.3,4.3,6.1,4.4,2.9,4.6,6.9,6.5
+R0657,45,female,higher,medium,city,student,2.3,8.6,independent_media,5.9,1.6,2.8,3.4,6.1,1.9,2.7,4.7,4.5,4.1,4.3
+R0658,55,male,secondary,100000+,small_town,unemployed,3.3,,tv,2.8,9.2,6.8,8.3,10,6.8,,затрудняюсь,9.0,7.4,8.9
+R0659,23,female,higher,medium,city,employed,1.7,5.9,youtube,6.2,затрудняюсь,затрудняюсь,2.6,3.7,3.6,,1.3,3.0,6.6,3.3
+R0660,53,male,vocational,medium,small_town,self_employed,8.8,5.8,social_media,3.1,5.4,8.5,8.4,7.3,7.3,9.9,6.5,8.3,9.1,-1
+R0661,не знаю,female,secondary,medium,small_town,unemployed,1.9,3.7,news_sites,7.4,2.7,0.4,1.3,,0.9,,,,2.9,3.6
+R0662,31,male,higher,high,city,unemployed,3.9,7.2,social_media,9.3,2.8,2.7,2.7,2.2,4.2,3.0,1.6,4.1,3.4,4.6
+R0663,36,male,higher,medium,city,employed,2.3,8.5,youtube,6.5,5.2,4.3,5.2,3.7,3.4,3.0,4.0,3.2,3.8,6.0
+R0664,,female,higher,medium,city,employed,2.3,5.7,youtube,5.2,,4.2,3.1,3.0,5.9,4.0,3.3,3.4,4.5,2.8
+R0665,18,female,higher,medium,city,self_employed,3.1,8.1,youtube,4.4,5.3,3.8,,4.5,7.6,5.4,5.9,5.4,7.5,7.0
+R0666,31,male,higher ,low,village,employed,1.7,3.7,tv,6.1,2.9,2.3,3.9,1.9,2.9,,0.5,3.5,1.4,3.4
+R0667,52,female,vocational,medium,city,unemployed,1.8,4.4,tv,6.4,2.2,3.4,1.9,2.6,1.4,0.9,0.9,,11,3.3
+R0668,37,male,vocational,medium,village,retired,8.2,5.8,telegram,3.3,8.4,7.1,6.1,9.5,6.4,8.2,9.7,9.8,7.6,8.3
+R0669,не знаю,female,vocational,medium,small_town,employed,9.6,3.2,church_community,1.6,5.0,5.2,,7.5,5.9,,,6.6,нет ответа,5.3
+R0670,31,male,higher,medium,capital,retired,3.4,6.8,independent_media,7.9,4.5,4.5,6.6,4.8,7.9,5.2,2.3,5.4,7.9,5.7
+R0671,30,male,higher,high,capital,student,3.4,9.4,youtube,8.2,6.2,5.9,4.9,4.5,6.0,7.1,4.8,6.7,4.0,
+R0672,44,male,secondary,medium,small_town,employed,7.2,5.6,tv,4.9,8.1,10,8.5,9.9,8.3,8.8,11,6.6,7.4,6.5
+R0673,41,female,higher,medium,capital,unemployed,2.3,7.3,telegram,5.4,2.0,3.3,4.6,2.3,,3.1,11,4.2,4.7,2.8
+R0674,18,male,secondary,medium,city,employed,1.4,3.3,news_sites,5.2,1.7,0.6,2.4,2.3,3.1,3.8,"5,0",2.4,1.6,4.9
+R0675,~35,female,higher,high,capital,employed,2.1,6.5,social_media,8.5,4.0,2.4,4.0,затрудняюсь,3.0,3.7,3.2,,3.1,3.3
+R0676,45,male,secondary,medium,small_town,employed,2.5,5,telegram,5.9,,1.8,,2.5,3.5,2.5,1.7,0.5,1.6,3.8
+R0677,не знаю,male,secondary,medium,small_town,self_employed,6.8,6.6,news_sites,0,8.9,8.6,6.5,7.4,7.5,6.7,,8.3,7.5,9.3
+R0678,44,female,higher,high,capital,self_employed,4.6,5,independent_media,3.0,6.2,4.9,3.9,2.5,4.6,6.6,5.8,3.0,5.5,
+R0679,30,male,higher,medium,city,retired,2.5,8.8,independent_media,8.6,3.1,1.1,2.0,1.8,2.3,,1.0,1.4,2.9,3.2
+R0680,44,male,vocational,low,small_town,self_employed,3.6,3.6,social_media,7.5,0.1,3.2,0,2.6,2.9,0,0,3.3,2.5,0.7
+R0681,75,male,secondary,low,small_town,retired,8.3,6.9,relatives,4.4,6.8,7.3,5.4,9.4,7.4,"5,0",5.1,4.1,5.5,3.6
+R0682,36,male,СРЕДНЕЕ,100000+,city,self_employed,2.4,9.2,independent_media,8.0,2.7,4.7,6.9,4.2,6.0,3.5,11,4.5,4.1,6.2
+R0683,40,male,СРЕДНЕЕ,,village,retired,8.4,1.0,tv,0.2,2.9,нет ответа,7.7,6.7,4.2,11,4.7,6.8,4.3,5.6
+R0684,65,female,vocational,medium,village,unemployed,9.1,4.4,relatives,3.7,5.3,5.4,5.8,7.9,5.4,3.9,7.6,3.6,7.7,5.5
+R0685,35,male,higher,medium,capital,employed,1.3,9.9,social_media,2.8,4.2,4.8,4.4,4.1,6.8,4.8,-1,2.9,6.5,5.3
+R0686,33,female,higher,medium,capital,self_employed,5.5,7.6,independent_media,4.3,4.7,6.6,4.8,4.2,9.4,4.9,5.3,5.1,6.0,7.3
+R0687,55,male,higher ,high,city,unemployed,2.4,8.1,social_media,3.0,3.8,5.1,3.6,2.9,,,6.2,7.1,5.0,5.4
+R0688,,male,secondary,medium,small_town,student,6.3,7.3,telegram,5.6,4.9,8.0,7.4,8.2,8.3,5.9,5.6,8.5,7.8,6.4
+R0689,,male,secondary,low,village,retired,6.5,очень интересуюсь,tv,4.5,8.4,7.8,-1,8.3,6.4,6.6,6.5,11,8.6,7.6
+R0690,33,male,higher,high,capital,unemployed,3.2,9.5,independent_media,6.6,4.5,4.4,4.1,1.0,2.9,4.3,2.5,3.9,затрудняюсь,6.0
+R0691,47,female,higher,high,capital,retired,3.6,,independent_media,5.4,6.1,,5.1,4.5,8.1,5.1,4.6,2.8,7.4,5.0
+R0692,40 лет,female,vocational,medium,city,self_employed,2.6,2.1,tv,6.1,1.9,2.8,,0.6,0.1,1.1,2.3,1.2,1.0,1.7
+R0693,24,female,higher,high,capital,employed,2.4,6.5,telegram,5.6,3.2,нет ответа,3.8,,3.2,3.5,4.1,2.6,5.0,4.6
+R0694,48,female,secondary,low,village,unemployed,1.6,3.7,tv,6.3,0,2.2,4.0,,3.2,0.1,1.8,3.8,1.6,0.4
+R0695,,female,secondary,low,small_town,self_employed,6.4,3.2,church_community,1.4,11,5.9,6.5,"5,0",4.1,4.9,,,5.1,4.4
+R0696,63,male,vocational,low,village,unemployed,8.9,5.9,tv,4.2,5.1,4.5,5.3,8.2,6.0,5.8,6.2,5.1,5.4,5.4
+R0697,67,female,,low,small_town,retired,8.8,7.3,tv,5.1,8.3,6.8,6.1,9.3,6.4,6.4,8.1,9.2,7.9,8.7
+R0698,53,female,vocational,medium,small_town,employed,0.7,3.9,telegram,8.9,,2.7,3.8,2.4,2.1,2.9,2.2,2.2,2.4,3.8
+R0699,56,female,vocational,low,small_town,retired,5.9,6.7,news_sites,6.2,11,7.4,6.3,8.6,8.4,8.3,6.0,,9.1,7.5
+R0700,63,female,vocational,low,small_town,unemployed,9.7,5.1,tv,0,затрудняюсь,6.5,7.3,затрудняюсь,4.9,6.2,8.0,4.6,6.3,4.1
+R0701,57,male,secondary,low,small_town,unemployed,1.3,2.7,news_sites,7.9,нет ответа,2.3,1.9,3.8,2.4,3.9,,1.7,1.1,нет ответа
+R0702,40 лет,male,secondary,medium,village,student,9.9,2.7,church_community,4.7,4.9,6.0,5.5,7.7,6.3,6.0,6.1,6.2,6.6,5.7
+R0703,57,female,Высшее,low,village,self_employed,8.3,4.0,tv,2.8,,4.7,7.0,7.7,6.9,,7.6,11,,5.0
+R0704,20,male,higher,high,capital,unemployed,1.6,8.4,telegram,9.2,4.1,2.3,5.8,2.6,3.3,2.4,1.9,3.7,4.4,4.2
+R0705,47,male,higher,medium,city,student,2.7,8.8,youtube,8.9,5.0,,5.5,5.1,7.9,5.3,3.8,,6.3,5.6
+R0706,46,female,higher,medium,city,employed,4.0,4.3,news_sites,6.2,3.0,1.9,0.8,1.5,2.8,1.3,1.8,1.8,нет ответа,
+R0707,33,female,higher,medium,city,retired,1.9,5.3,social_media,7.8,2.7,3.8,4.1,4.6,2.9,,1.8,4.3,1.7,3.1
+R0708,55,male,Высшее,low,village,retired,3.5,2.2,telegram,8.6,2.5,2.0,4.1,0.4,2.4,,2.6,1.4,затрудняюсь,3.3
+R0709,47,female,vocational,medium,small_town,employed,7.4,3.2,telegram,4.5,9.0,9.2,7.4,7.9,7.8,8.6,6.1,,,8.6
+R0710,20,female,higher,medium,city,employed,0,7.5,telegram,4.1,3.5,,3.6,1.0,4.5,4.6,1.5,нет ответа,2.0,4.7
+R0711,72,male,secondary,100000+,small_town,retired,9.5,3.0,church_community,0,4.1,3.7,5.3,8.3,5.5,3.8,4.1,4.7,2.7,5.4
+R0712,62,male,vocational,low,village,employed,9.5,4.1,tv,2.9,7.5,7.5,7.5,9.3,6.4,8.5,6.7,8.7,6.4,
+R0713,58,female,secondary,medium,small_town,employed,9.6,2.4,church_community,4.9,5.1,5.5,4.9,6.2,,5.6,3.3,6.6,3.7,4.7
+R0714,46,male,higher,medium,city,student,3.8,8.9,social_media,2.2,5.2,6.7,7.3,2.6,6.9,4.3,4.9,11,,
+R0715,35,male,higher,medium,city,retired,2.1,7.0,telegram,7.7,3.7,3.8,2.9,,нет ответа,2.6,2.3,2.8,4.3,3.9
+R0716,,female,secondary,low,small_town,student,1.5,6.6,news_sites,8.8,0.9,5.1,1.7,2.6,2.4,0,1.9,2.3,1.9,3.1
+R0717,26,female,higher,medium,city,retired,5.3,6.7,independent_media,7.1,6.1,4.1,6.6,,7.2,4.2,4.4,5.8,"5,0",7.1
+R0718,62,male,vocational,low,small_town,employed,8.0,3.8,relatives,4.9,5.5,8.0,5.8,9.8,3.5,7.1,5.2,6.3,5.0,4.1
+R0719,33,male,higher,high,city,unemployed,3.3,10,youtube,8.1,1.5,2.0,4.0,3.5,2.0,3.4,-1,6.2,5.6,2.7
+R0720,56,female,vocational,medium,city,retired,1.3,6.8,tv,6.3,2.6,1.9,4.4,0,3.0,1.8,1.8,2.0,3.7,3.8
+R0721,41,female,higher ,medium,small_town,student,3.5,4.8,news_sites,5.0,3.9,0.6,,0.8,1.5,1.9,3.0,2.3,1.6,1.3
+R0722,30,male,higher,medium,city,self_employed,0.9,2.5,tv,8.3,0.1,,2.0,2.3,1.9,0,0.6,"5,0",4.5,3.2
+R0723,,male,higher,medium,capital,employed,3.1,8.1,independent_media,4.6,3.1,5.7,0.9,"5,0",2.8,2.2,5.3,4.8,2.3,4.7
+R0724,,male,higher,low,small_town,retired,1.3,2.3,tv,8.5,0.4,,5.2,3.2,,4.6,1.8,нет ответа,3.1,2.9
+R0725,,male,higher,high,capital,unemployed,2.4,6.6,youtube,6.0,5.2,2.7,2.9,5.7,3.7,4.4,1.7,3.0,6.5,4.0
+R0726,32,male,higher,высокий,city,self_employed,5.4,5.8,telegram,4.8,4.6,затрудняюсь,1.9,3.3,-1,3.5,2.7,4.8,,1.6
+R0727,31,female,,medium,capital,unemployed,3.0,6.5,social_media,4.4,3.1,1.3,2.2,4.2,2.5,5.2,2.4,2.7,4.2,
+R0728,,female,secondary,medium,village,retired,2.9,низкий,telegram,5.4,1.5,2.3,4.0,2.1,1.8,4.2,,2.5,3.0,3.3
+R0729,57,female,secondary,low,village,unemployed,5.1,2.5,news_sites,1.5,7.4,7.4,нет ответа,8.2,6.2,6.6,5.4,8.9,7.1,7.0
+R0730,18,male,secondary,low,village,self_employed,5.9,7.3,tv,1.8,9.3,4.7,8.8,6.1,9.4,7.0,8.1,8.0,7.0,6.1
+R0731,18,male,higher,high,city,retired,2.0,низкий,social_media,6.1,1.9,2.4,1.8,0.7,3.2,4.3,3.0,3.2,5.6,2.0
+R0732,36,female,higher ,high,city,student,2.5,7.1,independent_media,6.5,5.8,4.4,7.1,2.9,7.4,3.7,4.3,5.1,5.2,4.4
+R0733,67,male,secondary,medium,village,employed,8.2,5.2,church_community,3.0,3.7,8.0,5.5,7.5,6.2,5.9,4.6,4.7,4.9,6.9
+R0734,34,male,higher,low,village,retired,3.5,2.6,tv,5.2,1.7,1.0,2.6,2.1,1.1,11,2.5,3.3,3.0,1.3
+R0735,33,male,secondary,low,small_town,unemployed,9.0,6.5,news_sites,0.3,7.2,5.4,10,7.1,8.5,7.4,8.0,7.4,7.6,затрудняюсь
+R0736,36,male,secondary,low,small_town,self_employed,1.3,4.6,social_media,7.6,0.1,4.0,3.4,4.5,1.3,-1,2.9,2.0,,6.4
+R0737,38,male,secondary,medium,city,self_employed,1.7,3.9,social_media,5.8,2.7,2.8,1.6,1.4,3.0,3.2,затрудняюсь,3.4,2.3,3.5
+R0738,40 лет,female,secondary,medium,village,student,6.9,1.8,tv,2.7,6.7,8.0,8.8,8.8,6.1,5.5,6.4,8.5,9.9,6.5
+R0739,unknown,male,higher,medium,city,employed,3.6,10,youtube,3.4,5.8,5.7,2.0,3.9,7.7,6.5,5.1,3.8,5.7,3.6
+R0740,,male,higher,medium,capital,retired,3.9,8.2,social_media,6.9,3.2,2.8,4.1,1.1,2.7,1.6,1.2,0.2,,4.2
+R0741,36,female,higher,medium,capital,employed,2.4,6.5,youtube,7.4,3.6,4.4,3.4,3.3,4.7,2.7,2.7,3.5,2.6,6.8
+R0742,35,male,higher,low,village,self_employed,1.0,5.7,social_media,8.1,нет ответа,0.5,2.7,,1.0,1.2,1.3,1.8,2.2,1.6
+R0743,49,male,higher,high,city,unemployed,1.2,7.4,social_media,4.8,6.8,4.9,4.7,,6.8,5.8,6.0,4.5,5.8,4.3
+R0744,,female,vocational,low,small_town,employed,8.1,3.7,church_community,3.3,4.3,6.0,6.0,9.7,4.7,5.1,4.6,,5.9,2.3
+R0745,30,female,vocational,low,small_town,unemployed,5.0,4.4,news_sites,2.2,7.5,6.9,8.1,7.5,5.8,7.0,,5.5,5.8,7.2
+R0746,,male,vocational,medium,village,employed,6.0,4.2,news_sites,0.1,6.4,,7.0,,,нет ответа,7.3,9.1,7.8,6.5
+R0747,30,female,higher,high,city,self_employed,5.8,5.4,independent_media,9.2,затрудняюсь,3.7,,2.2,,0.5,3.4,1.5,4.9,11
+R0748,69,male,,medium,village,student,7.9,6.3,relatives,3.7,6.1,7.2,4.8,5.1,6.2,7.9,2.9,7.3,6.7,7.9
+R0749,28,female,higher,medium,city,unemployed,1.7,6.7,telegram,5.1,4.2,2.5,3.6,затрудняюсь,,2.8,2.1,2.4,4.5,2.7
+R0750,37,male,higher,medium,capital,unemployed,2.9,6.6,independent_media,6.8,2.1,2.4,5.9,3.2,3.2,3.8,,4.9,3.9,4.6
+R0751,51,male,vocational,low,small_town,self_employed,6.3,6.3,social_media,1.2,10,8.5,7.4,10,6.4,,9.9,,7.7,7.3
+R0752,20,male,higher,medium,city,retired,3.3,8.5,youtube,6.8,3.7,1.7,4.4,1.8,3.2,3.4,,5.6,4.9,2.5
+R0753,40 лет,female,vocational,low,village,student,9.5,6.3,social_media,2.3,4.2,7.4,8.4,7.8,5.7,6.2,"5,0",8.1,9.0,6.0
+R0754,37,female,higher,low,city,retired,3.7,4.2,tv,7.1,2.1,1.6,3.0,0.8,2.6,3.4,2.0,5.6,5.0,4.4
+R0755,,female,secondary,low,city,student,0.1,3.7,telegram,7.5,1.0,0.9,,0.1,2.2,2.7,0.1,2.4,1.3,3.7
+R0756,unknown,male,higher,high,capital,student,6.2,7.3,telegram,5.1,6.8,6.9,7.1,4.1,7.9,4.7,5.6,5.1,6.3,7.9
+R0757,35,male,higher,medium,city,self_employed,3.0,5.4,telegram,3.7,4.0,4.0,7.0,,,4.2,4.0,5.9,6.3,6.7
+R0758,18,female,higher,high,city,self_employed,2.3,8.5,independent_media,5.6,2.7,6.1,2.8,2.3,3.4,4.2,3.4,3.6,4.7,4.6
+R0759,43,female,higher,medium,capital,employed,1.9,5,social_media,5.6,6.9,4.8,5.8,5.5,7.3,6.5,,4.4,4.4,4.6
+R0760,54,male,secondary,medium,small_town,retired,7.2,8.6,news_sites,0.1,8.1,5.9,6.1,7.5,7.1,9.1,7.7,8.3,6.5,6.1
+R0761,18,male,higher,high,capital,retired,1.5,8.8,social_media,8.6,2.7,0.4,4.1,4.8,,,11,11,4.3,6.4
+R0762,22,male,higher,high,city,self_employed,2.3,очень интересуюсь,youtube,5.1,6.0,5.5,6.3,3.5,5.6,11,6.3,6.1,-1,5.0
+R0763,35,male,secondary,low,village,employed,7.9,5.2,church_community,3.7,5.9,3.0,4.6,7.6,5.6,4.7,3.8,4.8,"5,0",4.4
+R0764,43,female,secondary,medium,small_town,self_employed,8.8,4.5,tv,4.6,6.1,2.7,5.9,5.7,5.1,5.4,6.2,5.2,4.9,5.6
+R0765,60,female,secondary,medium,village,self_employed,7.8,,tv,0.9,6.0,5.4,3.5,6.8,4.7,3.7,5.1,5.5,4.9,6.6
+R0766,57,male,secondary,medium,small_town,employed,8.1,4.8,tv,4.7,4.8,4.9,3.9,,4.8,4.7,6.6,7.3,8.0,3.9
+R0767,31,male,higher,medium,city,retired,2.1,6.5,youtube,7.2,4.5,3.3,4.3,2.8,1.8,4.4,,,4.4,6.4
+R0768,35,male,higher,high,capital,self_employed,4.7,5.7,social_media,5.3,4.2,3.8,4.7,5.7,8.2,6.9,5.4,5.7,7.4,5.9
+R0769,18,male,higher ,medium,city,unemployed,2.3,6.9,youtube,7.6,2.5,1.8,5.6,2.3,3.1,2.4,2.7,2.0,4.7,
+R0770,30,female,higher,medium,city,retired,3.2,8.7,social_media,6.8,6.6,4.6,4.0,,7.1,3.7,4.8,4.4,7.7,6.1
+R0771,61,male,vocational,низкий,village,unemployed,8.7,6.4,news_sites,4.0,7.5,8.3,6.7,7.5,6.9,7.1,6.2,8.3,7.1,7.9
+R0772,18,male,vocational,,small_town,self_employed,1.6,5.0,tv,4.8,2.1,,2.4,2.8,3.6,3.8,3.6,,0,2.7
+R0773,42,female,secondary,medium,small_town,unemployed,10,2.0,relatives,0,4.8,7.6,,7.5,5.3,4.8,5.8,4.1,5.7,5.3
+R0774,68,male,secondary,medium,small_town,retired,9.0,5.1,news_sites,2.7,7.1,10,6.3,8.5,7.2,7.7,9.2,8.7,7.2,8.0
+R0775,61,female,secondary,medium,village,self_employed,8.4,2.8,tv,2.4,затрудняюсь,6.6,11,,7.2,6.0,4.4,6.4,5.1,11
+R0776,40,male,higher,high,city,student,5.4,5,independent_media,5.5,3.4,5.8,4.0,,7.4,6.7,2.7,9.4,6.6,3.7
+R0777,69,female,vocational,medium,small_town,retired,10,4.6,church_community,1.9,6.1,5.6,,,5.3,,5.2,6.5,7.8,7.1
+R0778,62,male,secondary,medium,small_town,retired,9.0,5.1,tv,3.4,5.3,4.4,5.5,9.8,2.8,4.6,3.6,4.6,4.8,3.5
+R0779,,male,vocational,low,village,student,10,2.9,church_community,1.2,4.6,7.5,6.5,5.3,3.6,6.3,7.0,5.2,4.8,4.7
+R0780,50,female,vocational,low,small_town,retired,6.7,5.1,relatives,2.2,5.2,5.7,,7.9,5.0,6.0,5.0,6.0,5.0,2.2
+R0781,24,male,Высшее,medium,city,student,2.6,8.6,youtube,7.5,6.5,5.4,,4.1,,4.1,4.6,5.4,6.9,6.7
+R0782,58,male,secondary,medium,village,unemployed,5.8,4.0,news_sites,2.0,9.7,6.1,8.7,,9.3,7.9,6.0,7.6,7.2,9.3
+R0783,54,female,vocational,low,small_town,self_employed,7.1,5.9,social_media,1.1,5.7,7.3,8.0,10,8.1,7.4,затрудняюсь,7.0,7.9,7.7
+R0784,49,male,secondary,low,small_town,unemployed,9.5,6.0,tv,3.7,5.5,3.5,6.6,,2.7,5.3,5.2,-1,,4.0
+R0785,40,female,secondary,medium,village,unemployed,9.4,очень интересуюсь,relatives,4.6,5.7,5.0,4.8,7.5,затрудняюсь,5.9,4.4,5.0,3.5,5.4
+R0786,27,female,higher,medium,capital,unemployed,3.3,8.6,social_media,3.0,5.9,6.8,7.3,,6.7,4.3,4.3,4.4,5.9,6.1
+R0787,69,female,secondary,low,small_town,employed,9.1,5.1,relatives,3.8,7.4,7.9,,9.4,5.5,4.2,4.7,5.1,3.7,5.3
+R0788,35,male,higher,high,city,student,5.2,7.1,social_media,6.5,4.8,4.9,7.4,4.6,7.4,4.5,4.9,,9.0,3.4
+R0789,18,male,higher,high,city,self_employed,0,7.6,telegram,9.3,1.1,5.7,"5,0",2.9,2.4,2.6,1.7,5.7,5.1,4.3
+R0790,39,male,vocational,low,village,employed,3.3,1.9,telegram,8.2,1.5,0.9,2.9,0.7,3.2,0.6,1.5,0.0,3.0,2.4
+R0791,53,male,secondary,100000+,small_town,unemployed,7.2,5.0,relatives,3.6,5.1,6.7,7.4,7.7,5.8,3.9,6.8,4.5,6.7,
+R0792,38,male,vocational,medium,small_town,unemployed,8.3,3.3,tv,3.5,4.6,6.7,7.4,7.5,5.5,-1,6.4,6.5,6.3,7.4
+R0793,40,female,higher,high,city,employed,3.6,6.2,telegram,6.2,5.4,затрудняюсь,5.2,2.8,6.0,5.1,4.3,8.5,5.6,11
+R0794,51,female,vocational,low,village,employed,10,2.5,relatives,1.1,5.7,4.4,6.2,7.6,7.5,6.1,7.1,5.3,4.9,7.9
+R0795,30,female,secondary,medium,small_town,student,1.3,5.4,social_media,9.8,0.8,4.0,1.3,2.0,,1.6,0,3.5,3.0,0
+R0796,36,female,secondary,medium,village,student,7.4,6.7,telegram,0,8.1,7.0,6.0,9.3,11,8.0,6.8,9.0,,8.0
+R0797,,male,higher,medium,city,student,2.9,8.9,social_media,8.5,,6.3,4.7,3.0,5.3,5.5,3.4,4.4,6.5,5.7
+R0798,unknown,female,higher,medium,city,unemployed,4.3,9.5,social_media,6.1,3.8,5.4,4.5,4.0,8.4,5.1,5.1,4.4,8.2,4.1
+R0799,39,female,vocational,low,village,retired,2.9,6.1,telegram,8.4,3.2,2.3,2.9,3.9,1.5,1.8,,3.9,,3.9
+R0800,,male,,low,small_town,student,6.3,7.4,telegram,4.8,5.1,7.5,6.3,9.9,7.4,затрудняюсь,7.0,6.5,7.2,8.7
+R0801,54,male,secondary,low,village,self_employed,9.5,5.6,relatives,4.7,5.0,6.8,5.5,5.9,2.1,5.5,4.9,-1,2.8,6.1
+R0802,unknown,male,higher,medium,city,self_employed,4.6,8.4,social_media,5.1,2.0,0.9,4.6,2.0,4.4,,3.8,нет ответа,5.1,0.7
+R0803,40,male,secondary,medium,village,self_employed,4.3,3.0,telegram,9.0,1.5,-1,2.2,2.7,2.3,2.0,3.3,1.7,2.2,2.2
+R0804,,female,secondary,low,village,self_employed,6.5,5.6,social_media,4.3,,8.9,8.0,7.7,5.9,7.4,9.1,8.3,,9.4
+R0805,74,female,secondary,low,village,unemployed,9.1,2.6,church_community,3.0,5.2,6.8,4.0,8.9,1.8,3.6,3.3,4.9,6.8,
+R0806,46,female,secondary,medium,village,student,10,5.5,relatives,0.3,5.1,-1,6.9,8.8,3.3,4.1,4.6,5.9,5.0,7.9
+R0807,30,male,higher,low,city,unemployed,0.8,4.1,tv,6.2,3.6,1.6,1.4,1.9,3.6,0,0,1.2,,2.4
+R0808,28,male,secondary,medium,small_town,employed,6.1,6.9,tv,3.1,9.4,7.8,-1,9.2,-1,9.3,5.9,7.5,затрудняюсь,6.2
+R0809,25,male,higher,high,city,student,3.8,9.0,telegram,6.4,,4.8,затрудняюсь,3.4,6.0,,5.5,5.9,7.2,6.1
+R0810,31,male,higher,high,capital,retired,0.2,8.4,telegram,5.0,3.7,3.1,3.7,2.5,3.5,2.6,,4.8,,
+R0811,29,male,vocational,low,village,employed,1.5,0.2,news_sites,8.9,1.3,2.0,4.3,,3.3,1.2,2.1,2.9,4.6,0
+R0812,28,female,higher,high,capital,unemployed,5.1,5.3,telegram,7.1,1.9,4.0,4.1,3.9,3.4,4.3,1.4,5.0,3.3,3.7
+R0813,29,male,higher,medium,capital,unemployed,2.9,9.3,social_media,6.6,3.0,2.4,,,1.9,3.3,3.7,2.4,4.6,3.5
+R0814,76,male,vocational,medium,small_town,unemployed,10,5,tv,1.0,4.6,6.0,7.4,8.9,5.1,1.9,2.8,4.1,"5,0",4.5
+R0815,18,male,higher,high,capital,student,2.6,6.5,youtube,4.3,1.7,3.0,3.9,3.1,0.8,3.1,3.3,3.2,6.0,5.2
+R0816,35,male,higher,high,capital,unemployed,3.6,5.7,independent_media,5.7,2.7,1.8,4.2,2.4,нет ответа,,2.1,,,4.6
+R0817,72,male,vocational,100000+,village,unemployed,8.9,6.7,tv,2.8,4.7,4.7,5.0,6.7,4.8,5.7,6.4,7.3,,7.7
+R0818,18,female,higher,medium,city,employed,2.1,5.4,telegram,8.2,2.3,2.6,2.1,2.1,2.9,1.7,3.1,2.1,5.2,1.7
+R0819,72,male,secondary,medium,village,employed,8.4,3.6,tv,0.9,9.3,7.4,7.1,9.6,7.0,7.2,5.7,9.8,8.4,6.6
+R0820,43,female,secondary,medium,village,student,2.5,3.8,news_sites,7.0,1.7,3.7,3.1,1.9,0.3,1.6,0.7,2.2,2.0,4.7
+R0821,40,male,vocational,low,small_town,unemployed,6.9,5.6,tv,7.3,затрудняюсь,,9.7,7.9,6.3,6.6,4.6,8.0,7.8,7.1
+R0822,40,female,vocational,low,city,student,1.7,4.2,news_sites,4.6,1.9,2.6,1.6,,,2.2,-1,1.3,11,2.2
+R0823,34,male,higher,,capital,employed,2.3,7.1,youtube,4.8,6.9,2.6,5.8,0.9,1.4,3.7,4.7,3.5,4.8,6.9
+R0824,unknown,female,higher,medium,capital,student,1.7,10,independent_media,6.9,4.9,4.0,4.2,,9.7,5.8,5.1,6.5,5.9,5.0
+R0825,76,female,secondary,medium,village,student,6.4,5.5,tv,0.5,8.0,"5,0",-1,8.7,7.5,4.8,10,9.6,8.7,7.7
+R0826,42,male,higher,medium,city,retired,2.1,6.8,youtube,5.1,1.8,5.4,11,5.5,1.1,"5,0",,2.6,5.5,6.1
+R0827,,male,higher,низкий,capital,employed,2.9,8.4,youtube,6.3,,3.1,,3.7,,2.6,3.2,4.5,6.7,4.5
+R0828,45,male,higher,medium,city,retired,3.5,6.7,independent_media,6.4,2.5,1.4,3.5,2.9,3.1,4.8,3.0,3.8,2.0,5.6
+R0829,76,male,secondary,low,village,student,8.5,2.3,tv,5.8,4.0,5.9,4.7,5.9,6.3,5.9,3.5,3.4,8.8,4.3
+R0830,18,female,higher,medium,capital,unemployed,1.0,6.9,social_media,7.1,3.3,3.1,5.2,2.3,1.4,2.0,1.8,4.5,6.3,2.5
+R0831,34,female,vocational,medium,small_town,retired,6.9,3.5,telegram,3.0,7.0,4.7,6.8,7.1,6.6,9.1,8.7,7.3,7.6,7.7
+R0832,42,male,vocational,medium,village,self_employed,10,5.0,tv,3.8,,5.7,4.6,8.4,5.5,4.8,6.5,6.2,5.5,5.7
+R0833,70,male,Высшее,medium,village,student,6.8,6.2,tv,2.5,6.0,,9.4,7.0,7.9,7.9,5.6,5.3,,7.2
+R0834,47,male,higher ,high,capital,retired,3.0,7.3,telegram,7.6,2.5,4.7,6.3,2.0,1.0,3.3,4.3,,5.7,4.1
+R0835,44,female,vocational,low,small_town,employed,1.8,4.2,news_sites,10,,0,3.3,0,3.1,2.6,1.2,2.5,,2.9
+R0836,52,female,Высшее,medium,village,self_employed,7.5,6.2,tv,5.8,8.1,,,8.3,7.5,5.7,8.1,8.6,9.4,6.5
+R0837,72,female,secondary,medium,village,employed,7.8,3.3,relatives,2.5,4.5,,5.0,5.3,3.7,4.7,6.0,5.2,4.9,4.2
+R0838,53,female,secondary,medium,village,employed,6.8,2.9,tv,2.0,,5.2,,6.5,4.4,8.3,5.2,,6.5,6.1
+R0839,,male,secondary,medium,village,unemployed,6.7,8.2,telegram,5.8,9.5,9.8,8.1,8.6,6.4,-1,6.5,,9.7,6.5
+R0840,56,female,higher,medium,city,employed,5.0,9.3,telegram,7.6,,7.1,6.6,6.2,7.9,5.2,2.5,7.3,5.7,4.7
+R0841,36,male,higher,high,capital,employed,5.4,5.8,telegram,7.6,2.0,0.9,2.5,4.5,3.2,,1.7,4.0,"5,0",3.9
+R0842,60,male,secondary,low,small_town,employed,9.3,очень интересуюсь,church_community,2.8,8.1,,2.7,6.3,5.5,,6.2,5.5,6.8,5.0
+R0843,не знаю,male,higher,medium,city,retired,1.9,5.3,independent_media,6.9,0.8,4.3,4.9,2.5,4.1,2.6,5.2,3.0,5.2,3.9
+R0844,36,female,higher,high,city,student,4.2,4.8,independent_media,5.3,2.8,3.2,4.9,2.4,3.2,4.7,3.9,1.8,3.4,3.7
+R0845,27,male,higher,medium,capital,self_employed,2.3,4.5,telegram,8.0,2.7,3.5,4.0,3.9,4.4,4.5,1.8,5.2,4.1,11
+R0846,42,male,vocational,medium,village,self_employed,5.2,4.3,tv,0.9,6.7,6.3,7.0,9.0,5.0,6.8,,6.4,8.5,7.4
+R0847,47,male,higher,высокий,city,self_employed,2.1,7.0,telegram,7.8,3.2,2.1,5.7,3.8,3.8,1.6,1.8,4.3,4.2,2.6
+R0848,28,female,higher,средний,capital,retired,0,,independent_media,4.8,2.4,0.1,4.6,2.2,3.9,6.7,,,5.4,4.1
+R0849,,female,higher,high,city,student,0.6,7.8,independent_media,7.5,1.9,4.0,,1.8,5.4,1.5,3.7,3.2,5.3,4.8
+R0850,27,female,higher,high,capital,retired,2.9,9.0,youtube,8.9,7.6,5.4,5.1,5.2,7.3,2.7,4.9,5.7,нет ответа,
+R0851,48,male,secondary,medium,village,employed,6.6,5.4,social_media,4.4,11,9.7,6.4,8.8,6.3,6.5,9.7,9.2,7.8,7.4
+R0852,56,female,,low,village,employed,7.4,3.0,tv,4.1,6.6,4.5,5.0,,5.6,,5.2,4.6,6.4,4.4
+R0853,29,female,higher,medium,capital,self_employed,4.8,9.0,telegram,5.9,2.5,1.7,2.6,4.4,4.5,5.8,3.1,3.8,2.8,4.5
+R0854,31,female,higher,medium,capital,self_employed,2.9,8.5,telegram,3.1,5.7,3.3,3.0,4.0,3.2,3.7,4.9,3.0,3.6,1.9
+R0855,58,male,secondary,low,small_town,unemployed,8.8,4.6,tv,7.2,7.7,6.8,5.9,9.7,6.5,5.4,6.9,7.9,8.4,8.4
+R0856,28,female,higher,medium,city,unemployed,1.3,6.7,youtube,3.4,1.8,4.5,4.8,2.5,4.3,2.6,3.9,,5.2,5.2
+R0857,20,male,higher,medium,capital,student,4.3,9.2,youtube,3.8,-1,4.4,5.4,5.6,3.8,5.1,4.7,5.3,9.0,6.2
+R0858,59,male,,medium,village,employed,9.1,7.2,telegram,4.1,6.7,8.3,8.9,6.6,4.6,6.8,6.2,7.0,9.4,7.2
+R0859,40 лет,female,higher,medium,village,student,2.3,4.2,social_media,5.2,0.9,,4.7,4.5,5.7,,3.3,2.5,4.3,4.2
+R0860,65,female,secondary,low,small_town,self_employed,8.6,7.4,news_sites,6.9,8.3,7.9,10,6.0,,,7.8,8.0,8.5,6.1
+R0861,38,male,Высшее,high,capital,retired,2.9,7.3,telegram,9.0,4.2,5.3,7.0,2.0,7.2,2.6,4.2,5.4,5.4,5.0
+R0862,28,female,higher,medium,capital,student,3.1,6.1,independent_media,7.7,3.0,2.5,,"5,0",3.8,затрудняюсь,2.2,2.7,2.7,4.5
+R0863,28,female,СРЕДНЕЕ,low,village,employed,6.3,3.8,news_sites,1.9,6.9,7.1,6.9,9.8,6.5,8.2,7.6,7.6,8.2,8.3
+R0864,,female,higher,medium,city,self_employed,3.0,5.8,youtube,10,2.9,1.6,4.9,2.3,1.2,,1.5,4.6,,3.6
+R0865,,male,secondary,medium,village,retired,7.6,5.6,social_media,2.6,6.6,4.7,6.3,8.1,5.9,7.3,9.1,5.2,9.3,6.9
+R0866,37,male,Высшее,low,village,retired,1.1,3.4,social_media,8.1,,2.4,3.2,2.1,,2.7,1.9,1.2,0.6,5.2
+R0867,unknown,female,secondary,low,village,self_employed,9.7,2.6,relatives,3.5,4.8,,5.4,6.4,4.5,,4.3,5.6,6.5,4.8
+R0868,62,male,vocational,low,small_town,employed,6.6,4.6,telegram,3.9,7.3,7.7,7.4,5.1,5.5,6.9,,7.3,8.9,8.7
+R0869,,male,vocational,высокий,village,student,10,2.3,tv,1.0,,5.7,4.0,7.6,,4.2,5.3,5.8,4.9,6.2
+R0870,70,female,vocational,medium,small_town,retired,6.9,3.7,relatives,1.4,5.4,2.9,6.2,7.4,5.2,7.2,5.8,3.2,5.1,
+R0871,51,male,vocational,medium,small_town,student,8.3,4.8,relatives,6.0,,6.8,4.5,6.2,4.3,5.0,,5.6,3.9,6.1
+R0872,52,female,higher,medium,city,employed,1.3,очень интересуюсь,social_media,5.5,"5,0",,4.7,3.6,3.9,4.0,4.9,2.8,5.0,5.3
+R0873,27,male,higher,medium,city,employed,4.7,9.0,social_media,6.3,5.9,4.2,7.0,,7.1,4.7,6.8,5.6,6.3,4.8
+R0874,39,female,higher,high,capital,self_employed,6.1,7.1,social_media,7.2,6.7,4.9,3.2,5.2,8.5,3.5,5.2,4.9,нет ответа,
+R0875,27,male,higher,medium,capital,employed,3.9,8.0,youtube,5.8,3.3,4.0,5.5,1.9,3.8,3.9,3.3,4.6,4.3,затрудняюсь
+R0876,47,female,vocational,medium,small_town,unemployed,9.3,7.0,social_media,0,7.0,5.1,6.7,8.0,7.1,4.6,8.8,9.4,9.1,
+R0877,61,female,secondary,low,small_town,self_employed,8.6,4.6,tv,2.0,,4.8,5.1,8.1,5.7,6.6,6.5,4.9,4.6,6.4
+R0878,43,male,higher,medium,city,unemployed,0.7,9.2,youtube,6.6,,2.9,2.9,,3.5,11,3.1,3.7,4.8,4.9
+R0879,30,female,higher,средний,city,retired,2.1,7.6,social_media,6.0,2.0,2.2,"5,0",1.9,2.9,3.0,3.2,3.1,6.7,затрудняюсь
+R0880,39,female,vocational,low,city,employed,0.6,4.4,telegram,9.7,3.2,2.2,0,2.6,3.1,0,2.5,0.0,3.9,2.7
+R0881,64,female,secondary,low,small_town,retired,9.5,6.7,social_media,0.5,6.8,6.3,7.2,5.4,7.7,6.4,6.7,6.5,8.2,6.5
+R0882,70,male,vocational,low,small_town,student,6.3,3.6,relatives,1.6,,6.8,4.5,7.0,5.2,,6.2,затрудняюсь,5.8,3.8
+R0883,22,female,higher,medium,city,retired,5.0,7.8,telegram,7.0,5.4,4.7,8.1,6.0,8.0,5.2,3.4,5.1,4.9,6.7
+R0884,40,male,higher,medium,capital,student,1.9,6.2,youtube,3.8,2.0,2.3,затрудняюсь,1.8,2.9,4.8,2.1,2.6,,3.4
+R0885,64,female,vocational,medium,small_town,unemployed,10,4.9,social_media,3.3,8.0,7.1,8.2,,,6.0,7.4,,5.4,9.6
+R0886,40,male,,medium,small_town,student,2.1,0.9,tv,8.4,1.0,4.0,1.0,1.9,затрудняюсь,1.6,0,3.1,3.8,2.7
+R0887,35,male,higher,medium,capital,retired,1.6,7.7,youtube,8.5,3.8,6.2,5.9,7.1,6.1,3.7,4.4,6.0,7.1,4.6
+R0888,38,male,higher,high,city,retired,4.6,7.4,youtube,6.5,6.3,5.4,5.1,3.6,6.5,4.0,11,7.4,7.0,5.2
+R0889,44,female,secondary,low,small_town,retired,6.9,4.5,news_sites,0.3,8.4,9.1,,-1,7.5,8.8,9.2,8.4,7.4,7.4
+R0890,30,male,higher,medium,city,student,4.3,5.2,youtube,4.4,5.0,4.5,5.4,3.8,7.3,4.8,6.2,3.4,5.2,5.9
+R0891,,male,higher,high,capital,retired,2.2,7.7,telegram,6.1,4.3,5.0,4.0,4.0,9.0,4.2,5.2,3.7,7.0,6.0
+R0892,32,female,vocational,low,small_town,unemployed,8.9,3.2,relatives,5.0,4.7,4.6,6.7,,5.0,4.7,4.7,5.5,5.1,
+R0893,,male,secondary,low,village,self_employed,7.5,6.6,tv,2.8,4.9,-1,3.2,7.4,6.4,6.6,7.8,4.3,3.1,
+R0894,62,female,secondary,medium,village,unemployed,3.6,2.2,tv,5.8,1.0,0.6,3.2,3.8,3.2,2.7,1.5,3.1,2.4,0.6
+R0895,41,male,higher,100000+,city,unemployed,4.1,5.4,telegram,8.0,5.0,5.5,5.5,3.4,8.9,2.6,4.2,,4.8,7.1
+R0896,50,male,secondary,medium,small_town,unemployed,0.7,3.6,news_sites,6.1,1.9,0,3.1,1.3,0.0,0.8,2.7,,4.0,нет ответа
+R0897,47,female,higher,low,village,student,4.5,1.8,news_sites,4.5,,затрудняюсь,2.6,3.4,3.0,2.5,3.4,2.5,2.2,0.8
+R0898,55,male,secondary,low,small_town,retired,9.3,5.6,tv,0.3,6.6,7.4,9.4,7.7,6.6,6.4,8.7,6.7,"5,0",7.8
+R0899,31,male,higher,medium,capital,self_employed,1.2,8.1,social_media,3.6,2.8,3.3,7.2,нет ответа,6.6,4.1,3.9,"5,0","5,0",5.0
+R0900,,male,higher,high,capital,student,4.8,5,social_media,2.9,5.3,3.6,3.8,6.1,7.8,6.2,4.7,,3.2,4.5
+R0901,32,female,higher,high,capital,self_employed,3.8,5.3,social_media,5.6,2.7,4.3,3.8,1.5,0,1.5,4.9,4.2,3.4,
+R0902,,female,vocational,medium,small_town,unemployed,8.3,5.0,relatives,1.4,6.6,6.0,6.0,5.8,5.2,4.8,4.3,,2.5,6.0
+R0903,22,male,higher,high,city,student,3.8,7.0,youtube,6.9,2.1,1.7,3.6,2.8,3.5,2.7,3.0,3.5,1.9,6.0
+R0904,,male,secondary,medium,village,unemployed,8.5,6.5,tv,1.6,7.6,7.6,8.7,7.3,7.7,,8.9,8.0,6.9,6.3
+R0905,23,male,higher,high,city,employed,2.0,9.4,independent_media,10,3.2,нет ответа,4.1,4.5,2.5,0.8,затрудняюсь,4.6,5.5,3.0
+R0906,85,female,vocational,medium,village,unemployed,9.3,очень интересуюсь,relatives,4.7,7.1,5.1,6.1,7.2,4.5,5.4,5.5,2.6,6.8,затрудняюсь
+R0907,69,male,secondary,low,village,retired,10,2.7,tv,4.4,5.6,8.0,4.3,10,6.0,6.5,6.6,5.7,,2.7
+R0908,76,female,secondary,medium,village,retired,7.9,5.9,tv,4.8,4.8,6.3,3.3,6.4,6.7,7.4,,4.5,5.7,4.8
+R0909,55,female,vocational,medium,village,retired,10,низкий,social_media,6.4,5.8,7.1,6.9,9.8,"5,0",,8.5,8.9,7.7,8.5
+R0910,68,female,vocational,low,small_town,employed,4.5,7.2,tv,5.8,8.5,11,затрудняюсь,9.0,нет ответа,8.9,9.5,6.7,7.8,9.7
+R0911,66,female,vocational,medium,village,unemployed,7.2,очень интересуюсь,social_media,5.3,8.4,9.0,7.0,10,5.9,9.2,7.1,8.7,8.7,7.4
+R0912,,female,higher,medium,capital,student,3.0,6.2,social_media,5.9,2.4,4.2,3.9,1.0,2.5,4.2,2.3,4.3,4.3,нет ответа
+R0913,56,female,vocational,low,small_town,student,6.1,5.0,telegram,6.5,,7.8,7.3,8.4,,8.1,,,8.3,11
+R0914,23,male,СРЕДНЕЕ,low,village,retired,2.0,0.8,tv,7.0,1.4,2.4,1.8,,2.1,3.2,2.4,4.3,2.4,3.2
+R0915,19,male,higher,medium,capital,unemployed,4.9,9.5,telegram,6.5,4.1,6.6,5.6,5.2,6.6,4.6,2.3,5.5,,4.5
+R0916,52,male,higher,high,city,unemployed,1.2,6.2,social_media,5.9,2.0,2.0,4.8,2.5,1.7,2.7,,1.9,5.5,5.2
+R0917,43,male,vocational,low,village,employed,9.1,2.8,church_community,2.1,5.1,6.3,4.6,6.8,4.8,3.9,-1,5.1,7.4,
+R0918,47,male,vocational,medium,small_town,unemployed,9.2,3.2,church_community,4.2,,3.0,5.9,8.0,3.4,5.9,5.1,3.7,7.2,3.9
+R0919,45,male,higher,medium,city,retired,1.2,5.2,social_media,7.2,2.6,1.3,2.3,2.4,2.1,,0,затрудняюсь,5.4,5.9
+R0920,,male,higher,low,city,unemployed,2.7,1.4,tv,7.1,2.1,0.2,0,0,2.6,1.3,2.7,2.2,5.5,2.8
+R0921,19,male,higher,high,capital,unemployed,1.7,9.0,social_media,6.3,6.6,4.5,5.6,6.4,8.9,5.5,3.8,6.5,,3.7
+R0922,30,female,higher,medium,capital,employed,0.6,7.1,youtube,5.8,,2.4,3.7,5.1,4.0,,3.1,3.8,5.1,2.9
+R0923,21,female,higher,medium,city,student,3.6,очень интересуюсь,independent_media,9.8,,4.2,-1,4.2,4.8,,2.0,3.5,4.4,3.0
+R0924,~35,female,higher,medium,capital,self_employed,4.0,9.0,telegram,6.1,1.8,1.8,6.9,2.2,,11,0.8,5.9,3.5,4.0
+R0925,71,male,higher ,low,small_town,student,7.1,4.5,relatives,1.7,5.0,6.5,"5,0",7.5,5.9,6.4,5.4,6.7,3.0,5.9
+R0926,41,female,vocational,low,small_town,self_employed,9.9,3.8,relatives,4.5,5.6,4.4,6.0,6.1,7.2,6.5,4.0,4.0,6.3,5.0
+R0927,27,female,vocational,medium,city,student,4.5,4.3,tv,7.0,4.0,4.3,3.3,1.9,1.3,2.3,3.0,2.0,4.0,3.6
+R0928,23,male,higher,высокий,city,unemployed,4.1,5.5,social_media,7.5,4.3,5.2,5.3,1.6,8.1,3.0,4.3,5.1,6.6,6.5
+R0929,31,female,higher ,high,capital,employed,5.4,8.5,independent_media,4.9,2.7,4.6,6.1,5.4,4.6,5.9,8.3,5.6,6.9,2.8
+R0930,46,female,higher,low,city,student,0.1,5.8,tv,6.4,1.0,1.8,0.9,2.2,1.5,2.8,1.6,1.8,3.0,
+R0931,52,male,secondary,medium,village,self_employed,8.4,3.7,news_sites,2.8,8.4,7.5,8.0,8.9,6.9,8.3,8.5,7.8,7.2,7.0
+R0932,55,female,vocational,medium,city,employed,1.1,3.8,tv,8.5,3.5,2.4,1.7,0,2.2,3.2,2.3,3.6,3.0,0.3
+R0933,69,female,secondary,low,village,student,9.4,2.7,church_community,2.0,,3.8,6.0,8.8,4.8,8.1,4.7,5.7,2.7,8.0
+R0934,unknown,male,vocational,low,city,retired,1.4,5.4,tv,8.3,2.8,2.0,,1.8,2.1,2.0,3.2,2.7,затрудняюсь,3.2
+R0935,71,male,vocational,medium,village,retired,6.5,5.7,social_media,2.4,8.6,10,7.5,,5.4,8.0,8.1,,7.6,8.7
+R0936,36,female,higher,high,city,self_employed,3.5,7.8,social_media,5.4,5.5,,5.8,6.4,5.2,4.4,4.7,5.3,,6.1
+R0937,,female,vocational,medium,village,employed,6.6,4.1,tv,2.1,7.5,,7.6,9.3,10,8.7,8.5,5.8,7.0,9.6
+R0938,43,female,secondary,low,small_town,self_employed,2.9,4.3,tv,9.3,3.0,,4.4,1.1,1.5,1.2,2.7,0.7,1.9,
+R0939,не знаю,female,vocational,low,village,self_employed,9.7,5,relatives,2.6,,4.7,2.3,6.7,4.5,4.4,4.3,6.8,-1,4.7
+R0940,33,male,higher,medium,city,retired,3.3,5.6,independent_media,6.3,2.7,0.8,4.4,2.1,0.9,2.1,4.0,2.9,затрудняюсь,4.1
+R0941,32,female,higher,high,capital,employed,2.9,6.0,telegram,6.6,3.5,,4.7,2.9,3.3,2.3,,3.8,2.8,5.3
+R0942,,male,высшее,medium,city,student,2.7,низкий,independent_media,5.7,4.2,5.1,5.5,4.2,7.5,5.9,6.4,затрудняюсь,5.8,6.0
+R0943,37,male,higher,high,city,employed,3.6,7.0,youtube,7.1,5.2,5.1,6.7,4.5,5.5,5.8,4.1,1.4,4.4,6.2
+R0944,40 лет,male,secondary,medium,village,retired,8.9,4.4,tv,2.1,3.8,6.6,3.8,6.2,5.8,6.4,7.1,,4.0,4.6
+R0945,31,male,higher,medium,capital,student,1.5,5.0,telegram,5.0,7.5,4.4,3.9,3.9,,6.1,7.8,затрудняюсь,7.2,2.3
+R0946,54,male,secondary,low,small_town,employed,8.0,6.0,tv,1.6,4.6,6.9,4.2,7.4,4.8,6.7,5.5,2.2,4.1,8.3
+R0947,40 лет,male,secondary,low,small_town,student,10,5.9,news_sites,1.6,,7.8,9.1,7.8,7.0,9.2,6.9,,7.0,7.9
+R0948,59,male,secondary,средний,small_town,self_employed,7.8,низкий,social_media,1.3,8.3,7.5,8.1,8.0,затрудняюсь,7.3,8.4,,-1,8.2
+R0949,40,male,higher,high,city,self_employed,1.8,6.2,telegram,8.3,2.7,3.6,5.4,3.9,4.3,2.3,2.1,5.0,3.3,1.6
+R0950,64,female,secondary,medium,small_town,employed,5.5,4.7,church_community,2.1,11,5.7,5.1,"5,0",6.2,6.1,,5.1,7.2,5.7
+R0951,45,male,higher,medium,capital,employed,6.9,9.3,independent_media,7.7,7.0,4.6,7.2,4.4,6.0,4.7,6.3,4.6,5.5,2.0
+R0952,,female,higher,medium,capital,retired,3.1,10,independent_media,6.4,0.6,5.0,4.1,3.0,3.0,3.9,2.4,1.6,7.5,нет ответа
+R0953,34,female,higher,medium,capital,retired,2.0,6.2,independent_media,6.5,3.0,-1,,3.6,4.0,2.4,4.2,3.6,5.5,2.2
+R0954,23,female,higher,medium,capital,employed,4.4,9.1,social_media,6.1,3.8,"5,0",2.3,2.3,4.1,1.0,2.4,5.0,5.0,4.0
+R0955,53,female,secondary,low,village,student,7.7,6.6,social_media,2.9,9.0,5.9,7.2,9.4,5.3,8.6,7.1,8.1,8.0,7.9
+R0956,27,female,higher,high,capital,unemployed,4.0,7.9,social_media,5.6,4.7,4.4,4.7,6.5,7.1,4.6,4.9,3.8,6.4,7.1
+R0957,57,female,secondary,medium,village,student,8.9,3.1,church_community,0,6.3,нет ответа,5.5,8.2,3.3,затрудняюсь,,,4.5,5.8
+R0958,31,male,higher,medium,city,self_employed,4.1,8.4,youtube,4.4,,4.4,5.4,3.6,7.4,4.7,4.4,5.8,11,3.7
+R0959,unknown,male,vocational,medium,small_town,self_employed,7.0,,telegram,8.7,8.6,8.4,,6.9,7.3,6.5,7.5,8.1,8.4,7.3
+R0960,34,male,higher,medium,village,employed,2.3,2.5,news_sites,6.1,3.7,2.4,4.1,0.6,-1,"5,0",2.8,2.5,2.6,0
+R0961,~35,female,higher,medium,village,student,1.2,6.2,tv,4.3,4.5,3.2,2.0,2.8,2.7,3.1,1.9,2.7,затрудняюсь,2.2
+R0962,,female,higher,medium,capital,employed,1.3,7.8,telegram,6.4,1.5,2.4,3.9,1.4,3.2,,,5.2,4.5,2.0
+R0963,18,male,,high,city,employed,3.1,5.6,telegram,7.3,3.0,2.8,4.2,1.3,2.0,1.1,2.1,4.5,5.3,3.2
+R0964,42,female,secondary,100000+,small_town,retired,5.9,6.7,tv,2.8,7.3,7.8,9.2,8.3,7.1,6.1,8.1,6.8,,7.4
+R0965,30,female,higher,medium,capital,self_employed,2.5,8.2,telegram,6.2,6.5,3.0,5.7,3.2,9.7,4.4,4.5,,8.9,4.8
+R0966,не знаю,male,vocational,low,village,unemployed,6.2,3.3,tv,2.2,4.7,,4.5,7.8,7.5,затрудняюсь,5.2,3.7,6.1,3.3
+R0967,31,female,higher,high,capital,student,3.5,7.3,social_media,4.0,2.5,1.7,3.9,1.9,4.0,2.5,3.2,4.6,4.5,4.3
+R0968,67,female,vocational,low,small_town,retired,9.0,3.1,news_sites,2.9,8.0,,6.1,8.7,6.1,9.4,,7.1,7.9,5.0
+R0969,38,male,higher,medium,village,retired,2.7,2.5,social_media,7.0,3.1,3.7,,0.3,,0.5,1.9,3.8,,4.3
+R0970,29,female,higher,high,capital,self_employed,0,7.6,telegram,6.8,3.7,3.0,4.3,1.5,1.5,,2.8,2.3,6.4,4.1
+R0971,,female,vocational,medium,village,unemployed,8.0,5.3,relatives,2.6,5.2,5.7,нет ответа,10,4.4,,4.8,5.8,5.7,6.1
+R0972,,male,higher,medium,capital,employed,2.4,6.3,youtube,6.5,6.9,5.3,4.6,4.9,,4.4,4.7,4.5,4.9,6.8
+R0973,не знаю,male,vocational,low,city,unemployed,3.0,2.3,news_sites,7.9,,1.0,2.5,нет ответа,2.2,4.4,0.5,2.4,2.3,1.9
+R0974,36,female,higher,high,city,unemployed,1.4,9.7,youtube,5.1,3.6,5.5,5.1,1.3,5.9,7.3,4.4,,6.7,5.7
+R0975,52,female,vocational,medium,small_town,student,10,4.3,tv,4.3,3.3,4.1,5.4,9.9,4.8,7.6,2.9,затрудняюсь,нет ответа,4.7
+R0976,39,male,higher,high,city,employed,5.4,,independent_media,2.7,4.4,4.1,2.7,2.3,7.6,5.6,5.3,4.5,6.8,4.9
+R0977,35,male,higher,high,city,employed,1.7,низкий,telegram,3.1,,5.2,3.8,3.0,3.4,4.8,5.2,3.3,3.9,4.0
+R0978,39,female,высшее,low,city,retired,4.1,1.0,news_sites,6.1,0,2.4,3.4,2.0,3.6,1.7,,,нет ответа,2.9
+R0979,unknown,male,secondary,low,village,self_employed,7.9,5.8,telegram,4.4,9.0,5.7,6.2,9.0,7.3,6.3,7.7,9.1,4.7,
+R0980,30,female,secondary,medium,village,unemployed,9.3,5.4,social_media,0,8.9,8.6,7.5,7.5,6.3,7.8,7.6,6.8,8.1,7.1
+R0981,,male,vocational,medium,village,self_employed,8.1,5.5,relatives,0.1,4.4,"5,0",6.4,9.9,3.9,5.0,6.9,5.1,5.1,7.3
+R0982,75,female,vocational,low,small_town,retired,9.2,6.8,tv,2.4,6.0,6.6,,5.5,2.8,4.4,5.5,5.6,5.5,5.7
+R0983,34,male,СРЕДНЕЕ,high,capital,unemployed,1.8,6.7,youtube,6.5,3.2,3.5,4.6,2.5,4.3,5.5,2.8,4.1,5.1,5.2
+R0984,unknown,male,secondary,low,small_town,student,10,3.2,tv,4.9,5.5,6.5,3.8,7.8,3.2,4.6,5.5,6.1,5.4,4.5
+R0985,60,male,vocational,medium,small_town,unemployed,6.4,7.7,telegram,3.4,9.2,9.2,8.1,6.5,9.1,8.9,9.6,8.3,7.6,6.4
+R0986,27,male,secondary,low,city,retired,1.0,3.4,news_sites,7.5,1.4,2.9,4.0,4.1,1.2,2.8,,1.3,0.2,
+R0987,34,male,higher,high,capital,employed,2.7,6.9,independent_media,6.0,3.0,4.1,,1.9,2.7,4.7,3.0,2.5,5.2,3.7
+R0988,,female,secondary,low,small_town,employed,6.4,7.8,social_media,3.1,7.3,8.2,8.3,8.7,7.9,8.3,7.7,8.7,8.1,7.6
+R0989,53,male,higher ,medium,small_town,unemployed,6.9,6.8,news_sites,1.4,7.0,6.9,7.1,8.0,6.7,6.7,9.8,9.9,6.7,7.6
+R0990,24,male,higher,medium,capital,unemployed,2.2,7.4,social_media,6.0,3.7,затрудняюсь,5.5,5.1,7.1,5.9,3.9,4.4,5.2,6.1
+R0991,не знаю,female,vocational,medium,village,unemployed,9.3,3.4,relatives,4.2,5.2,3.8,,6.5,5.9,5.1,3.3,6.1,6.7,
+R0992,40,male,secondary,low,village,self_employed,7.4,7.2,social_media,1.2,7.6,7.1,7.0,8.0,"5,0",8.2,6.4,9.2,6.5,7.4
+R0993,42,female,higher,medium,capital,self_employed,3.1,6.8,youtube,5.2,,4.8,7.2,3.6,7.0,6.2,,6.7,4.1,4.0
+R0994,,female,secondary,low,small_town,retired,7.8,7.7,relatives,2.5,5.5,5.0,4.2,7.2,5.4,11,5.2,,5.0,3.7
+R0995,54,male,vocational,medium,small_town,self_employed,5.8,7.3,tv,5.7,9.0,нет ответа,7.5,8.5,10.0,8.5,8.2,7.3,7.3,7.6
+R0996,40 лет,female,higher,high,capital,self_employed,4.5,6.3,independent_media,7.5,4.5,,3.8,3.4,2.8,3.3,,2.1,5.5,11
+R0997,58,female,СРЕДНЕЕ,medium,village,student,6.9,4.9,social_media,0,8.1,8.2,8.5,9.0,7.8,7.0,8.3,7.2,8.2,8.8
+R0998,unknown,female,secondary,medium,village,self_employed,2.0,4.4,telegram,4.9,1.5,1.5,2.4,3.2,3.4,3.1,1.8,3.8,нет ответа,4.1
+R0999,23,male,secondary,medium,village,self_employed,2.3,4.8,telegram,7.4,,2.1,,3.9,2.9,2.5,0.7,нет ответа,3.3,4.7
+R1000,40,male,secondary,medium,small_town,unemployed,9.6,3.6,tv,3.4,3.9,6.1,5.0,9.1,5.3,6.5,5.2,4.9,8.3,5.5
+R1001,61,female,vocational,высокий,village,employed,10,3.4,relatives,3.4,,3.7,5.5,7.5,5.2,4.0,6.9,6.1,,5.7
+R1002,53,male,vocational,medium,small_town,self_employed,9.2,2.8,relatives,3.0,нет ответа,6.3,7.0,5.2,4.2,6.3,7.2,3.9,7.0,7.1
+R1003,,male,higher,high,city,unemployed,5.3,6.5,telegram,7.4,5.8,4.9,3.4,4.6,6.5,4.0,4.5,4.2,,6.0
+R1004,,male,vocational,medium,small_town,employed,2.1,3.7,telegram,7.5,0,2.7,1.8,1.4,3.8,1.9,0.9,2.9,3.2,1.4
+R1005,43,male,высшее,medium,capital,retired,2.7,9.1,independent_media,4.6,5.5,3.6,5.4,3.0,6.2,4.2,,7.2,нет ответа,3.2
+R1006,45,female,secondary,low,small_town,unemployed,7.7,4.8,news_sites,0,7.9,7.6,8.8,6.6,11,5.8,8.5,6.2,,7.3
+R1007,44,female,secondary,low,village,employed,7.8,4.9,tv,3.6,7.7,"5,0",9.0,10,,5.4,4.8,8.1,6.9,7.2
+R1008,43,male,vocational,low,village,self_employed,1.8,2.7,telegram,7.8,1.9,0.9,4.3,3.0,3.7,1.0,2.2,1.7,2.5,3.8
+R1009,43,male,higher,medium,capital,student,3.2,6.3,telegram,4.5,3.8,3.6,0.7,1.4,0,4.9,3.3,3.4,нет ответа,5.0
+R1010,25,male,высшее,medium,village,self_employed,10,6.7,tv,0.6,6.1,7.9,6.4,9.1,8.1,7.1,6.4,8.8,6.7,6.1
+R1011,24,male,higher,high,capital,unemployed,1.4,9.0,telegram,5.5,2.5,,3.3,2.8,,4.1,4.9,3.5,4.0,
+R1012,69,male,secondary,low,small_town,retired,7.9,6.3,news_sites,3.8,5.9,7.1,7.9,6.1,,,9.3,7.0,8.3,7.7
+R1013,49,male,vocational,medium,village,employed,8.3,4.2,church_community,2.6,4.5,3.5,,7.0,6.6,6.7,4.8,5.7,3.9,4.8
+R1014,41,male,higher,low,small_town,self_employed,2.9,2.4,social_media,4.0,1.7,2.9,1.2,,2.8,3.4,4.4,2.6,5.1,0.8
+R1015,72,male,vocational,medium,village,self_employed,7.6,5.6,tv,3.2,8.2,7.3,7.8,9.5,8.5,7.7,7.5,8.9,8.8,5.1
+R1016,39,female,secondary,medium,village,self_employed,6.3,5.2,social_media,3.6,8.7,7.9,7.2,7.2,6.5,,6.3,7.3,5.7,9.7
+R1017,52,female,higher,medium,capital,unemployed,3.1,6.1,independent_media,6.5,4.9,7.1,,6.7,7.8,4.1,5.5,5.5,3.9,5.7
+R1018,26,male,vocational,medium,village,retired,3.1,6.8,telegram,6.4,2.1,2.1,2.5,3.5,1.9,2.2,0.3,3.5,3.8,2.7
+R1019,26,female,secondary,medium,village,retired,8.4,очень интересуюсь,telegram,1.5,5.9,6.6,8.1,6.5,7.0,8.7,6.3,7.2,9.1,7.3
+R1020,20,female,higher,medium,capital,employed,2.9,7.1,telegram,8.8,0.5,2.5,3.7,4.3,2.9,3.9,1.2,2.5,6.0,
+R1021,54,male,secondary,low,village,employed,7.6,4.5,news_sites,1.0,,7.3,6.1,7.1,8.9,8.5,7.5,5.8,9.1,5.7
+R1022,28,male,higher,medium,capital,student,3.2,9.0,social_media,7.9,6.3,6.4,3.5,3.9,7.6,3.3,5.4,7.0,6.5,5.0
+R1023,24,male,secondary,low,city,student,5.2,4.1,news_sites,6.7,3.1,11,3.1,1.7,3.8,1.2,1.2,2.2,5.2,1.5
+R1024,18,male,higher,medium,small_town,unemployed,1.2,4.0,news_sites,7.2,,1.0,3.8,1.4,1.9,2.0,0.2,2.3,4.0,2.5
+R1025,45,female,higher,high,city,student,2.7,7.0,youtube,6.0,3.9,,4.4,3.2,5.3,3.6,5.5,5.4,5.1,5.7
+R1026,21,male,secondary,low,small_town,unemployed,7.6,5.9,tv,1.9,8.3,8.5,6.0,,6.6,7.3,8.0,8.9,7.7,7.9
+R1027,33,female,higher,high,capital,unemployed,3.8,,social_media,4.8,11,3.4,,2.4,3.5,4.3,6.4,3.5,5.8,3.0
+R1028,,male,higher,medium,capital,employed,4.8,6.0,youtube,6.8,,1.7,"5,0",3.2,3.2,3.7,2.4,3.4,4.8,2.3
+R1029,27,male,СРЕДНЕЕ,high,capital,student,2.7,9.0,independent_media,4.4,2.9,4.7,4.0,"5,0",1.5,,,3.8,4.5,6.5
+R1030,43,male,vocational,medium,small_town,unemployed,10,7.9,telegram,1.8,8.5,,8.4,8.5,5.5,9.0,7.8,5.6,9.0,8.0
+R1031,,female,higher,low,village,retired,1.8,3.7,news_sites,7.0,1.1,3.3,0.9,4.6,1.0,2.9,1.5,1.8,3.6,3.4
+R1032,36,male,higher,high,capital,employed,3.9,6.0,telegram,5.9,5.4,2.9,3.8,4.4,8.5,4.9,5.6,5.2,7.5,"5,0"
+R1033,23,female,higher,medium,city,self_employed,2.5,6.4,social_media,2.5,4.8,5.6,,3.9,6.0,4.8,затрудняюсь,нет ответа,5.6,4.7
+R1034,не знаю,male,secondary,low,small_town,self_employed,9.7,2.9,tv,1.4,2.4,5.7,,8.5,,5.5,5.9,3.0,4.5,3.7
+R1035,47,female,secondary,высокий,village,employed,6.8,,telegram,1.0,,7.0,8.2,6.3,7.6,7.6,6.8,8.1,"5,0",6.1
+R1036,18,male,higher,medium,city,unemployed,4.9,3.6,news_sites,8.0,2.8,0,5.2,2.0,2.0,1.7,2.1,2.4,3.4,3.8
+R1037,34,male,СРЕДНЕЕ,high,capital,employed,1.7,5.7,telegram,5.1,3.9,затрудняюсь,0.7,0.7,4.7,4.4,3.3,3.2,5.5,нет ответа
+R1038,25,female,higher,high,capital,self_employed,0.7,8.3,youtube,5.0,3.2,2.8,2.6,1.7,5.2,-1,1.1,,7.1,3.3
+R1039,33,male,higher,high,capital,unemployed,4.6,очень интересуюсь,independent_media,5.6,6.0,4.8,6.5,5.1,6.6,-1,4.1,4.8,4.9,4.6
+R1040,34,female,higher,high,city,self_employed,1.9,5.2,youtube,5.2,4.1,4.1,5.5,3.3,2.3,4.3,3.9,3.2,3.8,4.5
+R1041,59,female,secondary,medium,small_town,employed,8.9,5.3,tv,3.7,4.5,6.2,8.0,9.1,4.7,,5.5,7.2,6.5,4.9
+R1042,32,female,higher ,high,city,self_employed,4.0,7.8,youtube,6.6,4.3,4.6,4.8,4.1,6.3,5.0,4.3,4.4,5.5,
+R1043,55,female,higher,medium,city,unemployed,1.4,4.5,news_sites,6.8,0,2.6,2.0,3.7,1.3,затрудняюсь,1.2,3.0,3.5,
+R1044,21,female,higher,medium,capital,retired,3.7,8.7,youtube,6.2,7.0,5.1,6.4,2.5,7.8,4.8,5.6,3.5,,5.7
+R1045,,male,secondary,medium,village,self_employed,8.7,6.0,news_sites,2.1,7.5,7.9,9.4,6.4,6.1,9.4,8.7,5.0,8.7,6.8
+R1046,52,male,vocational,medium,village,unemployed,8.4,5.1,church_community,2.1,4.2,5.1,5.7,8.3,4.8,5.1,нет ответа,6.3,6.6,5.3
+R1047,53,female,vocational,medium,small_town,student,6.7,5.2,telegram,3.0,7.7,7.5,7.1,7.4,6.8,8.1,8.6,,8.4,8.5
+R1048,27,male,secondary,low,city,employed,2.7,6.7,social_media,7.2,2.6,1.7,3.8,3.6,,2.4,2.2,,1.3,2.7
+R1049,64,male,высшее,low,village,retired,7.0,8.5,tv,3.5,7.9,8.7,7.8,10,6.5,8.5,6.1,6.1,-1,
+R1050,43,female,higher,medium,capital,student,3.9,10.0,social_media,6.2,3.2,5.5,3.9,4.2,6.0,4.9,6.4,затрудняюсь,5.3,5.5
+R1051,41,female,higher,medium,small_town,retired,3.5,3.7,news_sites,5.7,"5,0",3.4,2.1,1.2,1.6,2.5,0.8,1.5,2.4,0.8
+R1052,34,male,vocational,medium,city,unemployed,0,3.7,social_media,3.5,2.8,1.9,,0.2,3.2,3.6,3.3,1.9,4.0,4.0
+R1053,40,male,secondary,low,village,unemployed,3.5,0.9,tv,5.1,0.4,0,2.1,2.8,3.2,,4.5,2.8,3.1,3.8
+R1054,52,male,higher,high,capital,student,3.4,9.3,youtube,9.1,нет ответа,6.8,5.2,2.4,8.3,4.9,3.6,5.2,6.7,5.5
+R1055,45,female,vocational,low,small_town,unemployed,8.5,6.5,church_community,3.3,5.9,7.1,-1,7.3,4.2,7.2,4.0,4.6,6.0,"5,0"
+R1056,46,female,высшее,low,small_town,unemployed,6.1,5.8,news_sites,3.1,8.3,8.6,9.3,10.0,,8.5,6.6,8.2,8.0,8.0
+R1057,41,female,higher,high,capital,unemployed,1.6,8.4,independent_media,6.2,3.8,2.2,4.4,2.7,2.0,3.0,4.0,3.8,3.0,4.7
+R1058,40,female,higher,high,city,retired,1.2,6.9,telegram,6.8,6.6,7.3,5.8,3.6,7.2,2.7,,,7.3,
+R1059,26,female,secondary,medium,village,retired,7.0,7.4,news_sites,1.0,11,7.7,8.5,10,6.2,10,,8.3,7.3,7.3
+R1060,46,male,secondary,low,small_town,self_employed,5.5,5.6,news_sites,5.2,6.2,5.9,6.2,8.6,8.2,5.8,6.4,7.0,8.2,-1
+R1061,52,female,vocational,medium,village,student,8.4,7.2,social_media,2.0,,6.4,7.2,,3.6,7.4,6.3,7.0,7.1,6.9
+R1062,38,male,higher,high,city,self_employed,2.9,6.9,youtube,5.4,1.6,1.1,4.5,2.9,5.1,5.1,2.1,2.5,,5.0
+R1063,49,female,secondary,low,city,employed,2.3,2.4,news_sites,6.4,0.3,,1.0,2.3,3.0,1.5,1.2,,1.8,3.0
+R1064,33,male,higher,low,village,student,2.1,4.3,news_sites,5.1,1.1,0,2.3,3.4,3.3,4.1,3.2,5.7,1.5,3.4
+R1065,,female,higher,high,capital,retired,2.2,6.6,telegram,8.7,3.7,1.8,3.3,1.6,3.6,4.3,1.9,2.3,3.9,
+R1066,,male,vocational,low,small_town,self_employed,1.7,6.0,social_media,5.0,0.7,1.3,0.4,1.2,4.9,1.5,2.7,3.9,3.7,4.0
+R1067,32,male,secondary,medium,small_town,retired,5.3,очень интересуюсь,tv,1.0,7.0,5.5,8.6,нет ответа,6.7,,5.9,7.2,10.0,"5,0"
+R1068,22,female,higher,medium,capital,retired,3.1,5.8,telegram,6.7,5.4,2.7,2.1,2.2,4.2,3.1,3.2,5.1,4.1,4.1
+R1069,71,female,vocational,low,small_town,unemployed,9.5,4.6,church_community,3.8,4.5,5.6,6.0,затрудняюсь,6.3,5.4,6.1,5.7,4.8,5.6
+R1070,40,male,vocational,medium,small_town,self_employed,6.1,7.7,news_sites,1.9,8.8,5.9,9.3,9.6,11,7.3,затрудняюсь,7.5,6.0,8.7
+R1071,19,male,vocational,low,city,retired,0.7,4.3,telegram,4.9,0.6,2.9,2.7,2.9,1.9,0.9,,1.2,1.6,1.8
+R1072,52,female,vocational,low,village,unemployed,7.1,6.4,telegram,0,затрудняюсь,9.2,9.0,-1,,8.2,затрудняюсь,9.5,8.3,7.1
+R1073,29,female,СРЕДНЕЕ,medium,capital,self_employed,3.1,6.0,youtube,5.1,1.0,2.7,3.6,"5,0",1.9,"5,0",4.5,6.8,4.0,4.7
+R1074,~35,male,secondary,low,small_town,employed,9.8,,relatives,4.5,6.6,,3.1,9.5,4.4,5.2,7.0,5.7,6.2,4.4
+R1075,46,male,higher,high,capital,retired,3.7,5.9,social_media,6.6,2.0,2.4,6.8,0.9,3.4,затрудняюсь,4.6,1.4,4.6,3.8
+R1076,59,male,vocational,medium,small_town,student,8.4,5,news_sites,2.0,7.4,6.9,9.1,7.4,6.5,6.9,4.5,7.4,7.7,6.8
+R1077,48,female,vocational,medium,small_town,self_employed,7.3,6.1,social_media,3.7,8.6,8.1,7.5,6.9,5.1,6.5,8.9,,7.9,8.6
+R1078,24,male,higher,high,capital,unemployed,3.0,7.0,social_media,7.4,2.6,5.7,4.2,2.4,3.0,2.8,3.5,3.8,5.1,5.4
+R1079,48,female,secondary,medium,village,student,7.3,5.1,tv,1.5,7.3,6.7,5.9,7.7,7.4,,7.5,7.0,8.5,5.4
+R1080,54,male,secondary,low,village,retired,10,6.4,church_community,1.9,7.2,5.7,3.7,6.8,5.5,6.7,5.7,6.4,3.7,5.7
+R1081,23,male,higher ,medium,capital,retired,3.5,8.1,telegram,6.0,4.4,4.6,нет ответа,4.0,3.8,3.6,3.4,,5.1,3.2
+R1082,,female,higher,high,city,employed,3.2,5.5,telegram,7.0,2.1,4.4,3.5,3.9,2.9,3.1,3.3,,4.7,3.9
+R1083,~35,female,higher,high,city,employed,3.6,6.0,youtube,6.3,2.6,,2.0,1.7,2.7,1.1,4.1,11,3.2,5.8
+R1084,46,female,secondary,medium,village,employed,9.0,4.9,church_community,5.8,3.9,8.2,5.3,6.7,6.7,6.0,6.0,8.0,7.3,4.9
+R1085,40,female,secondary,low,village,unemployed,3.8,3.9,news_sites,7.2,1.9,0,5.1,,2.1,3.6,1.3,1.5,1.0,2.8
+R1086,49,female,vocational,low,small_town,employed,8.0,5,social_media,4.9,8.7,7.7,7.7,9.8,6.5,7.8,8.2,9.3,8.1,6.3
+R1087,,male,secondary,low,small_town,unemployed,5.9,6.4,tv,3.4,7.6,,6.9,,8.7,8.9,6.1,7.7,7.1,7.4
+R1088,46,female,vocational,low,small_town,retired,9.8,5.1,church_community,1.0,5.3,5.2,6.8,6.1,4.4,4.6,5.5,4.9,6.0,5.0
+R1089,,male,СРЕДНЕЕ,medium,city,unemployed,3.6,6.6,independent_media,6.5,5.4,5.1,4.2,6.3,8.0,6.0,6.0,6.4,7.1,5.4
+R1090,49,male,secondary,medium,village,retired,8.4,6.6,telegram,2.3,9.2,9.3,7.5,затрудняюсь,6.0,,6.9,7.2,8.1,8.6
+R1091,83,male,secondary,medium,small_town,student,8.1,9.0,tv,2.8,8.2,9.2,6.7,9.5,7.6,7.4,7.8,8.5,6.7,7.0
+R1092,35,male,СРЕДНЕЕ,low,village,retired,1.1,3.1,news_sites,10,1.7,1.9,2.5,3.3,1.5,,1.6,0.7,1.6,2.0
+R1093,19,male,higher,high,city,unemployed,3.4,6.0,social_media,6.9,3.2,2.4,2.1,0,4.1,2.7,3.4,2.3,5.7,4.8
+R1094,,male,higher,low,village,retired,1.9,3.3,news_sites,7.5,2.0,0.7,2.6,4.2,2.2,1.0,,1.2,5.9,1.7
+R1095,28,female,higher,high,city,unemployed,0.9,5.8,youtube,6.2,,3.6,5.4,1.6,0.8,4.6,3.1,4.2,"5,0",4.3
+R1096,19,male,higher,high,capital,self_employed,0.4,8.2,independent_media,6.2,1.6,2.9,3.6,2.5,3.2,,1.8,3.5,2.7,4.5
+R1097,,male,vocational,low,small_town,self_employed,6.7,3.5,tv,0.7,3.7,6.6,4.3,6.3,5.7,5.8,4.5,5.3,5.6,5.6
+R1098,36,male,higher,high,capital,unemployed,1.4,8.0,youtube,5.7,4.5,5.8,-1,4.9,,5.9,5.5,3.6,5.3,7.7
+R1099,28,male,higher,high,capital,student,3.7,,youtube,5.5,1.8,2.1,3.7,1.1,3.5,2.1,3.4,4.5,4.8,
+R1100,57,male,higher,medium,village,retired,3.1,очень интересуюсь,tv,4.9,0.8,0.9,2.0,0.8,3.1,2.1,1.8,,6.2,3.2
+R1101,40,male,СРЕДНЕЕ,low,small_town,unemployed,9.3,3.8,tv,1.4,7.6,7.1,7.7,9.3,6.8,9.0,,5.6,,
+R1102,29,male,higher,medium,city,employed,3.5,9.0,youtube,4.4,8.9,6.1,5.6,4.0,4.4,7.1,3.5,4.3,нет ответа,
+R1103,40 лет,male,secondary,medium,village,retired,6.0,7.2,tv,2.2,,7.1,7.4,8.2,6.8,8.2,,6.9,5.6,7.6
+R1104,18,male,higher,high,city,employed,1.9,5.0,telegram,7.9,0.1,3.2,3.0,2.3,2.5,2.7,2.2,4.9,5.9,2.2
+R1105,47,male,higher,medium,city,student,5.4,9.7,telegram,4.5,6.7,,3.6,3.7,6.9,5.8,5.9,4.1,5.2,4.4
+R1106,45,male,vocational,medium,village,student,2.0,2.6,news_sites,7.2,2.0,2.2,11,0.9,4.1,2.1,0.7,5.6,2.0,1.6
+R1107,39,male,,high,capital,employed,3.6,8.8,independent_media,6.5,5.3,5.6,4.2,3.6,6.4,3.3,3.5,,5.5,6.3
+R1108,31,female,higher,medium,city,student,1.3,6.6,telegram,9.4,4.1,2.4,1.9,2.2,2.7,4.2,3.9,3.0,,2.8
+R1109,18,male,vocational,low,village,student,0.1,2.6,news_sites,7.7,2.1,2.9,0.1,1.8,2.9,1.1,1.4,2.2,"5,0",3.6
+R1110,28,female,higher,medium,capital,employed,4.5,5,independent_media,5.3,5.9,5.7,6.4,4.2,5.2,2.7,5.8,4.5,6.2,3.8
+R1111,34,female,higher,medium,capital,employed,3.7,5.9,telegram,6.1,4.5,5.3,4.6,4.3,5.7,6.0,4.8,5.9,5.2,5.0
+R1112,55,female,vocational,low,village,student,10,6.3,relatives,2.5,6.2,,7.2,8.3,4.7,6.9,6.2,6.1,"5,0",3.5
+R1113,39,female,secondary,medium,small_town,self_employed,2.5,5.0,telegram,9.2,1.9,1.7,3.5,1.5,0.6,0,0.8,3.7,4.2,2.4
+R1114,,male,higher,medium,capital,employed,3.5,4.7,independent_media,4.1,2.9,3.4,2.7,4.5,3.2,2.3,6.0,2.2,4.3,5.0
+R1115,18,male,higher,medium,city,unemployed,3.4,5.5,youtube,3.3,,3.0,1.8,5.5,1.1,3.0,,4.3,2.8,4.1
+R1116,,female,vocational,medium,village,unemployed,8.2,4.6,social_media,2.3,4.7,6.6,9.4,7.3,6.1,7.0,7.8,6.1,7.3,9.1
+R1117,40,female,higher,high,capital,self_employed,2.1,5.1,social_media,5.5,,5.2,6.2,4.6,6.2,5.4,5.2,4.0,6.3,5.4
+R1118,27,male,higher,medium,capital,unemployed,3.0,7.5,independent_media,6.3,2.9,,3.4,4.0,,3.8,1.3,1.9,4.1,4.7
+R1119,18,female,higher,high,city,self_employed,3.6,7.7,youtube,2.2,5.5,6.6,5.3,3.3,6.4,5.4,6.0,,,8.1
+R1120,53,female,vocational,low,small_town,self_employed,9.9,5.3,relatives,0.6,6.3,5.4,5.0,8.1,5.7,5.3,4.4,3.9,4.4,6.7
+R1121,45,female,higher,high,city,employed,1.7,6.5,youtube,10,2.0,2.2,5.2,1.7,1.9,2.0,3.6,4.3,4.8,4.7
+R1122,49,male,secondary,low,small_town,unemployed,8.8,6.5,telegram,4.6,4.0,8.2,11,8.4,нет ответа,8.4,,7.8,8.4,6.2
+R1123,51,female,secondary,low,village,employed,10,2.4,tv,3.7,6.0,5.8,5.3,9.0,5.1,,5.7,5.5,5.5,5.4
+R1124,28,female,higher,medium,capital,retired,2.5,7.3,social_media,3.4,7.0,6.0,4.2,5.6,"5,0",5.2,7.4,5.2,5.9,5.2
+R1125,24,male,higher,medium,city,retired,5.5,6.8,telegram,4.3,4.9,6.3,4.3,4.7,7.0,5.4,5.1,3.5,7.0,4.8
+R1126,32,male,higher,high,capital,retired,3.0,7.5,independent_media,4.4,5.8,6.4,6.2,11,8.5,6.7,5.5,5.6,,4.7
+R1127,54,male,secondary,low,village,employed,9.2,3.6,church_community,1.0,2.7,4.5,7.0,8.1,3.6,11,5.0,5.9,5.7,6.6
+R1128,54,male,vocational,medium,small_town,retired,8.6,4.6,tv,4.5,5.1,6.0,5.2,8.0,6.9,5.7,4.3,5.6,,4.5
+R1129,63,male,secondary,low,village,student,8.5,2.4,church_community,3.4,,5.3,4.8,7.4,1.8,5.7,,4.8,4.9,4.6
+R1130,24,female,higher,medium,city,employed,4.5,8.8,telegram,6.7,"5,0",3.2,5.9,5.4,6.7,,,3.4,6.7,нет ответа
+R1131,18,female,higher,medium,city,retired,3.9,9.2,social_media,5.4,,11,,2.1,6.9,6.5,4.9,6.4,7.0,7.1
+R1132,52,male,vocational,medium,village,student,6.5,5.8,tv,2.6,6.5,5.1,3.3,9.6,5.3,4.8,4.2,"5,0",5.5,3.3
+R1133,39,male,higher,medium,village,employed,1.4,2.4,telegram,5.6,1.7,4.3,2.9,1.6,1.5,2.1,3.8,1.3,3.9,2.2
+R1134,31,male,СРЕДНЕЕ,high,capital,unemployed,5.1,4.8,independent_media,6.7,,6.2,5.1,3.9,7.9,4.4,3.8,4.8,5.5,7.2
+R1135,70,male,secondary,medium,village,self_employed,1.1,2.7,social_media,3.5,1.0,3.5,1.6,2.6,2.4,2.4,3.2,4.2,1.5,0.5
+R1136,37,male,higher,medium,city,self_employed,2.3,10,telegram,6.6,6.7,,,4.1,6.9,затрудняюсь,4.2,8.3,5.1,5.0
+R1137,25,female,higher,medium,capital,retired,4.3,7.4,youtube,3.5,3.5,6.8,,3.6,9.2,3.9,,4.1,9.3,5.7
+R1138,37,male,secondary,low,city,student,4.2,5,tv,5.1,,0.3,1.0,3.5,4.8,2.1,4.9,3.8,2.4,
+R1139,41,male,higher,medium,city,student,1.6,7.1,independent_media,7.3,3.7,3.2,3.0,3.7,2.4,2.8,3.0,,2.7,3.5
+R1140,25,female,higher,high,city,self_employed,1.6,9.2,telegram,7.3,4.2,2.2,3.3,3.6,4.7,4.3,1.9,,6.7,5.7
+R1141,69,male,vocational,medium,village,employed,6.0,5.1,news_sites,3.3,5.7,8.6,8.2,8.3,5.8,7.0,8.2,6.5,5.9,6.7
+R1142,,female,secondary,low,small_town,student,8.8,очень интересуюсь,social_media,2.6,нет ответа,8.6,6.0,8.0,5.9,8.2,,8.5,7.0,8.3
+R1143,~35,male,higher,medium,capital,retired,0.9,6.7,social_media,6.1,,3.2,3.1,1.3,2.8,4.1,1.2,3.2,5.0,5.8
+R1144,49,female,higher,medium,capital,self_employed,3.7,6.3,youtube,6.1,5.2,5.7,3.8,5.7,8.0,4.7,5.1,4.4,5.7,
+R1145,33,male,higher,high,city,employed,1.4,5.5,youtube,4.5,1.1,,4.4,3.9,1.6,3.9,3.7,1.7,5.9,нет ответа
+R1146,unknown,female,higher,medium,city,unemployed,4.6,5,telegram,7.4,3.1,3.2,"5,0",4.5,3.5,3.6,2.6,4.5,4.2,
+R1147,18,female,higher,высокий,capital,employed,3.9,6.9,social_media,3.9,6.1,5.9,4.3,3.6,нет ответа,6.4,4.9,5.4,4.5,4.0
+R1148,58,female,secondary,low,small_town,self_employed,10.0,очень интересуюсь,relatives,5.2,8.6,4.1,3.9,9.1,5.3,,5.9,7.1,,5.7
+R1149,51,male,vocational,medium,village,student,10,очень интересуюсь,tv,3.2,,6.5,8.0,6.9,9.5,9.0,9.4,8.0,8.8,7.9
+R1150,42,male,secondary,низкий,small_town,unemployed,2.3,3.0,social_media,6.6,3.3,0,0.6,0.5,3.1,1.3,1.1,3.9,2.3,1.5
+R1151,35,female,СРЕДНЕЕ,средний,small_town,retired,1.8,4.1,news_sites,10,3.0,1.7,2.1,4.1,2.5,1.5,,,4.4,2.0
+R1152,,male,higher,high,capital,student,4.3,9.1,youtube,4.1,6.6,5.1,5.3,,7.7,3.5,5.0,3.5,7.1,5.9
+R1153,,male,vocational,medium,small_town,unemployed,9.5,5.9,telegram,1.6,7.0,затрудняюсь,8.4,8.2,8.6,8.2,7.1,4.1,7.1,8.7
+R1154,61,male,secondary,low,village,employed,10,4.0,church_community,0.3,6.0,3.9,6.5,8.3,затрудняюсь,5.4,7.5,4.4,4.9,5.2
+R1155,65,female,secondary,medium,village,unemployed,8.8,3.4,tv,0.3,6.2,5.6,5.5,9.1,4.1,5.7,4.7,5.7,5.5,5.2
+R1156,не знаю,female,higher,high,capital,retired,5.5,10,social_media,2.9,6.6,3.2,5.9,3.9,9.4,5.1,8.0,7.0,4.7,3.1
+R1157,,female,higher,medium,capital,unemployed,3.4,3.6,telegram,5.8,1.9,,5.2,3.6,затрудняюсь,5.6,7.2,5.2,5.7,5.4
+R1158,25,female,higher,high,capital,retired,4.4,8.3,youtube,5.3,4.5,5.7,2.7,3.6,6.9,,,4.0,6.2,4.0
+R1159,22,male,higher,high,capital,retired,3.8,4.8,telegram,6.5,1.2,2.1,2.6,3.1,6.3,1.7,2.4,4.4,-1,3.4
+R1160,не знаю,female,vocational,low,small_town,unemployed,1.8,3.1,social_media,6.9,0.8,0.8,3.2,2.8,1.3,0.9,1.3,4.1,3.2,4.0
+R1161,29,male,higher,medium,city,retired,2.0,6.7,news_sites,9.7,1.1,3.1,2.8,нет ответа,3.1,0.3,2.8,2.2,1.6,
+R1162,43,female,vocational,средний,village,student,9.6,4.3,church_community,2.3,,11,5.1,7.1,6.4,4.8,6.2,4.6,"5,0",5.4
+R1163,35,male,higher,medium,city,self_employed,2.9,7.0,social_media,6.9,3.1,2.6,3.5,4.2,4.1,2.6,2.1,2.8,5.1,3.7
+R1164,,male,higher,low,small_town,self_employed,2.7,4.1,news_sites,6.9,1.6,1.6,3.2,,3.0,2.7,1.5,2.0,2.8,1.1
+R1165,18,female,higher,high,capital,employed,3.2,8.0,independent_media,4.0,1.5,4.0,1.6,1.2,1.8,1.3,3.6,5.6,3.1,"5,0"
+R1166,47,female,secondary,low,village,employed,6.7,низкий,news_sites,5.4,6.1,9.5,8.2,10,6.9,8.4,7.0,9.5,8.0,10
+R1167,22,male,higher,high,city,retired,2.4,9.9,independent_media,6.3,2.9,3.2,3.0,1.6,2.0,3.8,5.1,2.5,4.2,4.9
+R1168,21,male,higher,medium,small_town,self_employed,3.5,5.6,social_media,5.1,2.0,1.6,4.5,2.2,1.7,4.6,1.4,4.1,2.1,1.8
+R1169,38,male,higher,medium,capital,self_employed,4.9,9.3,youtube,5.3,1.2,2.1,1.2,3.6,2.2,3.7,4.7,3.5,2.6,1.7
+R1170,,male,higher,high,city,student,3.6,очень интересуюсь,independent_media,5.3,5.8,5.4,5.2,4.2,-1,5.2,5.8,6.6,5.5,
+R1171,50,female,higher,low,city,retired,3.3,1.8,social_media,4.9,2.6,3.8,2.5,1.4,3.5,4.0,"5,0",2.2,4.1,"5,0"
+R1172,43,female,vocational,medium,village,employed,7.7,5.1,news_sites,1.1,7.7,8.4,7.4,7.3,6.2,,7.5,9.6,9.7,7.3
+R1173,,female,secondary,low,small_town,student,1.0,3.1,telegram,8.4,1.1,0.1,3.7,1.3,0.9,1.9,2.7,3.4,2.6,
+R1174,unknown,female,высшее,low,village,self_employed,5.4,,tv,1.7,8.2,8.7,6.1,8.3,4.9,7.5,6.9,7.9,5.2,6.1
+R1175,32,female,higher,medium,city,unemployed,4.6,4.1,social_media,4.3,2.8,0.0,,3.0,2.1,5.2,3.1,3.3,5.5,11
+R1176,unknown,male,higher,medium,capital,self_employed,4.1,8.7,telegram,4.1,4.8,затрудняюсь,6.8,3.6,6.8,4.9,3.7,,5.0,5.9
+R1177,45,male,secondary,low,small_town,self_employed,2.8,1.4,news_sites,7.6,1.2,2.3,2.2,1.5,1.6,3.1,1.7,0.9,2.8,3.1
+R1178,44,female,higher,medium,city,employed,3.2,5.6,telegram,5.4,1.0,0.4,0.8,,2.6,2.7,3.6,3.9,,1.7
+R1179,43,female,secondary,medium,village,self_employed,10,1.4,tv,2.3,5.1,4.8,6.6,8.3,5.1,7.0,6.2,6.6,5.3,6.9
+R1180,49,female,vocational,low,small_town,employed,8.3,4.6,news_sites,4.7,6.3,7.7,7.0,10,6.9,5.3,9.7,8.8,,7.9
+R1181,55,male,vocational,medium,village,unemployed,6.7,3.4,social_media,0.7,6.0,5.7,8.1,9.3,5.4,8.8,9.3,8.1,7.7,7.6
+R1182,35,female,higher,high,city,unemployed,2.6,7.6,social_media,5.0,4.7,5.1,6.0,4.7,6.4,5.0,5.4,5.5,5.9,5.1
+R1183,40 лет,female,higher,medium,city,employed,3.2,7.3,youtube,9.2,2.3,3.6,5.2,3.0,3.5,4.6,затрудняюсь,2.5,2.5,3.4
+R1184,61,male,secondary,medium,village,retired,10,2.9,church_community,1.4,11,4.7,3.9,,5.1,5.4,5.9,6.0,нет ответа,3.3
+R1185,53,female,secondary,medium,village,student,1.5,4.1,social_media,6.8,нет ответа,2.3,3.8,1.9,2.6,0,1.3,2.4,2.4,4.3
+R1186,38,female,higher,,capital,student,2.3,6.5,youtube,7.2,1.5,3.3,3.8,,2.7,2.3,2.8,2.3,3.8,затрудняюсь
+R1187,~35,male,higher,high,capital,unemployed,2.1,7.2,independent_media,7.1,1.6,2.9,"5,0",4.9,,2.5,3.0,3.4,4.3,3.4
+R1188,52,female,secondary,medium,small_town,retired,5.7,5.0,relatives,1.8,,-1,4.8,-1,,5.9,5.6,,6.1,6.9
+R1189,29,female,higher,medium,capital,student,3.7,4.2,social_media,7.1,,4.3,2.2,2.1,5.1,1.2,3.1,5.2,4.6,2.8
+R1190,39,male,vocational,medium,small_town,student,7.1,5.0,telegram,2.5,7.9,5.8,8.2,8.2,-1,,8.6,8.0,7.7,8.0
+R1191,61,male,higher,low,city,unemployed,2.9,3.1,telegram,7.4,1.7,затрудняюсь,2.8,2.4,3.8,2.9,2.1,0,2.0,0.7
+R1192,52,female,vocational,medium,small_town,unemployed,7.5,3.2,tv,1.6,5.8,5.7,4.9,10,5.8,1.9,4.1,6.8,3.9,4.8
+R1193,82,female,secondary,low,small_town,student,6.3,4.9,news_sites,3.7,,8.1,4.8,6.5,6.3,8.4,8.4,5.8,7.6,11
+R1194,52,male,,low,village,retired,8.3,5,church_community,1.7,7.2,5.9,,7.6,8.2,7.0,4.1,7.0,5.1,4.7
+R1195,36,male,higher,medium,capital,unemployed,2.7,8.0,telegram,5.5,2.9,2.5,2.9,0.6,3.0,5.5,2.1,2.5,3.0,5.2
+R1196,51,male,secondary,low,small_town,student,10,5,church_community,2.5,6.8,7.5,5.7,5.3,6.6,6.6,6.8,6.0,,4.2
+R1197,60,female,vocational,medium,city,employed,3.1,5.8,telegram,2.3,1.5,2.0,2.2,0.8,1.6,2.2,2.5,4.8,2.3,1.1
+R1198,37,male,higher,medium,capital,unemployed,3.5,5.3,independent_media,8.2,3.2,1.2,затрудняюсь,1.7,2.3,1.8,3.2,2.3,5.0,4.4
+R1199,20,male,,high,capital,self_employed,2.8,6.1,telegram,9.5,4.0,5.9,5.9,4.6,,4.0,5.5,4.7,5.3,5.8
+R1200,31,male,,high,city,self_employed,3.9,5.6,independent_media,4.5,,3.8,,1.1,3.2,5.9,1.4,5.1,4.7,5.0
+R1201,,male,higher,high,capital,self_employed,2.5,5.9,independent_media,10,4.9,5.8,5.5,3.1,3.0,5.1,1.5,5.1,4.0,5.4
+R1202,38,female,higher,high,capital,student,3.4,10,independent_media,6.1,6.3,6.0,5.7,5.7,6.3,1.8,3.3,5.4,6.2,5.1
+R1203,60,male,higher,low,small_town,employed,2.1,2.5,tv,4.4,2.6,,1.4,3.0,3.1,4.0,2.9,2.6,4.2,11
+R1204,,female,higher,medium,capital,self_employed,4.0,7.3,independent_media,8.4,3.3,3.1,4.6,0.8,3.5,4.5,3.9,1.9,4.6,2.7
+R1205,не знаю,male,higher,high,city,unemployed,2.3,7.1,youtube,5.4,3.2,3.9,2.1,2.5,3.8,3.4,3.2,3.8,5.8,3.8
+R1206,21,female,higher,high,city,student,1.4,7.1,social_media,8.9,5.6,1.9,2.7,2.3,2.1,затрудняюсь,2.9,3.5,4.9,3.7
+R1207,не знаю,female,higher,high,city,self_employed,2.6,5.3,social_media,4.6,5.0,6.0,3.4,2.9,5.9,5.4,5.2,5.8,5.1,
+R1208,39,female,secondary,low,small_town,student,6.6,8.3,news_sites,2.8,6.9,6.3,6.4,8.9,5.5,7.2,6.4,7.9,11,8.8
+R1209,66,female,higher,low,city,student,2.6,1.5,tv,4.5,3.8,2.1,2.9,1.0,4.2,2.0,,2.4,1.5,4.0
+R1210,30,female,higher,high,city,employed,2.8,5.4,independent_media,8.4,1.1,2.2,4.1,3.6,3.7,5.8,1.5,2.6,3.1,4.8
+R1211,80,female,secondary,low,village,retired,7.1,7.0,telegram,1.3,6.6,затрудняюсь,8.8,9.8,9.1,6.1,8.0,6.4,5.8,7.9
+R1212,73,male,vocational,low,village,student,7.5,7.1,tv,3.7,2.9,4.7,6.6,7.8,5.4,6.3,6.0,4.0,5.7,3.7
+R1213,34,male,higher,medium,capital,self_employed,5.5,,telegram,7.3,5.1,4.7,5.5,2.0,8.0,5.5,3.5,6.0,7.5,4.9
+R1214,53,female,secondary,высокий,village,student,5.6,3.3,tv,2.6,,6.9,7.3,затрудняюсь,7.4,8.8,7.6,9.4,8.0,9.2
+R1215,,male,higher,medium,city,self_employed,1.6,7.6,social_media,8.2,4.5,3.9,3.7,2.3,4.6,1.3,3.6,,,2.7
+R1216,47,male,vocational,low,small_town,retired,3.4,1.6,news_sites,6.5,2.2,0.9,0.5,2.0,1.7,2.4,1.5,3.5,2.3,4.0
+R1217,18,female,higher,high,city,self_employed,1.5,очень интересуюсь,social_media,7.0,2.7,3.8,5.5,5.2,1.6,3.0,4.2,4.5,3.8,5.0
+R1218,53,male,secondary,medium,small_town,employed,5.3,4.7,tv,2.4,7.9,6.5,6.7,9.5,7.0,8.6,7.5,8.5,9.7,7.4
+R1219,50,male,secondary,low,small_town,retired,9.4,6.4,church_community,2.3,5.5,2.9,6.6,8.1,5.9,4.1,5.7,5.5,5.3,6.3
+R1220,28,male,secondary,medium,small_town,employed,0.1,4.5,social_media,7.5,0,1.8,0,2.8,2.0,2.0,1.5,,2.1,2.8
+R1221,50,male,vocational,medium,small_town,retired,7.7,2.9,relatives,0,4.7,5.1,3.8,6.5,4.6,4.2,4.4,6.7,4.3,6.3
+R1222,56,male,secondary,,village,unemployed,9.7,9.0,relatives,0.6,5.9,4.5,6.3,6.3,4.0,4.4,-1,5.1,5.7,5.5
+R1223,28,female,vocational,medium,small_town,self_employed,1.9,4.4,tv,9.3,1.8,3.8,,1.9,0.1,2.4,1.7,2.5,2.2,3.4
+R1224,70,male,secondary,low,small_town,student,6.6,7.7,news_sites,2.9,5.3,,8.5,7.4,7.4,,7.9,8.7,6.8,7.6
+R1225,40 лет,female,vocational,низкий,village,self_employed,7.4,5,social_media,1.8,нет ответа,6.2,6.0,8.5,6.1,9.0,6.0,6.1,5.7,7.3
+R1226,53,female,higher,high,city,retired,3.1,5.4,youtube,6.6,5.4,6.0,6.2,3.0,,6.2,2.9,4.5,5.8,
+R1227,57,female,vocational,medium,village,self_employed,9.0,4.6,telegram,0,7.3,8.2,6.7,6.1,5.2,6.7,7.7,9.6,,8.1
+R1228,48,male,vocational,low,small_town,employed,3.6,5.2,news_sites,7.0,2.6,2.3,1.8,3.4,0.9,3.5,2.7,2.3,,2.7
+R1229,unknown,male,higher,medium,capital,student,2.9,6.1,independent_media,5.8,2.4,4.0,4.4,1.6,2.9,2.7,4.7,3.6,4.8,1.8
+R1230,47,female,vocational,medium,small_town,retired,7.1,5.6,tv,3.7,10,8.1,9.3,7.4,8.2,7.5,"5,0",,9.6,6.1
+R1231,38,male,higher,высокий,city,employed,0.4,9.0,telegram,7.6,2.1,2.2,3.0,0.9,1.9,1.1,2.2,0.4,2.2,2.1
+R1232,36,female,higher ,medium,small_town,student,7.2,5.1,social_media,2.6,нет ответа,7.7,6.3,8.0,6.8,6.9,10,8.2,6.2,5.4
+R1233,26,male,higher,medium,capital,employed,4.1,8.0,independent_media,7.9,1.6,5.1,4.1,1.7,5.4,2.7,2.9,3.5,6.8,2.6
+R1234,22,male,СРЕДНЕЕ,низкий,city,self_employed,3.6,3.8,social_media,8.9,3.2,0,2.3,4.9,0,3.7,2.0,,1.8,2.2
+R1235,33,female,,low,village,self_employed,7.5,8.9,social_media,3.8,-1,6.8,7.9,7.6,5.6,7.1,8.8,7.0,8.4,6.8
+R1236,44,male,higher,medium,capital,employed,2.7,7.1,youtube,6.3,5.3,5.0,,4.6,6.9,,2.3,7.0,4.3,5.4
+R1237,,male,higher,,city,student,4.5,9.5,independent_media,7.8,затрудняюсь,4.1,5.8,2.3,6.8,2.8,5.8,,5.3,
+R1238,33,male,higher,medium,capital,retired,6.0,8.6,independent_media,6.8,7.4,3.2,4.5,,8.5,4.8,4.2,4.6,5.7,3.8
+R1239,,female,higher,high,capital,self_employed,5.2,7.0,youtube,5.3,5.7,4.7,6.8,,8.6,4.0,5.8,5.7,5.9,6.5
+R1240,23,female,higher,high,capital,retired,2.7,5.0,social_media,6.7,2.5,5.0,11,5.9,2.7,,3.5,2.5,4.9,4.9
+R1241,68,female,vocational,low,small_town,student,9.6,2.7,relatives,2.1,,6.2,5.0,6.8,3.1,5.0,6.0,5.2,3.4,6.0
+R1242,27,female,vocational,medium,small_town,self_employed,0.3,3.7,social_media,8.8,2.8,2.3,1.9,1.1,3.3,,0.5,2.4,2.7,2.5
+R1243,,male,higher,medium,capital,self_employed,3.2,8.1,independent_media,5.3,3.6,4.4,6.7,6.5,7.9,6.4,,3.1,6.4,7.2
+R1244,46,male,vocational,medium,village,employed,9.1,очень интересуюсь,tv,0,5.0,7.4,5.6,8.8,7.2,5.4,4.9,6.0,5.3,4.1
+R1245,18,female,secondary,medium,small_town,student,4.5,3.5,social_media,10,1.8,2.5,1.3,2.9,нет ответа,2.6,3.7,1.7,,3.7
+R1246,67,male,vocational,medium,village,employed,9.2,3.6,church_community,1.9,5.8,нет ответа,3.7,8.4,4.0,3.3,5.1,5.6,7.8,5.0
+R1247,61,male,higher,low,city,retired,1.8,1.0,telegram,8.1,2.4,2.2,3.0,2.7,3.5,1.3,0.3,,3.0,3.8
+R1248,19,female,higher,medium,city,unemployed,1.2,5,independent_media,6.6,2.4,3.4,3.3,1.8,3.7,3.4,3.0,2.6,3.8,2.6
+R1249,21,male,higher,high,capital,retired,2.4,5.8,independent_media,7.2,2.6,2.7,4.8,2.8,2.8,1.9,3.0,2.9,4.8,3.5
+R1250,21,male,higher,high,city,self_employed,3.2,7.4,independent_media,2.7,5.5,2.8,6.4,4.7,7.8,4.9,5.9,4.4,5.0,11
+R1251,40 лет,male,vocational,low,village,retired,7.6,7.4,social_media,0.8,,8.1,8.3,7.8,6.4,7.5,6.9,8.5,8.7,7.3
+R1252,32,female,higher,medium,capital,unemployed,3.8,6.1,social_media,8.9,11,4.6,,4.6,0,2.1,2.7,3.9,4.7,1.7
+R1253,39,female,higher,high,city,retired,2.3,7.1,independent_media,6.5,4.8,4.8,"5,0",5.0,7.4,6.2,4.7,3.5,4.9,6.0
+R1254,30,female,higher,high,capital,unemployed,5.2,4.4,youtube,6.9,3.5,2.8,3.1,3.6,2.7,3.1,2.5,-1,4.0,6.1
+R1255,32,female,higher,medium,city,retired,3.0,очень интересуюсь,telegram,8.8,3.0,1.6,4.9,3.0,1.3,затрудняюсь,1.6,3.1,2.9,4.4
+R1256,33,female,higher,low,city,student,4.0,1.6,news_sites,5.7,0.1,2.4,2.1,2.5,0,4.8,1.4,3.9,2.4,3.8
+R1257,22,male,higher,high,city,self_employed,2.9,7.3,telegram,8.3,2.9,1.2,нет ответа,3.1,0.8,1.2,2.3,,3.8,5.7
+R1258,41,female,higher,high,capital,employed,0.4,8.2,telegram,6.3,3.6,4.8,,2.4,1.5,0.5,2.4,"5,0",3.3,5.5
+R1259,34,male,higher,low,small_town,self_employed,1.9,6.0,telegram,6.3,2.9,1.0,1.8,1.4,2.5,1.3,3.5,1.0,2.0,2.4
+R1260,62,male,secondary,low,village,student,9.3,3.7,tv,1.8,5.5,4.8,6.4,8.7,3.9,4.1,7.6,5.0,6.2,3.1
+R1261,31,female,higher,средний,capital,self_employed,1.7,8.1,independent_media,9.0,2.4,5.6,4.1,3.0,3.1,1.3,4.3,-1,3.9,4.9
+R1262,,female,secondary,low,city,unemployed,5.3,4.9,tv,4.9,1.5,,3.6,нет ответа,0.3,11,0.1,2.0,4.4,0.4
+R1263,28,male,higher,medium,city,self_employed,2.1,5.3,telegram,10,3.9,3.7,1.1,2.0,3.0,2.8,0.7,3.9,5.6,3.1
+R1264,57,female,vocational,100000+,village,unemployed,8.7,4.4,tv,4.4,5.2,4.1,3.6,8.0,4.7,4.9,2.7,,4.9,5.3
+R1265,64,male,vocational,low,small_town,unemployed,7.8,4.5,church_community,3.7,6.5,7.3,4.1,6.0,4.8,6.6,4.8,6.8,5.6,-1
+R1266,31,male,higher,high,city,unemployed,2.7,7.3,telegram,3.1,,5.8,нет ответа,0.4,,,4.9,4.6,"5,0",6.7
+R1267,66,male,vocational,medium,village,retired,9.7,4.2,relatives,3.3,5.7,5.1,5.3,10,4.6,3.2,4.9,5.9,5.5,
+R1268,28,male,vocational,low,village,unemployed,6.2,8.8,telegram,3.2,8.8,,5.7,7.8,7.4,6.9,8.5,6.1,8.7,7.6
+R1269,,female,СРЕДНЕЕ,high,capital,retired,0.4,,independent_media,5.4,4.7,4.6,3.6,1.7,,затрудняюсь,4.6,4.9,5.0,5.7
+R1270,41,female,higher,medium,capital,unemployed,2.3,5.4,social_media,7.3,4.1,3.6,4.0,2.8,1.8,3.5,4.3,4.2,5.2,4.1
+R1271,32,female,vocational,low,village,unemployed,3.0,3.0,news_sites,6.5,1.1,"5,0",2.7,0.6,3.1,0.5,2.6,1.6,3.7,3.0
+R1272,unknown,female,higher,medium,capital,self_employed,5.7,8.1,independent_media,7.0,1.8,2.3,4.6,1.0,1.9,4.5,0,3.7,5.5,3.7
+R1273,31,male,higher,high,city,employed,4.6,3.4,social_media,4.6,6.3,5.3,,5.6,5.0,5.8,2.7,3.8,6.7,4.0
+R1274,18,male,higher,medium,capital,unemployed,3.1,5.8,social_media,6.9,1.7,4.3,,3.6,3.8,4.1,2.1,3.9,4.1,2.9
+R1275,unknown,male,secondary,low,small_town,retired,10,2.9,relatives,2.2,6.6,5.4,5.0,5.9,5.9,7.5,3.9,"5,0",6.6,5.9
+R1276,43,female,vocational,medium,small_town,unemployed,0.8,3.6,telegram,7.4,0,0.7,1.6,,0.8,1.7,3.3,1.1,3.0,2.4
+R1277,43,male,higher,medium,city,unemployed,4.1,7.0,telegram,5.3,2.6,6.9,4.8,,7.3,6.0,4.4,3.3,6.5,5.4
+R1278,65,female,secondary,высокий,village,retired,8.5,0.6,church_community,0.6,5.7,7.9,4.4,8.5,5.6,-1,,5.0,5.6,3.7
+R1279,44,male,secondary,low,village,student,7.5,3.0,social_media,2.4,7.3,8.9,8.5,8.1,8.2,,7.6,5.4,7.8,6.7
+R1280,47,male,высшее,medium,capital,retired,2.2,7.2,youtube,5.3,1.5,4.5,1.3,3.0,4.3,3.2,2.9,2.7,3.0,4.8
+R1281,47,male,secondary,medium,small_town,retired,4.4,8.9,social_media,3.8,4.7,6.5,10,7.0,7.3,5.9,6.3,7.3,6.2,
+R1282,32,male,vocational,low,small_town,unemployed,2.1,2.9,tv,8.4,0.0,,1.8,,1.6,2.1,11,1.1,1.2,2.5
+R1283,56,female,vocational,low,small_town,self_employed,7.7,6.6,telegram,2.6,7.4,11,9.5,8.4,6.0,7.7,8.0,7.5,11,9.0
+R1284,55,female,Высшее,low,small_town,retired,7.1,4.8,tv,5.5,,8.6,7.0,7.2,6.6,,7.8,9.5,9.0,8.1
+R1285,31,male,,высокий,capital,unemployed,5.2,низкий,youtube,5.6,4.9,4.4,3.5,3.9,5.1,6.2,5.9,4.4,6.6,5.1
+R1286,43,female,secondary,low,small_town,employed,7.6,4.2,news_sites,5.0,4.2,7.7,,,7.6,7.7,8.2,7.9,,8.7
+R1287,56,male,secondary,medium,village,student,8.2,1.7,relatives,1.0,4.1,4.6,4.8,7.5,2.1,4.7,7.5,3.9,5.5,4.9
+R1288,47,male,vocational,low,city,retired,0.4,2.1,social_media,10,1.6,1.3,2.9,0.9,3.0,3.1,0.8,2.8,1.6,3.2
+R1289,46,male,higher,medium,capital,unemployed,4.2,10,social_media,5.4,2.8,11,4.8,2.1,3.2,2.4,4.4,3.1,4.8,4.7
+R1290,52,female,vocational,,small_town,student,9.8,3.0,relatives,2.7,5.3,3.0,5.5,9.2,4.7,5.0,6.8,7.5,,5.9
+R1291,29,female,higher,high,capital,unemployed,2.7,9.6,telegram,3.4,2.6,1.4,4.1,2.7,2.5,2.4,3.1,,5.3,-1
+R1292,50,male,higher,high,city,employed,3.1,8.3,youtube,8.8,7.1,5.9,5.0,3.4,8.6,1.5,5.8,4.3,6.4,
+R1293,unknown,male,vocational,medium,city,student,3.1,0.9,news_sites,7.3,,0.9,3.8,0.7,1.8,1.6,1.0,затрудняюсь,,"5,0"
+R1294,37,male,secondary,low,village,student,4.5,2.2,news_sites,5.4,2.3,0,3.6,2.5,-1,2.4,нет ответа,11,4.3,1.6
+R1295,32,male,higher,medium,city,unemployed,1.5,5.3,telegram,5.8,0.8,3.9,1.7,4.0,2.3,2.9,2.4,4.1,5.4,2.1
+R1296,29,female,higher,medium,city,retired,2.4,5.6,telegram,5.1,2.8,1.6,2.1,4.5,3.7,3.4,4.7,6.5,3.9,
+R1297,49,male,vocational,medium,village,unemployed,8.3,5.3,telegram,1.6,7.6,9.7,5.1,8.2,7.1,10,7.7,8.7,6.0,5.9
+R1298,56,female,secondary,,small_town,student,8.4,6.0,tv,0,6.6,6.5,8.4,10,7.5,8.3,7.0,8.5,7.9,7.8
+R1299,33,male,higher,medium,capital,student,3.2,5.8,telegram,9.7,3.9,0.1,3.3,6.9,3.6,3.0,4.6,2.3,3.1,1.1
+R1300,40,male,higher,high,city,self_employed,3.6,6.3,telegram,8.5,4.8,,4.2,2.9,2.9,,3.9,"5,0",6.3,4.5
