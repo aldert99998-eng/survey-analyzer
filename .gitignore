@@ -32,6 +32,7 @@ Thumbs.db
 # Secrets
 *.key
 *.pem
+CREDENTIALS.local
 
 # Claude
 .claude/

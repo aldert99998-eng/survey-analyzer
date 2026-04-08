@@ -10,7 +10,7 @@ import re
 import sys
 import requests
 from config import (
-    LLM_BACKEND, GIGACHAT_CREDENTIALS, GIGACHAT_MODEL,
+    LLM_BACKEND, GIGACHAT_CREDENTIALS, GIGACHAT_SCOPE, GIGACHAT_MODEL,
     LLAMA_CPP_MODEL, LLAMA_CPP_URL,
     LLM_TEMPERATURE, LLM_MAX_TOKENS
 )
@@ -22,6 +22,7 @@ def create_llm():
         from langchain_gigachat import GigaChat
         return GigaChat(
             credentials=GIGACHAT_CREDENTIALS,
+            scope=GIGACHAT_SCOPE,
             model=GIGACHAT_MODEL,
             temperature=LLM_TEMPERATURE,
             max_tokens=LLM_MAX_TOKENS,

@@ -5,6 +5,8 @@ ReAct-агент для анализа социологических данны
 Агент сам решает порядок анализа, какие гипотезы проверять, на что обратить внимание.
 """
 
+from __future__ import annotations
+
 import json
 import re
 from agent.core import ask_llm

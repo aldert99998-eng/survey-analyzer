@@ -3,6 +3,8 @@
 Собирает результаты всех этапов в читаемый документ.
 """
 
+from __future__ import annotations
+
 import os
 import base64
 import html

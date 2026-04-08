@@ -23,7 +23,8 @@ LLAMA_CPP_URL = os.getenv("LLAMA_CPP_URL", "http://127.0.0.1:8000")
 LLAMA_CPP_MODEL = os.getenv("LLAMA_CPP_MODEL", "nemotron-nano-12b")
 
 # --- GigaChat (Сбер API) ---
-GIGACHAT_CREDENTIALS = os.getenv("GIGACHAT_API_KEY", "YOUR_API_KEY_HERE")
+GIGACHAT_CREDENTIALS = os.getenv("GIGACHAT_CREDENTIALS") or os.getenv("GIGACHAT_API_KEY", "YOUR_API_KEY_HERE")
+GIGACHAT_SCOPE = os.getenv("GIGACHAT_SCOPE", "GIGACHAT_API_PERS")
 GIGACHAT_MODEL = os.getenv("GIGACHAT_MODEL", "GigaChat")
 
 # --- Общие настройки LLM ---

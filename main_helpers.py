@@ -1,5 +1,7 @@
 """Вспомогательные функции pipeline (без циклических импортов)."""
 
+from __future__ import annotations
+
 from config import MAX_HYPOTHESES
 from tools.hypothesis import normalize_test_spec
 from agent.core import get_fallback_hypotheses
